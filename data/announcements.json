@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T06:20:09+09:00",
+    "generated_at": "2026-12-04T19:54:59+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
@@ -75,6 +75,22 @@
           "source_ref": "주택공급에 관한 규칙 제28조 및 별표 2"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000619&pblancNo=2026000619&atchmnflSeqNo=2037220&atchmnflSn=7",
+        "checked_at": "2026-12-03T21:20:14.486Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026000619",
+        "facts": {
+          "resale": "6개월",
+          "residence": "없음",
+          "rewinning": "10년",
+          "contract_deposit": "5%",
+          "interim_payment": "60%",
+          "balance_payment": "10%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 42744942,
@@ -429,22 +445,6 @@
       "restrictions": {
         "resale": "6개월",
         "residence": "없음"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000619&pblancNo=2026000619&atchmnflSeqNo=2037220&atchmnflSn=7",
-        "checked_at": "2026-12-03T21:20:14.486Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026000619",
-        "facts": {
-          "resale": "6개월",
-          "residence": "없음",
-          "rewinning": "10년",
-          "contract_deposit": "5%",
-          "interim_payment": "60%",
-          "balance_payment": "10%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -567,6 +567,20 @@
           "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000547&pblancNo=2026000547&atchmnflSeqNo=2043083&atchmnflSn=2",
+        "checked_at": "2026-12-03T21:20:14.486Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026000547",
+        "facts": {
+          "resale": "소유권이전등기일까지",
+          "residence": "없음",
+          "contract_deposit": "10%",
+          "balance_payment": "90%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -514687679,
@@ -1095,20 +1109,6 @@
       "restrictions": {
         "resale": "소유권이전등기일까지",
         "residence": "없음"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000547&pblancNo=2026000547&atchmnflSeqNo=2043083&atchmnflSn=2",
-        "checked_at": "2026-12-03T21:20:14.486Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026000547",
-        "facts": {
-          "resale": "소유권이전등기일까지",
-          "residence": "없음",
-          "contract_deposit": "10%",
-          "balance_payment": "90%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -2243,7 +2243,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-03T21:20:14.486Z",
+        "checked_at": "2026-12-04T10:55:04.215Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -5825,7 +5825,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-03T21:20:14.486Z",
+        "checked_at": "2026-12-04T10:55:04.215Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -8260,7 +8260,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-03T21:20:14.486Z",
+        "checked_at": "2026-12-04T10:55:04.215Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -8569,7 +8569,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-03T21:20:14.486Z",
+        "checked_at": "2026-12-04T10:55:04.215Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -13217,7 +13217,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-03T21:20:14.486Z",
+        "checked_at": "2026-12-04T10:55:04.215Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
