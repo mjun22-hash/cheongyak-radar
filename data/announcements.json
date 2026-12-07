@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T11:57:50+09:00",
+    "generated_at": "2026-12-07T11:59:30+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
@@ -119,7 +119,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-06T02:57:58.277Z",
+        "checked_at": "2026-12-07T02:59:36.888Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -613,7 +613,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-06T02:57:58.277Z",
+        "checked_at": "2026-12-07T02:59:36.888Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -3640,7 +3640,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-06T02:57:58.277Z",
+        "checked_at": "2026-12-07T02:59:36.888Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -7222,7 +7222,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-06T02:57:58.277Z",
+        "checked_at": "2026-12-07T02:59:36.888Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -9657,7 +9657,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-06T02:57:58.277Z",
+        "checked_at": "2026-12-07T02:59:36.888Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -9966,7 +9966,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-06T02:57:58.277Z",
+        "checked_at": "2026-12-07T02:59:36.888Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -11159,11 +11159,11 @@
         "status": "estimated",
         "estimated_krw": -272725924,
         "estimated_low_krw": -409525157,
-        "estimated_high_krw": -116963021,
+        "estimated_high_krw": -101085609,
         "market_estimated_krw": 411674076,
         "confidence": "low",
         "housing_type": "59A",
-        "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 127건",
+        "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 129건",
         "comparables": [
           {
             "name": "주공",
@@ -11199,17 +11199,6 @@
             "trade_count": 4
           },
           {
-            "name": "원천레이크파크",
-            "legal_dong": "원천동",
-            "build_year": 1999,
-            "month": "2026-10",
-            "area_sqm": 59.99,
-            "floor": 18,
-            "price_krw": 618000000,
-            "market_krw": 587825508.4180696,
-            "trade_count": 52
-          },
-          {
             "name": "수양",
             "legal_dong": "원천동",
             "build_year": 1990,
@@ -11219,6 +11208,17 @@
             "price_krw": 202000000,
             "market_krw": 217881354.22294256,
             "trade_count": 1
+          },
+          {
+            "name": "원천레이크파크",
+            "legal_dong": "원천동",
+            "build_year": 1999,
+            "month": "2026-11",
+            "area_sqm": 59.99,
+            "floor": 5,
+            "price_krw": 618000000,
+            "market_krw": 608995391.1382108,
+            "trade_count": 54
           }
         ],
         "by_type": [
@@ -11229,15 +11229,15 @@
             "status": "estimated",
             "market_low_krw": 274874843,
             "market_base_krw": 411674076,
-            "market_high_krw": 567436979,
+            "market_high_krw": 583314391,
             "gain_low_krw": -409525157,
             "gain_base_krw": -272725924,
-            "gain_high_krw": -116963021,
+            "gain_high_krw": -101085609,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 127,
+            "trade_count": 129,
             "complex_count": 6,
             "comparables": [
               {
@@ -11274,17 +11274,6 @@
                 "trade_count": 4
               },
               {
-                "name": "원천레이크파크",
-                "legal_dong": "원천동",
-                "build_year": 1999,
-                "month": "2026-10",
-                "area_sqm": 59.99,
-                "floor": 18,
-                "price_krw": 618000000,
-                "market_krw": 587825508.4180696,
-                "trade_count": 52
-              },
-              {
                 "name": "수양",
                 "legal_dong": "원천동",
                 "build_year": 1990,
@@ -11294,9 +11283,20 @@
                 "price_krw": 202000000,
                 "market_krw": 217881354.22294256,
                 "trade_count": 1
+              },
+              {
+                "name": "원천레이크파크",
+                "legal_dong": "원천동",
+                "build_year": 1999,
+                "month": "2026-11",
+                "area_sqm": 59.99,
+                "floor": 5,
+                "price_krw": 618000000,
+                "market_krw": 608995391.1382108,
+                "trade_count": 54
               }
             ],
-            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 127건"
+            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 129건"
           },
           {
             "housing_type": "59B",
@@ -11305,15 +11305,15 @@
             "status": "estimated",
             "market_low_krw": 275195629,
             "market_base_krw": 412154510,
-            "market_high_krw": 568099193,
+            "market_high_krw": 583995135,
             "gain_low_krw": -410704371,
             "gain_base_krw": -273745490,
-            "gain_high_krw": -117800807,
+            "gain_high_krw": -101904865,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 127,
+            "trade_count": 129,
             "complex_count": 6,
             "comparables": [
               {
@@ -11350,17 +11350,6 @@
                 "trade_count": 4
               },
               {
-                "name": "원천레이크파크",
-                "legal_dong": "원천동",
-                "build_year": 1999,
-                "month": "2026-10",
-                "area_sqm": 59.99,
-                "floor": 18,
-                "price_krw": 618000000,
-                "market_krw": 588511516.5027504,
-                "trade_count": 52
-              },
-              {
                 "name": "수양",
                 "legal_dong": "원천동",
                 "build_year": 1990,
@@ -11370,9 +11359,20 @@
                 "price_krw": 202000000,
                 "market_krw": 218135627.5886908,
                 "trade_count": 1
+              },
+              {
+                "name": "원천레이크파크",
+                "legal_dong": "원천동",
+                "build_year": 1999,
+                "month": "2026-11",
+                "area_sqm": 59.99,
+                "floor": 5,
+                "price_krw": 618000000,
+                "market_krw": 609706105.0420332,
+                "trade_count": 54
               }
             ],
-            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 127건"
+            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 129건"
           },
           {
             "housing_type": "59C",
@@ -11381,15 +11381,15 @@
             "status": "estimated",
             "market_low_krw": 274082744,
             "market_base_krw": 410487766,
-            "market_high_krw": 565801812,
+            "market_high_krw": 581633471,
             "gain_low_krw": -393817256,
             "gain_base_krw": -257412234,
-            "gain_high_krw": -102098188,
+            "gain_high_krw": -86266529,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 127,
+            "trade_count": 129,
             "complex_count": 6,
             "comparables": [
               {
@@ -11426,17 +11426,6 @@
                 "trade_count": 4
               },
               {
-                "name": "원천레이크파크",
-                "legal_dong": "원천동",
-                "build_year": 1999,
-                "month": "2026-10",
-                "area_sqm": 59.99,
-                "floor": 18,
-                "price_krw": 618000000,
-                "market_krw": 586131588.5980997,
-                "trade_count": 52
-              },
-              {
                 "name": "수양",
                 "legal_dong": "원천동",
                 "build_year": 1990,
@@ -11446,9 +11435,20 @@
                 "price_krw": 202000000,
                 "market_krw": 217253491.80623087,
                 "trade_count": 1
+              },
+              {
+                "name": "원천레이크파크",
+                "legal_dong": "원천동",
+                "build_year": 1999,
+                "month": "2026-11",
+                "area_sqm": 59.99,
+                "floor": 5,
+                "price_krw": 618000000,
+                "market_krw": 607240466.6775565,
+                "trade_count": 54
               }
             ],
-            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 127건"
+            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 129건"
           },
           {
             "housing_type": "59D",
@@ -11457,15 +11457,15 @@
             "status": "estimated",
             "market_low_krw": 275166259,
             "market_base_krw": 412110522,
-            "market_high_krw": 568038561,
+            "market_high_krw": 583932806,
             "gain_low_krw": -403333741,
             "gain_base_krw": -266389478,
-            "gain_high_krw": -110461439,
+            "gain_high_krw": -94567194,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 127,
+            "trade_count": 129,
             "complex_count": 6,
             "comparables": [
               {
@@ -11502,17 +11502,6 @@
                 "trade_count": 4
               },
               {
-                "name": "원천레이크파크",
-                "legal_dong": "원천동",
-                "build_year": 1999,
-                "month": "2026-10",
-                "area_sqm": 59.99,
-                "floor": 18,
-                "price_krw": 618000000,
-                "market_krw": 588448706.034339,
-                "trade_count": 52
-              },
-              {
                 "name": "수양",
                 "legal_dong": "원천동",
                 "build_year": 1990,
@@ -11522,9 +11511,20 @@
                 "price_krw": 202000000,
                 "market_krw": 218112346.47938052,
                 "trade_count": 1
+              },
+              {
+                "name": "원천레이크파크",
+                "legal_dong": "원천동",
+                "build_year": 1999,
+                "month": "2026-11",
+                "area_sqm": 59.99,
+                "floor": 5,
+                "price_krw": 618000000,
+                "market_krw": 609641032.5243728,
+                "trade_count": 54
               }
             ],
-            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 127건"
+            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 129건"
           }
         ]
       },
@@ -14614,7 +14614,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-06T02:57:58.277Z",
+        "checked_at": "2026-12-07T02:59:36.888Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -20705,7 +20705,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 66,
+            "trade_count": 67,
             "complex_count": 5,
             "comparables": [
               {
@@ -20756,15 +20756,15 @@
                 "name": "힐스테이트수원파크포레",
                 "legal_dong": "서둔동",
                 "build_year": 2024,
-                "month": "2026-10",
-                "area_sqm": 84.9541,
-                "floor": 5,
-                "price_krw": 855000000,
-                "market_krw": 870361733.5714228,
-                "trade_count": 2
+                "month": "2026-11",
+                "area_sqm": 84.9558,
+                "floor": 11,
+                "price_krw": 805000000,
+                "market_krw": 852904621.4367524,
+                "trade_count": 3
               }
             ],
-            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 66건"
+            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 67건"
           },
           {
             "housing_type": "84B",
@@ -20781,7 +20781,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 66,
+            "trade_count": 67,
             "complex_count": 5,
             "comparables": [
               {
@@ -20832,15 +20832,15 @@
                 "name": "힐스테이트수원파크포레",
                 "legal_dong": "서둔동",
                 "build_year": 2024,
-                "month": "2026-10",
-                "area_sqm": 84.9541,
-                "floor": 5,
-                "price_krw": 855000000,
-                "market_krw": 871439082.9871662,
-                "trade_count": 2
+                "month": "2026-11",
+                "area_sqm": 84.9558,
+                "floor": 11,
+                "price_krw": 805000000,
+                "market_krw": 853960362.1249593,
+                "trade_count": 3
               }
             ],
-            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 66건"
+            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 67건"
           },
           {
             "housing_type": "84C",
@@ -20857,7 +20857,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 66,
+            "trade_count": 67,
             "complex_count": 5,
             "comparables": [
               {
@@ -20908,15 +20908,15 @@
                 "name": "힐스테이트수원파크포레",
                 "legal_dong": "서둔동",
                 "build_year": 2024,
-                "month": "2026-10",
-                "area_sqm": 84.9541,
-                "floor": 5,
-                "price_krw": 855000000,
-                "market_krw": 869264870.6772245,
-                "trade_count": 2
+                "month": "2026-11",
+                "area_sqm": 84.9558,
+                "floor": 11,
+                "price_krw": 805000000,
+                "market_krw": 851829758.6579106,
+                "trade_count": 3
               }
             ],
-            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 66건"
+            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 67건"
           },
           {
             "housing_type": "84D",
@@ -20933,7 +20933,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 66,
+            "trade_count": 67,
             "complex_count": 5,
             "comparables": [
               {
@@ -20984,15 +20984,15 @@
                 "name": "힐스테이트수원파크포레",
                 "legal_dong": "서둔동",
                 "build_year": 2024,
-                "month": "2026-10",
-                "area_sqm": 84.9541,
-                "floor": 5,
-                "price_krw": 855000000,
-                "market_krw": 872625297.0721837,
-                "trade_count": 2
+                "month": "2026-11",
+                "area_sqm": 84.9558,
+                "floor": 11,
+                "price_krw": 805000000,
+                "market_krw": 855122783.9503921,
+                "trade_count": 3
               }
             ],
-            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 66건"
+            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 67건"
           },
           {
             "housing_type": "84E",
@@ -21009,7 +21009,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 66,
+            "trade_count": 67,
             "complex_count": 5,
             "comparables": [
               {
@@ -21060,15 +21060,15 @@
                 "name": "힐스테이트수원파크포레",
                 "legal_dong": "서둔동",
                 "build_year": 2024,
-                "month": "2026-10",
-                "area_sqm": 84.9541,
-                "floor": 5,
-                "price_krw": 855000000,
-                "market_krw": 872703350.986003,
-                "trade_count": 2
+                "month": "2026-11",
+                "area_sqm": 84.9558,
+                "floor": 11,
+                "price_krw": 805000000,
+                "market_krw": 855199272.3129314,
+                "trade_count": 3
               }
             ],
-            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 66건"
+            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 67건"
           },
           {
             "housing_type": "94A",
@@ -23355,7 +23355,7 @@
         "market_estimated_krw": 289752164,
         "confidence": "low",
         "housing_type": "54",
-        "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 129건",
+        "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 130건",
         "comparables": [
           {
             "name": "성호",
@@ -23429,7 +23429,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 129,
+            "trade_count": 130,
             "complex_count": 23,
             "comparables": [
               {
@@ -23488,7 +23488,7 @@
                 "trade_count": 6
               }
             ],
-            "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 129건"
+            "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 130건"
           },
           {
             "housing_type": "59B",
@@ -23497,15 +23497,15 @@
             "status": "estimated",
             "market_low_krw": 526115045,
             "market_base_krw": 571721497,
-            "market_high_krw": 602340221,
+            "market_high_krw": 599838407,
             "gain_low_krw": -83884955,
             "gain_base_krw": -38278503,
-            "gain_high_krw": -7659779,
+            "gain_high_krw": -10161593,
             "confidence": "medium",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 23,
+            "trade_count": 24,
             "complex_count": 3,
             "comparables": [
               {
@@ -23527,8 +23527,8 @@
                 "area_sqm": 59.95,
                 "floor": 16,
                 "price_krw": 625000000,
-                "market_krw": 632958944.9541284,
-                "trade_count": 19
+                "market_krw": 627955316.9307756,
+                "trade_count": 20
               },
               {
                 "name": "지안더클래식",
@@ -23542,7 +23542,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "송내동 · 10년 이내 준신축 · 3개 단지 23건"
+            "basis": "송내동 · 10년 이내 준신축 · 3개 단지 24건"
           },
           {
             "housing_type": "60",
@@ -23551,15 +23551,15 @@
             "status": "estimated",
             "market_low_krw": 555510705,
             "market_base_krw": 579803030,
-            "market_high_krw": 596025841,
+            "market_high_krw": 594759362,
             "gain_low_krw": -56489295,
             "gain_base_krw": -32196970,
-            "gain_high_krw": -15974159,
+            "gain_high_krw": -17240638,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 29,
+            "trade_count": 30,
             "complex_count": 4,
             "comparables": [
               {
@@ -23592,8 +23592,8 @@
                 "area_sqm": 59.95,
                 "floor": 16,
                 "price_krw": 625000000,
-                "market_krw": 640838027.5229357,
-                "trade_count": 19
+                "market_krw": 635772114.2618849,
+                "trade_count": 20
               },
               {
                 "name": "지안더클래식",
@@ -23607,7 +23607,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "송내동 · 10년 이내 준신축 · 4개 단지 29건"
+            "basis": "송내동 · 10년 이내 준신축 · 4개 단지 30건"
           },
           {
             "housing_type": "84A",
@@ -28104,7 +28104,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 107,
+            "trade_count": 106,
             "complex_count": 9,
             "comparables": [
               {
@@ -28163,7 +28163,7 @@
                 "trade_count": 14
               }
             ],
-            "basis": "상동 · 유사면적 보완 추정 · 9개 단지 107건"
+            "basis": "상동 · 유사면적 보완 추정 · 9개 단지 106건"
           },
           {
             "housing_type": "113B",
@@ -28180,7 +28180,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 107,
+            "trade_count": 106,
             "complex_count": 9,
             "comparables": [
               {
@@ -28239,7 +28239,7 @@
                 "trade_count": 14
               }
             ],
-            "basis": "상동 · 유사면적 보완 추정 · 9개 단지 107건"
+            "basis": "상동 · 유사면적 보완 추정 · 9개 단지 106건"
           },
           {
             "housing_type": "121",
@@ -34229,7 +34229,7 @@
         "market_estimated_krw": 289752164,
         "confidence": "low",
         "housing_type": "54",
-        "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 129건",
+        "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 130건",
         "comparables": [
           {
             "name": "성호",
@@ -34303,7 +34303,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 129,
+            "trade_count": 130,
             "complex_count": 23,
             "comparables": [
               {
@@ -34362,7 +34362,7 @@
                 "trade_count": 6
               }
             ],
-            "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 129건"
+            "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 130건"
           },
           {
             "housing_type": "59B",
@@ -34371,15 +34371,15 @@
             "status": "estimated",
             "market_low_krw": 526115045,
             "market_base_krw": 571721497,
-            "market_high_krw": 602340221,
+            "market_high_krw": 599838407,
             "gain_low_krw": -65884955,
             "gain_base_krw": -20278503,
-            "gain_high_krw": 10340221,
+            "gain_high_krw": 7838407,
             "confidence": "medium",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 23,
+            "trade_count": 24,
             "complex_count": 3,
             "comparables": [
               {
@@ -34401,8 +34401,8 @@
                 "area_sqm": 59.95,
                 "floor": 16,
                 "price_krw": 625000000,
-                "market_krw": 632958944.9541284,
-                "trade_count": 19
+                "market_krw": 627955316.9307756,
+                "trade_count": 20
               },
               {
                 "name": "지안더클래식",
@@ -34416,7 +34416,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "송내동 · 10년 이내 준신축 · 3개 단지 23건"
+            "basis": "송내동 · 10년 이내 준신축 · 3개 단지 24건"
           },
           {
             "housing_type": "60",
@@ -34425,15 +34425,15 @@
             "status": "estimated",
             "market_low_krw": 555510705,
             "market_base_krw": 579803030,
-            "market_high_krw": 596025841,
+            "market_high_krw": 594759362,
             "gain_low_krw": -56489295,
             "gain_base_krw": -32196970,
-            "gain_high_krw": -15974159,
+            "gain_high_krw": -17240638,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 29,
+            "trade_count": 30,
             "complex_count": 4,
             "comparables": [
               {
@@ -34466,8 +34466,8 @@
                 "area_sqm": 59.95,
                 "floor": 16,
                 "price_krw": 625000000,
-                "market_krw": 640838027.5229357,
-                "trade_count": 19
+                "market_krw": 635772114.2618849,
+                "trade_count": 20
               },
               {
                 "name": "지안더클래식",
@@ -34481,7 +34481,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "송내동 · 10년 이내 준신축 · 4개 단지 29건"
+            "basis": "송내동 · 10년 이내 준신축 · 4개 단지 30건"
           },
           {
             "housing_type": "84A",
@@ -37238,7 +37238,7 @@
         "market_estimated_krw": 451131625,
         "confidence": "low",
         "housing_type": "84A",
-        "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 66건",
+        "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 67건",
         "comparables": [
           {
             "name": "서수원울트라참누리파크1단지",
@@ -37288,12 +37288,12 @@
             "name": "힐스테이트수원파크포레",
             "legal_dong": "서둔동",
             "build_year": 2024,
-            "month": "2026-10",
-            "area_sqm": 84.9541,
-            "floor": 5,
-            "price_krw": 855000000,
-            "market_krw": 870361733.5714228,
-            "trade_count": 2
+            "month": "2026-11",
+            "area_sqm": 84.9558,
+            "floor": 11,
+            "price_krw": 805000000,
+            "market_krw": 852904621.4367524,
+            "trade_count": 3
           }
         ],
         "by_type": [
@@ -37312,7 +37312,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 66,
+            "trade_count": 67,
             "complex_count": 5,
             "comparables": [
               {
@@ -37363,15 +37363,15 @@
                 "name": "힐스테이트수원파크포레",
                 "legal_dong": "서둔동",
                 "build_year": 2024,
-                "month": "2026-10",
-                "area_sqm": 84.9541,
-                "floor": 5,
-                "price_krw": 855000000,
-                "market_krw": 870361733.5714228,
-                "trade_count": 2
+                "month": "2026-11",
+                "area_sqm": 84.9558,
+                "floor": 11,
+                "price_krw": 805000000,
+                "market_krw": 852904621.4367524,
+                "trade_count": 3
               }
             ],
-            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 66건"
+            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 67건"
           },
           {
             "housing_type": "84B",
@@ -37388,7 +37388,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 66,
+            "trade_count": 67,
             "complex_count": 5,
             "comparables": [
               {
@@ -37439,15 +37439,15 @@
                 "name": "힐스테이트수원파크포레",
                 "legal_dong": "서둔동",
                 "build_year": 2024,
-                "month": "2026-10",
-                "area_sqm": 84.9541,
-                "floor": 5,
-                "price_krw": 855000000,
-                "market_krw": 871439082.9871662,
-                "trade_count": 2
+                "month": "2026-11",
+                "area_sqm": 84.9558,
+                "floor": 11,
+                "price_krw": 805000000,
+                "market_krw": 853960362.1249593,
+                "trade_count": 3
               }
             ],
-            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 66건"
+            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 67건"
           },
           {
             "housing_type": "84D",
@@ -37464,7 +37464,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 66,
+            "trade_count": 67,
             "complex_count": 5,
             "comparables": [
               {
@@ -37515,15 +37515,15 @@
                 "name": "힐스테이트수원파크포레",
                 "legal_dong": "서둔동",
                 "build_year": 2024,
-                "month": "2026-10",
-                "area_sqm": 84.9541,
-                "floor": 5,
-                "price_krw": 855000000,
-                "market_krw": 872625297.0721837,
-                "trade_count": 2
+                "month": "2026-11",
+                "area_sqm": 84.9558,
+                "floor": 11,
+                "price_krw": 805000000,
+                "market_krw": 855122783.9503921,
+                "trade_count": 3
               }
             ],
-            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 66건"
+            "basis": "서둔동 · 유사면적 보완 추정 · 5개 단지 67건"
           }
         ]
       },
