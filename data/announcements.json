@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T18:26:13+09:00",
+    "generated_at": "2026-12-14T18:50:29+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
@@ -113,7 +113,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-13T09:26:18.040Z",
+        "checked_at": "2026-12-14T09:50:32.947Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -1569,7 +1569,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-13T09:26:18.040Z",
+        "checked_at": "2026-12-14T09:50:32.947Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -2063,7 +2063,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-13T09:26:18.040Z",
+        "checked_at": "2026-12-14T09:50:32.947Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -5101,15 +5101,16 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-13T09:26:18.040Z",
+        "checked_at": "2026-12-14T09:50:32.947Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -8682,7 +8683,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-13T09:26:18.040Z",
+        "checked_at": "2026-12-14T09:50:32.947Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -11139,7 +11140,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-13T09:26:18.040Z",
+        "checked_at": "2026-12-14T09:50:32.947Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -17427,8 +17428,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -17590,8 +17592,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "소유권이전등기일까지",
@@ -17747,8 +17750,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "소유권이전등기일까지",
@@ -20217,8 +20221,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -29666,8 +29671,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "10년",
@@ -29760,8 +29766,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "10년",
@@ -29834,8 +29841,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -30037,8 +30045,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "10년",
@@ -30113,8 +30122,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "5년",
@@ -30908,8 +30918,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "5년",
@@ -34353,8 +34364,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "없음",
@@ -38297,8 +38309,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
