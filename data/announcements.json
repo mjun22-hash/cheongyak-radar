@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T18:42:43+09:00",
+    "generated_at": "2026-12-17T11:02:05+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
@@ -113,7 +113,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-16T09:42:46.712Z",
+        "checked_at": "2026-12-17T02:02:10.845Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -1569,7 +1569,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-16T09:42:46.712Z",
+        "checked_at": "2026-12-17T02:02:10.845Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -2063,7 +2063,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-16T09:42:46.712Z",
+        "checked_at": "2026-12-17T02:02:10.845Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -5101,16 +5101,15 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-16T09:42:46.712Z",
+        "checked_at": "2026-12-17T02:02:10.845Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
@@ -8683,7 +8682,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-16T09:42:46.712Z",
+        "checked_at": "2026-12-17T02:02:10.845Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -17428,9 +17427,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
@@ -17592,9 +17590,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "소유권이전등기일까지",
@@ -17750,9 +17747,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "소유권이전등기일까지",
@@ -20221,9 +20217,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
@@ -28556,6 +28551,21 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910314&pblancNo=2026910314&atchmnflSeqNo=2050198&atchmnflSn=2",
+        "checked_at": "2026-12-16T09:42:46.712Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026910314",
+        "facts": {
+          "resale": "없음",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "balance_payment": "90%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -253207329,
@@ -28780,21 +28790,6 @@
       "restrictions": {
         "resale": "없음",
         "residence": "3년"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910314&pblancNo=2026910314&atchmnflSeqNo=2050198&atchmnflSn=2",
-        "checked_at": "2026-12-16T09:42:46.712Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026910314",
-        "facts": {
-          "resale": "없음",
-          "residence": "3년",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "balance_payment": "90%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -28865,6 +28860,22 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910315&pblancNo=2026910315&atchmnflSeqNo=2050159&atchmnflSn=2",
+        "checked_at": "2026-12-16T09:42:46.712Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026910315",
+        "facts": {
+          "resale": "10년",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "interim_payment": "60%",
+          "balance_payment": "30%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -154003487,
@@ -29175,22 +29186,6 @@
       "restrictions": {
         "resale": "10년",
         "residence": "3년"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910315&pblancNo=2026910315&atchmnflSeqNo=2050159&atchmnflSn=2",
-        "checked_at": "2026-12-16T09:42:46.712Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026910315",
-        "facts": {
-          "resale": "10년",
-          "residence": "3년",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "interim_payment": "60%",
-          "balance_payment": "30%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -29243,6 +29238,21 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910320&pblancNo=2026910320&atchmnflSeqNo=2049992&atchmnflSn=5",
+        "checked_at": "2026-12-16T09:42:46.712Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026910320",
+        "facts": {
+          "resale": "소유권이전등기일까지",
+          "residence": "없음",
+          "contract_deposit": "10%",
+          "interim_payment": "10%",
+          "balance_payment": "10%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 376015575,
@@ -29347,21 +29357,6 @@
       "restrictions": {
         "resale": "소유권이전등기일까지",
         "residence": "없음"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910320&pblancNo=2026910320&atchmnflSeqNo=2049992&atchmnflSn=5",
-        "checked_at": "2026-12-16T09:42:46.712Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026910320",
-        "facts": {
-          "resale": "소유권이전등기일까지",
-          "residence": "없음",
-          "contract_deposit": "10%",
-          "interim_payment": "10%",
-          "balance_payment": "10%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -29414,6 +29409,21 @@
           "source_ref": "주택공급에 관한 규칙 및 원 공급유형 자격"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930049&pblancNo=2026930049&atchmnflSeqNo=2028126&atchmnflSn=3",
+        "checked_at": "2026-12-16T09:42:46.712Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026930049",
+        "facts": {
+          "resale": "3년",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "balance_payment": "90%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 59461416,
@@ -29562,21 +29572,6 @@
       "restrictions": {
         "resale": "3년",
         "residence": "3년"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930049&pblancNo=2026930049&atchmnflSeqNo=2028126&atchmnflSn=3",
-        "checked_at": "2026-12-16T09:42:46.712Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026930049",
-        "facts": {
-          "resale": "3년",
-          "residence": "3년",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "balance_payment": "90%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -29653,17 +29648,6 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
-      "price_gain": {
-        "status": "unavailable",
-        "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
-      },
-      "restrictions": {
-        "resale": "10년",
-        "residence": "3년"
-      },
       "notice_analysis": {
         "status": "parsed",
         "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910313&pblancNo=2026910313&atchmnflSeqNo=2039044&atchmnflSn=1",
@@ -29678,6 +29662,16 @@
           "balance_payment": "90%"
         },
         "eligibility": {}
+      },
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": "10년",
+        "residence": "3년"
       }
     },
     {
@@ -29748,17 +29742,6 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
-      "price_gain": {
-        "status": "unavailable",
-        "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
-      },
-      "restrictions": {
-        "resale": "10년",
-        "residence": "3년"
-      },
       "notice_analysis": {
         "status": "parsed",
         "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910312&pblancNo=2026910312&atchmnflSeqNo=2039045&atchmnflSn=2",
@@ -29773,6 +29756,16 @@
           "balance_payment": "90%"
         },
         "eligibility": {}
+      },
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": "10년",
+        "residence": "3년"
       }
     },
     {
@@ -29825,17 +29818,6 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
-      "price_gain": {
-        "status": "unavailable",
-        "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
-      },
-      "restrictions": {
-        "resale": null,
-        "residence": "없음"
-      },
       "notice_analysis": {
         "status": "parsed",
         "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910308&pblancNo=2026910308&atchmnflSeqNo=2043097&atchmnflSn=1",
@@ -29848,6 +29830,16 @@
           "balance_payment": "90%"
         },
         "eligibility": {}
+      },
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": null,
+        "residence": "없음"
       }
     },
     {
@@ -29900,6 +29892,21 @@
           "source_ref": "주택공급에 관한 규칙 및 원 공급유형 자격"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930047&pblancNo=2026930047&atchmnflSeqNo=2027014&atchmnflSn=3",
+        "checked_at": "2026-12-16T09:42:46.712Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026930047",
+        "facts": {
+          "resale": "없음",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "balance_payment": "90%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 655086687,
@@ -29960,21 +29967,6 @@
       "restrictions": {
         "resale": "없음",
         "residence": "3년"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930047&pblancNo=2026930047&atchmnflSeqNo=2027014&atchmnflSn=3",
-        "checked_at": "2026-12-16T09:42:46.712Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026930047",
-        "facts": {
-          "resale": "없음",
-          "residence": "3년",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "balance_payment": "90%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -30027,17 +30019,6 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
-      "price_gain": {
-        "status": "unavailable",
-        "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
-      },
-      "restrictions": {
-        "resale": "10년",
-        "residence": "없음"
-      },
       "notice_analysis": {
         "status": "parsed",
         "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910311&pblancNo=2026910311&atchmnflSeqNo=2031992&atchmnflSn=6",
@@ -30052,6 +30033,16 @@
           "balance_payment": "90%"
         },
         "eligibility": {}
+      },
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": "10년",
+        "residence": "없음"
       }
     },
     {
@@ -30104,17 +30095,6 @@
           "source_ref": "주택공급에 관한 규칙 및 원 공급유형 자격"
         }
       ],
-      "price_gain": {
-        "status": "unavailable",
-        "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
-      },
-      "restrictions": {
-        "resale": "5년",
-        "residence": "3년"
-      },
       "notice_analysis": {
         "status": "parsed",
         "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026930048&pblancNo=2026930048&atchmnflSeqNo=2027422&atchmnflSn=3",
@@ -30129,6 +30109,16 @@
           "balance_payment": "80%"
         },
         "eligibility": {}
+      },
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": "5년",
+        "residence": "3년"
       }
     },
     {
@@ -30181,6 +30171,20 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910305&pblancNo=2026910305&atchmnflSeqNo=2023020&atchmnflSn=4",
+        "checked_at": "2026-12-16T09:42:46.712Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026910305",
+        "facts": {
+          "resale": "10년",
+          "residence": "없음",
+          "contract_deposit": "20%",
+          "balance_payment": "80%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 192032699,
@@ -30285,20 +30289,6 @@
       "restrictions": {
         "resale": "10년",
         "residence": "없음"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910305&pblancNo=2026910305&atchmnflSeqNo=2023020&atchmnflSn=4",
-        "checked_at": "2026-12-16T09:42:46.712Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026910305",
-        "facts": {
-          "resale": "10년",
-          "residence": "없음",
-          "contract_deposit": "20%",
-          "balance_payment": "80%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -30375,6 +30365,22 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910304&pblancNo=2026910304&atchmnflSeqNo=2027367&atchmnflSn=2",
+        "checked_at": "2026-12-16T09:42:46.712Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026910304",
+        "facts": {
+          "resale": "10년",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "interim_payment": "60%",
+          "balance_payment": "30%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -1166428826,
@@ -30827,22 +30833,6 @@
       "restrictions": {
         "resale": "10년",
         "residence": "3년"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910304&pblancNo=2026910304&atchmnflSeqNo=2027367&atchmnflSn=2",
-        "checked_at": "2026-12-16T09:42:46.712Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026910304",
-        "facts": {
-          "resale": "10년",
-          "residence": "3년",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "interim_payment": "60%",
-          "balance_payment": "30%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -30901,17 +30891,6 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
-      "price_gain": {
-        "status": "unavailable",
-        "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
-      },
-      "restrictions": {
-        "resale": "5년",
-        "residence": "없음"
-      },
       "notice_analysis": {
         "status": "parsed",
         "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910303&pblancNo=2026910303&atchmnflSeqNo=2027407&atchmnflSn=6",
@@ -30925,6 +30904,16 @@
           "balance_payment": "80%"
         },
         "eligibility": {}
+      },
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": "5년",
+        "residence": "없음"
       }
     },
     {
@@ -30983,6 +30972,21 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910302&pblancNo=2026910302&atchmnflSeqNo=2022219&atchmnflSn=3",
+        "checked_at": "2026-12-16T09:42:46.712Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026910302",
+        "facts": {
+          "resale": "없음",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "balance_payment": "90%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 48529032,
@@ -31141,21 +31145,6 @@
       "restrictions": {
         "resale": "없음",
         "residence": "3년"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910302&pblancNo=2026910302&atchmnflSeqNo=2022219&atchmnflSn=3",
-        "checked_at": "2026-12-16T09:42:46.712Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026910302",
-        "facts": {
-          "resale": "없음",
-          "residence": "3년",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "balance_payment": "90%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -31214,6 +31203,21 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910301&pblancNo=2026910301&atchmnflSeqNo=2022069&atchmnflSn=2",
+        "checked_at": "2026-12-16T09:42:46.712Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026910301",
+        "facts": {
+          "resale": "10년",
+          "residence": "없음",
+          "contract_deposit": "5%",
+          "interim_payment": "60%",
+          "balance_payment": "90%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -238615364,
@@ -31438,21 +31442,6 @@
       "restrictions": {
         "resale": "10년",
         "residence": "없음"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910301&pblancNo=2026910301&atchmnflSeqNo=2022069&atchmnflSn=2",
-        "checked_at": "2026-12-16T09:42:46.712Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026910301",
-        "facts": {
-          "resale": "10년",
-          "residence": "없음",
-          "contract_deposit": "5%",
-          "interim_payment": "60%",
-          "balance_payment": "90%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -34183,9 +34172,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
@@ -37960,9 +37948,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
