@@ -1,12 +1,647 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T10:12:19+09:00",
+    "generated_at": "2026-12-19T10:00:35+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
-    "count": 128
+    "count": 131
   },
   "announcements": [
+    {
+      "id": "2026000648",
+      "notice_number": "2026000648",
+      "name": "수원당수지구 B-3블록 공공분양주택",
+      "is_sample": false,
+      "region": {
+        "sido": "경기도",
+        "sigungu": "수원시",
+        "address": "경기도 수원시 권선구 금곡동, 당수동 일원 수원당수 공공주택지구 내 B-3블록"
+      },
+      "lawd_code": null,
+      "total_households": 394,
+      "housing_category": "national",
+      "announcement_date": "2026-12-18",
+      "application_start": "2026-12-28",
+      "application_end": "2026-12-30",
+      "winner_date": "2027-01-14",
+      "contract_start": "2027-04-06",
+      "contract_end": "2027-04-09",
+      "move_in_month": "202907",
+      "links": {
+        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648",
+        "homepage": "https://apply.lh.or.kr",
+        "homedubu": null
+      },
+      "policy": {
+        "regulated": false,
+        "price_cap": true,
+        "public_land": true,
+        "large_land": true
+      },
+      "housing_types": [
+        {
+          "name": "59A",
+          "area_sqm": 59,
+          "households": 37,
+          "price_krw": 508010000
+        },
+        {
+          "name": "74A",
+          "area_sqm": 74,
+          "households": 38,
+          "price_krw": 619760000
+        },
+        {
+          "name": "84A",
+          "area_sqm": 84,
+          "households": 24,
+          "price_krw": 725150000
+        }
+      ],
+      "supply_options": [
+        {
+          "id": "general-first",
+          "label": "일반공급 1순위",
+          "kind": "general_first",
+          "min_account_months": 12,
+          "min_deposit_count": 12,
+          "requires_homeless": true,
+          "requirements_complete": true,
+          "source_ref": "주택공급에 관한 규칙 제27조 및 별표 2"
+        },
+        {
+          "id": "first_home",
+          "label": "생애최초 특별공급",
+          "kind": "special_first_home",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newlywed",
+          "label": "신혼부부 특별공급",
+          "kind": "special_newlywed",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "multi_child",
+          "label": "다자녀 특별공급",
+          "kind": "special_multi_child",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newborn",
+          "label": "신생아 특별공급",
+          "kind": "special_newborn",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "elderly_parent",
+          "label": "노부모부양 특별공급",
+          "kind": "special_elderly_parent",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        }
+      ],
+      "price_gain": {
+        "status": "estimated",
+        "estimated_krw": -164089167,
+        "estimated_low_krw": -216672284,
+        "estimated_high_krw": -149077630,
+        "market_estimated_krw": 343920833,
+        "confidence": "low",
+        "housing_type": "59A",
+        "basis": "금곡동 · 유사면적 보완 추정 · 10개 단지 163건",
+        "comparables": [
+          {
+            "name": "일신건영(휴먼빌)",
+            "legal_dong": "금곡동",
+            "build_year": 1998,
+            "month": "2026-09",
+            "area_sqm": 60,
+            "floor": 2,
+            "price_krw": 350000000,
+            "market_krw": 336300000,
+            "trade_count": 6
+          },
+          {
+            "name": "동성",
+            "legal_dong": "금곡동",
+            "build_year": 1999,
+            "month": "2026-11",
+            "area_sqm": 60,
+            "floor": 20,
+            "price_krw": 365000000,
+            "market_krw": 351541666.6666666,
+            "trade_count": 5
+          },
+          {
+            "name": "엘지빌리지2",
+            "legal_dong": "금곡동",
+            "build_year": 1998,
+            "month": "2026-11",
+            "area_sqm": 59.997,
+            "floor": 15,
+            "price_krw": 390000000,
+            "market_krw": 358925640.0320016,
+            "trade_count": 37
+          },
+          {
+            "name": "엘지빌리지4",
+            "legal_dong": "금곡동",
+            "build_year": 1998,
+            "month": "2026-10",
+            "area_sqm": 59.997,
+            "floor": 6,
+            "price_krw": 357000000,
+            "market_krw": 358934613.3973365,
+            "trade_count": 25
+          },
+          {
+            "name": "강남",
+            "legal_dong": "금곡동",
+            "build_year": 1996,
+            "month": "2026-11",
+            "area_sqm": 59.81,
+            "floor": 7,
+            "price_krw": 327000000,
+            "market_krw": 323557933.4559438,
+            "trade_count": 21
+          }
+        ],
+        "by_type": [
+          {
+            "housing_type": "59A",
+            "area_sqm": 59,
+            "sale_price_krw": 508010000,
+            "status": "estimated",
+            "market_low_krw": 291337716,
+            "market_base_krw": 343920833,
+            "market_high_krw": 358932370,
+            "gain_low_krw": -216672284,
+            "gain_base_krw": -164089167,
+            "gain_high_krw": -149077630,
+            "confidence": "low",
+            "method": "regional_relaxed",
+            "scope": "same_dong",
+            "age_limit_years": 30,
+            "trade_count": 163,
+            "complex_count": 10,
+            "comparables": [
+              {
+                "name": "일신건영(휴먼빌)",
+                "legal_dong": "금곡동",
+                "build_year": 1998,
+                "month": "2026-09",
+                "area_sqm": 60,
+                "floor": 2,
+                "price_krw": 350000000,
+                "market_krw": 336300000,
+                "trade_count": 6
+              },
+              {
+                "name": "동성",
+                "legal_dong": "금곡동",
+                "build_year": 1999,
+                "month": "2026-11",
+                "area_sqm": 60,
+                "floor": 20,
+                "price_krw": 365000000,
+                "market_krw": 351541666.6666666,
+                "trade_count": 5
+              },
+              {
+                "name": "엘지빌리지2",
+                "legal_dong": "금곡동",
+                "build_year": 1998,
+                "month": "2026-11",
+                "area_sqm": 59.997,
+                "floor": 15,
+                "price_krw": 390000000,
+                "market_krw": 358925640.0320016,
+                "trade_count": 37
+              },
+              {
+                "name": "엘지빌리지4",
+                "legal_dong": "금곡동",
+                "build_year": 1998,
+                "month": "2026-10",
+                "area_sqm": 59.997,
+                "floor": 6,
+                "price_krw": 357000000,
+                "market_krw": 358934613.3973365,
+                "trade_count": 25
+              },
+              {
+                "name": "강남",
+                "legal_dong": "금곡동",
+                "build_year": 1996,
+                "month": "2026-11",
+                "area_sqm": 59.81,
+                "floor": 7,
+                "price_krw": 327000000,
+                "market_krw": 323557933.4559438,
+                "trade_count": 21
+              }
+            ],
+            "basis": "금곡동 · 유사면적 보완 추정 · 10개 단지 163건"
+          },
+          {
+            "housing_type": "74A",
+            "area_sqm": 74,
+            "sale_price_krw": 619760000,
+            "status": "estimated",
+            "market_low_krw": 440591593,
+            "market_base_krw": 524059749,
+            "market_high_krw": 563142263,
+            "gain_low_krw": -179168407,
+            "gain_base_krw": -95700251,
+            "gain_high_krw": -56617737,
+            "confidence": "low",
+            "method": "regional_relaxed",
+            "scope": "same_dong",
+            "age_limit_years": 30,
+            "trade_count": 31,
+            "complex_count": 3,
+            "comparables": [
+              {
+                "name": "Y CITY(와이시티)",
+                "legal_dong": "금곡동",
+                "build_year": 2014,
+                "month": "2026-11",
+                "area_sqm": 74.94,
+                "floor": 16,
+                "price_krw": 583500000,
+                "market_krw": 524059749.266471,
+                "trade_count": 8
+              },
+              {
+                "name": "호매실역서희스타힐스",
+                "legal_dong": "금곡동",
+                "build_year": 2011,
+                "month": "2026-12",
+                "area_sqm": 74.98,
+                "floor": 8,
+                "price_krw": 620000000,
+                "market_krw": 602224777.6238706,
+                "trade_count": 18
+              },
+              {
+                "name": "엘지빌리지4",
+                "legal_dong": "금곡동",
+                "build_year": 1998,
+                "month": "2026-11",
+                "area_sqm": 73.56,
+                "floor": 19,
+                "price_krw": 455000000,
+                "market_krw": 357123436.65035343,
+                "trade_count": 5
+              }
+            ],
+            "basis": "금곡동 · 유사면적 보완 추정 · 3개 단지 31건"
+          },
+          {
+            "housing_type": "84A",
+            "area_sqm": 84,
+            "sale_price_krw": 725150000,
+            "status": "estimated",
+            "market_low_krw": 800176028,
+            "market_base_krw": 860396914,
+            "market_high_krw": 927573813,
+            "gain_low_krw": 75026028,
+            "gain_base_krw": 135246914,
+            "gain_high_krw": 202423813,
+            "confidence": "high",
+            "method": "strict",
+            "scope": "same_dong",
+            "age_limit_years": 10,
+            "trade_count": 83,
+            "complex_count": 4,
+            "comparables": [
+              {
+                "name": "수원모아미래도센트럴타운2단지",
+                "legal_dong": "금곡동",
+                "build_year": 2017,
+                "month": "2026-11",
+                "area_sqm": 84.8763,
+                "floor": 20,
+                "price_krw": 830000000,
+                "market_krw": 804111395.0537429,
+                "trade_count": 24
+              },
+              {
+                "name": "호반베르디움더센트럴",
+                "legal_dong": "금곡동",
+                "build_year": 2017,
+                "month": "2026-11",
+                "area_sqm": 84.9843,
+                "floor": 7,
+                "price_krw": 945000000,
+                "market_krw": 916682433.0974834,
+                "trade_count": 31
+              },
+              {
+                "name": "수원모아미래도센트럴타운1단지",
+                "legal_dong": "금곡동",
+                "build_year": 2017,
+                "month": "2026-11",
+                "area_sqm": 84.8763,
+                "floor": 21,
+                "price_krw": 840000000,
+                "market_krw": 788369925.4349626,
+                "trade_count": 7
+              },
+              {
+                "name": "호반 써밋 수원",
+                "legal_dong": "금곡동",
+                "build_year": 2017,
+                "month": "2026-11",
+                "area_sqm": 84.9843,
+                "floor": 7,
+                "price_krw": 948000000,
+                "market_krw": 960247951.6804868,
+                "trade_count": 21
+              }
+            ],
+            "basis": "금곡동 · 10년 이내 준신축 · 4개 단지 83건"
+          }
+        ]
+      },
+      "restrictions": {
+        "resale": null,
+        "residence": null
+      },
+      "notice_analysis": {
+        "status": "not_found",
+        "source_url": null,
+        "checked_at": "2026-12-19T01:00:40.144Z",
+        "parser_version": "notice-id-v4",
+        "facts": {}
+      }
+    },
+    {
+      "id": "2026000642",
+      "notice_number": "2026000642",
+      "name": "지웰 엘리움 양주 덕계역(2회차)",
+      "is_sample": false,
+      "region": {
+        "sido": "경기도",
+        "sigungu": "양주시",
+        "address": "경기도 양주시 덕계동 152번지 일원(양주 덕계공업지구 특별계획구역 복합용지2BL)"
+      },
+      "lawd_code": null,
+      "total_households": 240,
+      "housing_category": "private",
+      "announcement_date": "2026-12-18",
+      "application_start": "2026-12-28",
+      "application_end": "2026-12-30",
+      "winner_date": "2027-01-06",
+      "contract_start": "2027-01-18",
+      "contract_end": "2027-01-20",
+      "move_in_month": "202904",
+      "links": {
+        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642",
+        "homepage": "https://sales.g-well.co.kr/yjdg/",
+        "homedubu": null
+      },
+      "policy": {
+        "regulated": false,
+        "price_cap": false,
+        "public_land": false,
+        "large_land": false
+      },
+      "housing_types": [
+        {
+          "name": "49",
+          "area_sqm": 49.9922,
+          "households": 108,
+          "price_krw": 351000000
+        }
+      ],
+      "supply_options": [
+        {
+          "id": "general-first",
+          "label": "일반공급 1순위",
+          "kind": "general_first",
+          "min_account_months": 12,
+          "requires_homeless": null,
+          "requirements_complete": true,
+          "source_ref": "주택공급에 관한 규칙 제28조 및 별표 2"
+        },
+        {
+          "id": "first_home",
+          "label": "생애최초 특별공급",
+          "kind": "special_first_home",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newlywed",
+          "label": "신혼부부 특별공급",
+          "kind": "special_newlywed",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "multi_child",
+          "label": "다자녀 특별공급",
+          "kind": "special_multi_child",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newborn",
+          "label": "신생아 특별공급",
+          "kind": "special_newborn",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "elderly_parent",
+          "label": "노부모부양 특별공급",
+          "kind": "special_elderly_parent",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        }
+      ],
+      "price_gain": {
+        "status": "estimated",
+        "estimated_krw": -208976705,
+        "estimated_low_krw": -232765804,
+        "estimated_high_krw": -198290707,
+        "market_estimated_krw": 142023295,
+        "confidence": "low",
+        "housing_type": "49",
+        "basis": "덕계공업지구 · 유사면적 보완 추정 · 13개 단지 108건",
+        "comparables": [
+          {
+            "name": "양주윤중아파트",
+            "legal_dong": "덕계동",
+            "build_year": 2002,
+            "month": "2026-10",
+            "area_sqm": 52.8,
+            "floor": 9,
+            "price_krw": 150000000,
+            "market_krw": 142023295.45454547,
+            "trade_count": 15
+          },
+          {
+            "name": "성우아파트아침의미소",
+            "legal_dong": "삼숭동",
+            "build_year": 2004,
+            "month": "2026-11",
+            "area_sqm": 51.15,
+            "floor": 4,
+            "price_krw": 142000000,
+            "market_krw": 142695233.62658846,
+            "trade_count": 4
+          },
+          {
+            "name": "우리마을",
+            "legal_dong": "장흥면 부곡리",
+            "build_year": 2011,
+            "month": "2026-10",
+            "area_sqm": 49.447,
+            "floor": 8,
+            "price_krw": 145000000,
+            "market_krw": 145587736.3641879,
+            "trade_count": 4
+          },
+          {
+            "name": "봉우마을(주공5단지)",
+            "legal_dong": "덕정동",
+            "build_year": 2000,
+            "month": "2026-12",
+            "area_sqm": 49.76,
+            "floor": 20,
+            "price_krw": 145000000,
+            "market_krw": 152709292.6045016,
+            "trade_count": 12
+          },
+          {
+            "name": "주원마을(주공2단지)",
+            "legal_dong": "고암동",
+            "build_year": 2000,
+            "month": "2026-11",
+            "area_sqm": 49.71,
+            "floor": 2,
+            "price_krw": 152000000,
+            "market_krw": 155879923.55662844,
+            "trade_count": 27
+          }
+        ],
+        "by_type": [
+          {
+            "housing_type": "49",
+            "area_sqm": 49.9922,
+            "sale_price_krw": 351000000,
+            "status": "estimated",
+            "market_low_krw": 118234196,
+            "market_base_krw": 142023295,
+            "market_high_krw": 152709293,
+            "gain_low_krw": -232765804,
+            "gain_base_krw": -208976705,
+            "gain_high_krw": -198290707,
+            "confidence": "low",
+            "method": "regional_relaxed",
+            "scope": "sigungu",
+            "age_limit_years": 30,
+            "trade_count": 108,
+            "complex_count": 13,
+            "comparables": [
+              {
+                "name": "양주윤중아파트",
+                "legal_dong": "덕계동",
+                "build_year": 2002,
+                "month": "2026-10",
+                "area_sqm": 52.8,
+                "floor": 9,
+                "price_krw": 150000000,
+                "market_krw": 142023295.45454547,
+                "trade_count": 15
+              },
+              {
+                "name": "성우아파트아침의미소",
+                "legal_dong": "삼숭동",
+                "build_year": 2004,
+                "month": "2026-11",
+                "area_sqm": 51.15,
+                "floor": 4,
+                "price_krw": 142000000,
+                "market_krw": 142695233.62658846,
+                "trade_count": 4
+              },
+              {
+                "name": "우리마을",
+                "legal_dong": "장흥면 부곡리",
+                "build_year": 2011,
+                "month": "2026-10",
+                "area_sqm": 49.447,
+                "floor": 8,
+                "price_krw": 145000000,
+                "market_krw": 145587736.3641879,
+                "trade_count": 4
+              },
+              {
+                "name": "봉우마을(주공5단지)",
+                "legal_dong": "덕정동",
+                "build_year": 2000,
+                "month": "2026-12",
+                "area_sqm": 49.76,
+                "floor": 20,
+                "price_krw": 145000000,
+                "market_krw": 152709292.6045016,
+                "trade_count": 12
+              },
+              {
+                "name": "주원마을(주공2단지)",
+                "legal_dong": "고암동",
+                "build_year": 2000,
+                "month": "2026-11",
+                "area_sqm": 49.71,
+                "floor": 2,
+                "price_krw": 152000000,
+                "market_krw": 155879923.55662844,
+                "trade_count": 27
+              }
+            ],
+            "basis": "덕계공업지구 · 유사면적 보완 추정 · 13개 단지 108건"
+          }
+        ]
+      },
+      "restrictions": {
+        "resale": "6개월",
+        "residence": "없음"
+      },
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000642&pblancNo=2026000642&atchmnflSeqNo=2059170&atchmnflSn=2",
+        "checked_at": "2026-12-19T01:00:40.144Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026000642",
+        "facts": {
+          "resale": "6개월",
+          "residence": "없음",
+          "rewinning": "10년",
+          "contract_deposit": "5%",
+          "interim_payment": "60%",
+          "balance_payment": "35%"
+        },
+        "eligibility": {}
+      }
+    },
     {
       "id": "2026000646",
       "notice_number": "2026000646",
@@ -110,6 +745,22 @@
           "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000646&pblancNo=2026000646&atchmnflSeqNo=2059141&atchmnflSn=3",
+        "checked_at": "2026-12-18T01:12:23.485Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026000646",
+        "facts": {
+          "resale": "3년",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "interim_payment": "60%",
+          "balance_payment": "30%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 47698215,
@@ -118,7 +769,7 @@
         "market_estimated_krw": 627058215,
         "confidence": "high",
         "housing_type": "84A",
-        "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건",
+        "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건",
         "comparables": [
           {
             "name": "호반써밋고덕국제신도시에듀파크",
@@ -192,7 +843,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -251,7 +902,7 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           },
           {
             "housing_type": "84B",
@@ -268,7 +919,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -327,7 +978,7 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           },
           {
             "housing_type": "84C",
@@ -344,7 +995,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -403,29 +1054,13 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           }
         ]
       },
       "restrictions": {
         "resale": "3년",
         "residence": "3년"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000646&pblancNo=2026000646&atchmnflSeqNo=2059141&atchmnflSn=3",
-        "checked_at": "2026-12-18T01:12:23.485Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026000646",
-        "facts": {
-          "resale": "3년",
-          "residence": "3년",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "interim_payment": "60%",
-          "balance_payment": "30%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -531,6 +1166,22 @@
           "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000645&pblancNo=2026000645&atchmnflSeqNo=2059136&atchmnflSn=3",
+        "checked_at": "2026-12-18T01:12:23.485Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026000645",
+        "facts": {
+          "resale": "3년",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "interim_payment": "60%",
+          "balance_payment": "30%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -43829449,
@@ -787,22 +1438,6 @@
       "restrictions": {
         "resale": "3년",
         "residence": "3년"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000645&pblancNo=2026000645&atchmnflSeqNo=2059136&atchmnflSn=3",
-        "checked_at": "2026-12-18T01:12:23.485Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026000645",
-        "facts": {
-          "resale": "3년",
-          "residence": "3년",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "interim_payment": "60%",
-          "balance_payment": "30%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -908,6 +1543,22 @@
           "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000640&pblancNo=2026000640&atchmnflSeqNo=2061012&atchmnflSn=4",
+        "checked_at": "2026-12-18T01:12:23.485Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026000640",
+        "facts": {
+          "resale": "3년",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "interim_payment": "60%",
+          "balance_payment": "30%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 55598215,
@@ -916,7 +1567,7 @@
         "market_estimated_krw": 627058215,
         "confidence": "high",
         "housing_type": "84A",
-        "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건",
+        "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건",
         "comparables": [
           {
             "name": "호반써밋고덕국제신도시에듀파크",
@@ -990,7 +1641,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -1049,7 +1700,7 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           },
           {
             "housing_type": "84B",
@@ -1066,7 +1717,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -1125,7 +1776,7 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           },
           {
             "housing_type": "84C",
@@ -1142,7 +1793,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -1201,29 +1852,13 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           }
         ]
       },
       "restrictions": {
         "resale": "3년",
         "residence": "3년"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000640&pblancNo=2026000640&atchmnflSeqNo=2061012&atchmnflSn=4",
-        "checked_at": "2026-12-18T01:12:23.485Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026000640",
-        "facts": {
-          "resale": "3년",
-          "residence": "3년",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "interim_payment": "60%",
-          "balance_payment": "30%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -1332,7 +1967,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-18T01:12:23.485Z",
+        "checked_at": "2026-12-19T01:00:40.144Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -1344,7 +1979,7 @@
         "market_estimated_krw": 160272484,
         "confidence": "low",
         "housing_type": "59A",
-        "basis": "거모동 · 유사면적 보완 추정 · 9개 단지 79건",
+        "basis": "거모동 · 유사면적 보완 추정 · 9개 단지 80건",
         "comparables": [
           {
             "name": "보우",
@@ -1358,6 +1993,17 @@
             "trade_count": 5
           },
           {
+            "name": "동보",
+            "legal_dong": "거모동",
+            "build_year": 1999,
+            "month": "2026-12",
+            "area_sqm": 63.2,
+            "floor": 6,
+            "price_krw": 170000000,
+            "market_krw": 164303797.46835443,
+            "trade_count": 15
+          },
+          {
             "name": "아주3",
             "legal_dong": "거모동",
             "build_year": 1992,
@@ -1367,17 +2013,6 @@
             "price_krw": 152500000,
             "market_krw": 151263069.84525305,
             "trade_count": 8
-          },
-          {
-            "name": "동보",
-            "legal_dong": "거모동",
-            "build_year": 1999,
-            "month": "2026-10",
-            "area_sqm": 59.72,
-            "floor": 10,
-            "price_krw": 150000000,
-            "market_krw": 169421721.19680876,
-            "trade_count": 14
           },
           {
             "name": "아주4차아파트",
@@ -1494,7 +2129,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 79,
+            "trade_count": 80,
             "complex_count": 9,
             "comparables": [
               {
@@ -1509,6 +2144,17 @@
                 "trade_count": 5
               },
               {
+                "name": "동보",
+                "legal_dong": "거모동",
+                "build_year": 1999,
+                "month": "2026-12",
+                "area_sqm": 63.2,
+                "floor": 6,
+                "price_krw": 170000000,
+                "market_krw": 164303797.46835443,
+                "trade_count": 15
+              },
+              {
                 "name": "아주3",
                 "legal_dong": "거모동",
                 "build_year": 1992,
@@ -1518,17 +2164,6 @@
                 "price_krw": 152500000,
                 "market_krw": 151263069.84525305,
                 "trade_count": 8
-              },
-              {
-                "name": "동보",
-                "legal_dong": "거모동",
-                "build_year": 1999,
-                "month": "2026-10",
-                "area_sqm": 59.72,
-                "floor": 10,
-                "price_krw": 150000000,
-                "market_krw": 169421721.19680876,
-                "trade_count": 14
               },
               {
                 "name": "아주4차아파트",
@@ -1553,7 +2188,7 @@
                 "trade_count": 5
               }
             ],
-            "basis": "거모동 · 유사면적 보완 추정 · 9개 단지 79건"
+            "basis": "거모동 · 유사면적 보완 추정 · 9개 단지 80건"
           },
           {
             "housing_type": "59B",
@@ -1570,7 +2205,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 79,
+            "trade_count": 80,
             "complex_count": 9,
             "comparables": [
               {
@@ -1585,6 +2220,17 @@
                 "trade_count": 5
               },
               {
+                "name": "동보",
+                "legal_dong": "거모동",
+                "build_year": 1999,
+                "month": "2026-12",
+                "area_sqm": 63.2,
+                "floor": 6,
+                "price_krw": 170000000,
+                "market_krw": 164303797.46835443,
+                "trade_count": 15
+              },
+              {
                 "name": "아주3",
                 "legal_dong": "거모동",
                 "build_year": 1992,
@@ -1594,17 +2240,6 @@
                 "price_krw": 152500000,
                 "market_krw": 151263069.84525305,
                 "trade_count": 8
-              },
-              {
-                "name": "동보",
-                "legal_dong": "거모동",
-                "build_year": 1999,
-                "month": "2026-10",
-                "area_sqm": 59.72,
-                "floor": 10,
-                "price_krw": 150000000,
-                "market_krw": 169421721.19680876,
-                "trade_count": 14
               },
               {
                 "name": "아주4차아파트",
@@ -1629,7 +2264,7 @@
                 "trade_count": 5
               }
             ],
-            "basis": "거모동 · 유사면적 보완 추정 · 9개 단지 79건"
+            "basis": "거모동 · 유사면적 보완 추정 · 9개 단지 80건"
           }
         ]
       },
@@ -2788,7 +3423,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-18T01:12:23.485Z",
+        "checked_at": "2026-12-19T01:00:40.144Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -3016,30 +3651,19 @@
             "area_sqm": 74,
             "sale_price_krw": 542830000,
             "status": "estimated",
-            "market_low_krw": 473775020,
-            "market_base_krw": 609397212,
+            "market_low_krw": 472924318,
+            "market_base_krw": 607695808,
             "market_high_krw": 690481918,
-            "gain_low_krw": -69054980,
-            "gain_base_krw": 66567212,
+            "gain_low_krw": -69905682,
+            "gain_base_krw": 64865808,
             "gain_high_krw": 147651918,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 54,
+            "trade_count": 55,
             "complex_count": 6,
             "comparables": [
-              {
-                "name": "의정부역스카이자이",
-                "legal_dong": "의정부동",
-                "build_year": 2024,
-                "month": "2026-11",
-                "area_sqm": 76.95,
-                "floor": 28,
-                "price_krw": 599000000,
-                "market_krw": 568321223.9352591,
-                "trade_count": 4
-              },
               {
                 "name": "탑석센트럴자이",
                 "legal_dong": "용현동",
@@ -3050,6 +3674,17 @@
                 "price_krw": 655000000,
                 "market_krw": 650473200.2353535,
                 "trade_count": 17
+              },
+              {
+                "name": "의정부역스카이자이",
+                "legal_dong": "의정부동",
+                "build_year": 2024,
+                "month": "2026-12",
+                "area_sqm": 76.7,
+                "floor": 20,
+                "price_krw": 590000000,
+                "market_krw": 564918414.9184148,
+                "trade_count": 5
               },
               {
                 "name": "의정부역푸르지오더센트럴",
@@ -3085,7 +3720,7 @@
                 "trade_count": 18
               }
             ],
-            "basis": "공공주택지구 · 5년 이내 준신축 · 6개 단지 54건"
+            "basis": "공공주택지구 · 5년 이내 준신축 · 6개 단지 55건"
           },
           {
             "housing_type": "84A",
@@ -3282,7 +3917,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-18T01:12:23.485Z",
+        "checked_at": "2026-12-19T01:00:40.144Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -4660,25 +5295,14 @@
       },
       "price_gain": {
         "status": "estimated",
-        "estimated_krw": -593665373,
-        "estimated_low_krw": -653345540,
-        "estimated_high_krw": -547104592,
-        "market_estimated_krw": 411134627,
+        "estimated_krw": -514687679,
+        "estimated_low_krw": -565966579,
+        "estimated_high_krw": -470170878,
+        "market_estimated_krw": 368812321,
         "confidence": "low",
-        "housing_type": "37C",
-        "basis": "서초동 · 유사면적 보완 추정 · 11개 단지 50건",
+        "housing_type": "35",
+        "basis": "서초동 · 유사면적 보완 추정 · 11개 단지 49건",
         "comparables": [
-          {
-            "name": "한라비발디스튜디오193",
-            "legal_dong": "서초동",
-            "build_year": 2013,
-            "month": "2026-08",
-            "area_sqm": 32.98,
-            "floor": 11,
-            "price_krw": 360000000,
-            "market_krw": 411134627.04669493,
-            "trade_count": 1
-          },
           {
             "name": "서초자연인아파트(102동)",
             "legal_dong": "서초동",
@@ -4687,19 +5311,30 @@
             "area_sqm": 38.31,
             "floor": 3,
             "price_krw": 400000000,
-            "market_krw": 393260245.3667449,
+            "market_krw": 368812320.5429391,
             "trade_count": 1
           },
           {
             "name": "풍림아이원플러스",
             "legal_dong": "서초동",
             "build_year": 2004,
-            "month": "2026-11",
+            "month": "2026-05",
             "area_sqm": 35.903,
-            "floor": 10,
-            "price_krw": 350000000,
-            "market_krw": 377479832.2086237,
-            "trade_count": 3
+            "floor": 9,
+            "price_krw": 365000000,
+            "market_krw": 356558244.878051,
+            "trade_count": 2
+          },
+          {
+            "name": "한라비발디스튜디오193",
+            "legal_dong": "서초동",
+            "build_year": 2013,
+            "month": "2026-08",
+            "area_sqm": 32.98,
+            "floor": 11,
+            "price_krw": 360000000,
+            "market_krw": 385575500.3032141,
+            "trade_count": 1
           },
           {
             "name": "래미안서초유니빌",
@@ -4709,19 +5344,19 @@
             "area_sqm": 34.052,
             "floor": 10,
             "price_krw": 399000000,
-            "market_krw": 444863296.2032943,
-            "trade_count": 7
+            "market_krw": 405394080.85972846,
+            "trade_count": 4
           },
           {
-            "name": "대림서초리시온",
+            "name": "밀라텔쉐르빌",
             "legal_dong": "서초동",
-            "build_year": 2003,
-            "month": "2026-09",
-            "area_sqm": 42.21,
-            "floor": 14,
-            "price_krw": 550000000,
-            "market_krw": 449189028.0262373,
-            "trade_count": 5
+            "build_year": 2001,
+            "month": "2026-10",
+            "area_sqm": 32.66,
+            "floor": 9,
+            "price_krw": 325000000,
+            "market_krw": 329868799.7550521,
+            "trade_count": 2
           }
         ],
         "by_type": [
@@ -4758,12 +5393,12 @@
                 "name": "풍림아이원플러스",
                 "legal_dong": "서초동",
                 "build_year": 2004,
-                "month": "2026-11",
+                "month": "2026-05",
                 "area_sqm": 35.903,
-                "floor": 10,
-                "price_krw": 350000000,
-                "market_krw": 354012932.950264,
-                "trade_count": 3
+                "floor": 9,
+                "price_krw": 365000000,
+                "market_krw": 356558244.878051,
+                "trade_count": 2
               },
               {
                 "name": "한라비발디스튜디오193",
@@ -4806,17 +5441,17 @@
             "area_sqm": 37.919,
             "sale_price_krw": 1018200000,
             "status": "estimated",
-            "market_low_krw": 340728634,
+            "market_low_krw": 341411728,
             "market_base_krw": 404915095,
-            "market_high_krw": 451135470,
-            "gain_low_krw": -677471366,
+            "market_high_krw": 450106733,
+            "gain_low_krw": -676788272,
             "gain_base_krw": -613284905,
-            "gain_high_krw": -567064530,
+            "gain_high_krw": -568093267,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 49,
+            "trade_count": 48,
             "complex_count": 10,
             "comparables": [
               {
@@ -4845,12 +5480,12 @@
                 "name": "풍림아이원플러스",
                 "legal_dong": "서초동",
                 "build_year": 2004,
-                "month": "2026-11",
+                "month": "2026-05",
                 "area_sqm": 35.903,
-                "floor": 10,
-                "price_krw": 350000000,
-                "market_krw": 380030473.191435,
-                "trade_count": 3
+                "floor": 9,
+                "price_krw": 365000000,
+                "market_krw": 382762848.2159164,
+                "trade_count": 2
               },
               {
                 "name": "래미안서초유니빌",
@@ -4860,8 +5495,8 @@
                 "area_sqm": 34.052,
                 "floor": 10,
                 "price_krw": 399000000,
-                "market_krw": 447869248.9939523,
-                "trade_count": 7
+                "market_krw": 443754302.24362737,
+                "trade_count": 6
               },
               {
                 "name": "대림서초리시온",
@@ -4875,24 +5510,24 @@
                 "trade_count": 5
               }
             ],
-            "basis": "서초동 · 유사면적 보완 추정 · 10개 단지 49건"
+            "basis": "서초동 · 유사면적 보완 추정 · 10개 단지 48건"
           },
           {
             "housing_type": "37B",
             "area_sqm": 37.8344,
             "sale_price_krw": 1019700000,
             "status": "estimated",
-            "market_low_krw": 339968444,
+            "market_low_krw": 340650014,
             "market_base_krw": 404011700,
-            "market_high_krw": 450128954,
-            "gain_low_krw": -679731556,
+            "market_high_krw": 449102513,
+            "gain_low_krw": -679049986,
             "gain_base_krw": -615688300,
-            "gain_high_krw": -569571046,
+            "gain_high_krw": -570597487,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 49,
+            "trade_count": 48,
             "complex_count": 10,
             "comparables": [
               {
@@ -4921,12 +5556,12 @@
                 "name": "풍림아이원플러스",
                 "legal_dong": "서초동",
                 "build_year": 2004,
-                "month": "2026-11",
+                "month": "2026-05",
                 "area_sqm": 35.903,
-                "floor": 10,
-                "price_krw": 350000000,
-                "market_krw": 379182598.03565574,
-                "trade_count": 3
+                "floor": 9,
+                "price_krw": 365000000,
+                "market_krw": 381908876.9361077,
+                "trade_count": 2
               },
               {
                 "name": "래미안서초유니빌",
@@ -4936,8 +5571,8 @@
                 "area_sqm": 34.052,
                 "floor": 10,
                 "price_krw": 399000000,
-                "market_krw": 446870020.67925817,
-                "trade_count": 7
+                "market_krw": 442764254.6693293,
+                "trade_count": 6
               },
               {
                 "name": "대림서초리시온",
@@ -4951,24 +5586,24 @@
                 "trade_count": 5
               }
             ],
-            "basis": "서초동 · 유사면적 보완 추정 · 10개 단지 49건"
+            "basis": "서초동 · 유사면적 보완 추정 · 10개 단지 48건"
           },
           {
             "housing_type": "37C",
             "area_sqm": 37.6645,
             "sale_price_krw": 1004800000,
             "status": "estimated",
-            "market_low_krw": 351454460,
+            "market_low_krw": 352811478,
             "market_base_krw": 411134627,
             "market_high_krw": 457695408,
-            "gain_low_krw": -653345540,
+            "gain_low_krw": -651988522,
             "gain_base_krw": -593665373,
             "gain_high_krw": -547104592,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 50,
+            "trade_count": 49,
             "complex_count": 11,
             "comparables": [
               {
@@ -4994,17 +5629,6 @@
                 "trade_count": 1
               },
               {
-                "name": "풍림아이원플러스",
-                "legal_dong": "서초동",
-                "build_year": 2004,
-                "month": "2026-11",
-                "area_sqm": 35.903,
-                "floor": 10,
-                "price_krw": 350000000,
-                "market_krw": 377479832.2086237,
-                "trade_count": 3
-              },
-              {
                 "name": "래미안서초유니빌",
                 "legal_dong": "서초동",
                 "build_year": 2003,
@@ -5012,8 +5636,19 @@
                 "area_sqm": 34.052,
                 "floor": 10,
                 "price_krw": 399000000,
-                "market_krw": 444863296.2032943,
-                "trade_count": 7
+                "market_krw": 440775967.6377305,
+                "trade_count": 6
+              },
+              {
+                "name": "풍림아이원플러스",
+                "legal_dong": "서초동",
+                "build_year": 2004,
+                "month": "2026-05",
+                "area_sqm": 35.903,
+                "floor": 9,
+                "price_krw": 365000000,
+                "market_krw": 380193868.4202743,
+                "trade_count": 2
               },
               {
                 "name": "대림서초리시온",
@@ -5027,26 +5662,37 @@
                 "trade_count": 5
               }
             ],
-            "basis": "서초동 · 유사면적 보완 추정 · 11개 단지 50건"
+            "basis": "서초동 · 유사면적 보완 추정 · 11개 단지 49건"
           },
           {
             "housing_type": "39B",
             "area_sqm": 39.9628,
             "sale_price_krw": 1092600000,
             "status": "estimated",
-            "market_low_krw": 355554470,
-            "market_base_krw": 407591053,
-            "market_high_krw": 475452155,
-            "gain_low_krw": -737045530,
-            "gain_base_krw": -685008947,
-            "gain_high_krw": -617147845,
+            "market_low_krw": 356364494,
+            "market_base_krw": 411765091,
+            "market_high_krw": 457607371,
+            "gain_low_krw": -736235506,
+            "gain_base_krw": -680834909,
+            "gain_high_krw": -634992629,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 38,
+            "trade_count": 37,
             "complex_count": 8,
             "comparables": [
+              {
+                "name": "풍림아이원플러스",
+                "legal_dong": "서초동",
+                "build_year": 2004,
+                "month": "2026-05",
+                "area_sqm": 35.903,
+                "floor": 9,
+                "price_krw": 365000000,
+                "market_krw": 406273069.1028605,
+                "trade_count": 1
+              },
               {
                 "name": "서초자연인아파트(102동)",
                 "legal_dong": "서초동",
@@ -5059,15 +5705,15 @@
                 "trade_count": 1
               },
               {
-                "name": "풍림아이원플러스",
+                "name": "래미안서초유니빌",
                 "legal_dong": "서초동",
-                "build_year": 2004,
-                "month": "2026-11",
-                "area_sqm": 35.903,
-                "floor": 10,
-                "price_krw": 350000000,
-                "market_krw": 397924992.34047294,
-                "trade_count": 2
+                "build_year": 2003,
+                "month": "2026-07",
+                "area_sqm": 41.999,
+                "floor": 22,
+                "price_krw": 500000000,
+                "market_krw": 439187709.8570576,
+                "trade_count": 4
               },
               {
                 "name": "서초이오빌",
@@ -5081,29 +5727,18 @@
                 "trade_count": 11
               },
               {
-                "name": "래미안서초유니빌",
+                "name": "서초대우아이빌",
                 "legal_dong": "서초동",
                 "build_year": 2003,
-                "month": "2026-07",
-                "area_sqm": 41.999,
-                "floor": 22,
-                "price_krw": 500000000,
-                "market_krw": 462980754.60642236,
-                "trade_count": 5
-              },
-              {
-                "name": "서초동삼성쉐르빌2",
-                "legal_dong": "서초동",
-                "build_year": 2002,
                 "month": "2026-11",
-                "area_sqm": 35.22,
-                "floor": 12,
-                "price_krw": 265000000,
-                "market_krw": 319407387.8478138,
-                "trade_count": 13
+                "area_sqm": 37.777,
+                "floor": 4,
+                "price_krw": 298000000,
+                "market_krw": 322647483.9187865,
+                "trade_count": 4
               }
             ],
-            "basis": "서초동 · 유사면적 보완 추정 · 8개 단지 38건"
+            "basis": "서초동 · 유사면적 보완 추정 · 8개 단지 37건"
           },
           {
             "housing_type": "46",
@@ -5111,27 +5746,27 @@
             "sale_price_krw": 1173400000,
             "status": "estimated",
             "market_low_krw": 500848717,
-            "market_base_krw": 555140925,
+            "market_base_krw": 565137842,
             "market_high_krw": 673311235,
             "gain_low_krw": -672551283,
-            "gain_base_krw": -618259075,
+            "gain_base_krw": -608262158,
             "gain_high_krw": -500088765,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 64,
+            "trade_count": 65,
             "complex_count": 8,
             "comparables": [
               {
                 "name": "래미안서초유니빌",
                 "legal_dong": "서초동",
                 "build_year": 2003,
-                "month": "2026-10",
-                "area_sqm": 50.19,
-                "floor": 10,
-                "price_krw": 665000000,
-                "market_krw": 556154908.4502012,
+                "month": "2026-11",
+                "area_sqm": 45.255,
+                "floor": 11,
+                "price_krw": 577500000,
+                "market_krw": 576148741.9281168,
                 "trade_count": 19
               },
               {
@@ -5149,12 +5784,12 @@
                 "name": "대림서초리시온",
                 "legal_dong": "서초동",
                 "build_year": 2003,
-                "month": "2026-10",
+                "month": "2026-12",
                 "area_sqm": 49.92,
-                "floor": 8,
-                "price_krw": 560000000,
+                "floor": 6,
+                "price_krw": 530000000,
                 "market_krw": 528735647.0352564,
-                "trade_count": 20
+                "trade_count": 21
               },
               {
                 "name": "밀라텔쉐르빌",
@@ -5179,7 +5814,7 @@
                 "trade_count": 3
               }
             ],
-            "basis": "서초동 · 유사면적 보완 추정 · 8개 단지 64건"
+            "basis": "서초동 · 유사면적 보완 추정 · 8개 단지 65건"
           }
         ]
       },
@@ -6320,7 +6955,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-18T01:12:23.485Z",
+        "checked_at": "2026-12-19T01:00:40.144Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -8430,15 +9065,15 @@
             "status": "estimated",
             "market_low_krw": 1446180662,
             "market_base_krw": 1946657498,
-            "market_high_krw": 2150109432,
+            "market_high_krw": 2170155510,
             "gain_low_krw": -452249338,
             "gain_base_krw": 48227498,
-            "gain_high_krw": 251679432,
+            "gain_high_krw": 271725510,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 10,
-            "trade_count": 11,
+            "trade_count": 12,
             "complex_count": 4,
             "comparables": [
               {
@@ -8467,12 +9102,12 @@
                 "name": "경희궁자이(2단지)",
                 "legal_dong": "홍파동",
                 "build_year": 2017,
-                "month": "2026-09",
+                "month": "2026-11",
                 "area_sqm": 59.8547,
-                "floor": 18,
-                "price_krw": 2365000000,
-                "market_krw": 2200057088.2487087,
-                "trade_count": 7
+                "floor": 5,
+                "price_krw": 2250000000,
+                "market_krw": 2280241401.2600517,
+                "trade_count": 8
               },
               {
                 "name": "마운틴뷰",
@@ -8486,7 +9121,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "종로구 · 10년 이내 준신축 · 4개 단지 11건"
+            "basis": "종로구 · 10년 이내 준신축 · 4개 단지 12건"
           },
           {
             "housing_type": "84A",
@@ -8743,11 +9378,11 @@
         "status": "estimated",
         "estimated_krw": -836413265,
         "estimated_low_krw": -970225917,
-        "estimated_high_krw": -784828962,
+        "estimated_high_krw": -779729125,
         "market_estimated_krw": 571986735,
         "confidence": "low",
         "housing_type": "104",
-        "basis": "상록구 · 유사면적 보완 추정 · 12개 단지 88건",
+        "basis": "상록구 · 유사면적 보완 추정 · 12개 단지 90건",
         "comparables": [
           {
             "name": "늘푸른",
@@ -8786,12 +9421,12 @@
             "name": "안산고잔6차푸르지오",
             "legal_dong": "사동",
             "build_year": 2005,
-            "month": "2026-10",
+            "month": "2026-12",
             "area_sqm": 100.207,
-            "floor": 19,
-            "price_krw": 593000000,
-            "market_krw": 614595811.6698434,
-            "trade_count": 16
+            "floor": 18,
+            "price_krw": 595000000,
+            "market_krw": 621395595.1181056,
+            "trade_count": 17
           },
           {
             "name": "안산고잔9차푸르지오",
@@ -8811,30 +9446,19 @@
             "area_sqm": 84.8861,
             "sale_price_krw": 1105000000,
             "status": "estimated",
-            "market_low_krw": 438343383,
-            "market_base_krw": 490385758,
+            "market_low_krw": 439092995,
+            "market_base_krw": 490885500,
             "market_high_krw": 590005426,
-            "gain_low_krw": -666656617,
-            "gain_base_krw": -614614242,
+            "gain_low_krw": -665907005,
+            "gain_base_krw": -614114500,
             "gain_high_krw": -514994574,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 78,
+            "trade_count": 79,
             "complex_count": 4,
             "comparables": [
-              {
-                "name": "선경",
-                "legal_dong": "성포동",
-                "build_year": 1990,
-                "month": "2026-11",
-                "area_sqm": 84.93,
-                "floor": 13,
-                "price_krw": 435000000,
-                "market_krw": 452266104.4389497,
-                "trade_count": 34
-              },
               {
                 "name": "주공4",
                 "legal_dong": "성포동",
@@ -8845,6 +9469,17 @@
                 "price_krw": 560000000,
                 "market_krw": 528505411.8773947,
                 "trade_count": 11
+              },
+              {
+                "name": "선경",
+                "legal_dong": "성포동",
+                "build_year": 1990,
+                "month": "2026-12",
+                "area_sqm": 84.93,
+                "floor": 12,
+                "price_krw": 478000000,
+                "market_krw": 453265587.5426822,
+                "trade_count": 35
               },
               {
                 "name": "예술인",
@@ -8869,36 +9504,36 @@
                 "trade_count": 23
               }
             ],
-            "basis": "성포동 · 유사면적 보완 추정 · 4개 단지 78건"
+            "basis": "성포동 · 유사면적 보완 추정 · 4개 단지 79건"
           },
           {
             "housing_type": "84B",
             "area_sqm": 84.958,
             "sale_price_krw": 1105000000,
             "status": "estimated",
-            "market_low_krw": 438714667,
-            "market_base_krw": 490801123,
+            "market_low_krw": 439464914,
+            "market_base_krw": 491301288,
             "market_high_krw": 590505171,
-            "gain_low_krw": -666285333,
-            "gain_base_krw": -614198877,
+            "gain_low_krw": -665535086,
+            "gain_base_krw": -613698712,
             "gain_high_krw": -514494829,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 78,
+            "trade_count": 79,
             "complex_count": 4,
             "comparables": [
               {
                 "name": "선경",
                 "legal_dong": "성포동",
                 "build_year": 1990,
-                "month": "2026-11",
+                "month": "2026-12",
                 "area_sqm": 84.93,
-                "floor": 13,
-                "price_krw": 435000000,
-                "market_krw": 452649181.67902976,
-                "trade_count": 34
+                "floor": 12,
+                "price_krw": 478000000,
+                "market_krw": 453649511.36229837,
+                "trade_count": 35
               },
               {
                 "name": "주공4",
@@ -8934,26 +9569,37 @@
                 "trade_count": 23
               }
             ],
-            "basis": "성포동 · 유사면적 보완 추정 · 4개 단지 78건"
+            "basis": "성포동 · 유사면적 보완 추정 · 4개 단지 79건"
           },
           {
             "housing_type": "84C",
             "area_sqm": 84.87,
             "sale_price_krw": 1099000000,
             "status": "estimated",
-            "market_low_krw": 438260244,
-            "market_base_krw": 490292749,
+            "market_low_krw": 439009714,
+            "market_base_krw": 490792395,
             "market_high_krw": 589893522,
-            "gain_low_krw": -660739756,
-            "gain_base_krw": -608707251,
+            "gain_low_krw": -659990286,
+            "gain_base_krw": -608207605,
             "gain_high_krw": -509106478,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 78,
+            "trade_count": 79,
             "complex_count": 4,
             "comparables": [
+              {
+                "name": "선경",
+                "legal_dong": "성포동",
+                "build_year": 1990,
+                "month": "2026-12",
+                "area_sqm": 84.93,
+                "floor": 12,
+                "price_krw": 478000000,
+                "market_krw": 453179618.5093607,
+                "trade_count": 35
+              },
               {
                 "name": "주공4",
                 "legal_dong": "성포동",
@@ -8964,17 +9610,6 @@
                 "price_krw": 560000000,
                 "market_krw": 528405172.41379315,
                 "trade_count": 11
-              },
-              {
-                "name": "선경",
-                "legal_dong": "성포동",
-                "build_year": 1990,
-                "month": "2026-11",
-                "area_sqm": 84.93,
-                "floor": 13,
-                "price_krw": 435000000,
-                "market_krw": 452180324.9735076,
-                "trade_count": 34
               },
               {
                 "name": "예술인",
@@ -8999,7 +9634,7 @@
                 "trade_count": 23
               }
             ],
-            "basis": "성포동 · 유사면적 보완 추정 · 4개 단지 78건"
+            "basis": "성포동 · 유사면적 보완 추정 · 4개 단지 79건"
           },
           {
             "housing_type": "99A",
@@ -9008,15 +9643,15 @@
             "status": "estimated",
             "market_low_krw": 463596434,
             "market_base_krw": 560878003,
-            "market_high_krw": 602807202,
+            "market_high_krw": 606047248,
             "gain_low_krw": -808403566,
             "gain_base_krw": -711121997,
-            "gain_high_krw": -669192798,
+            "gain_high_krw": -665952752,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 83,
+            "trade_count": 85,
             "complex_count": 11,
             "comparables": [
               {
@@ -9045,12 +9680,12 @@
                 "name": "안산고잔6차푸르지오",
                 "legal_dong": "사동",
                 "build_year": 2005,
-                "month": "2026-10",
+                "month": "2026-12",
                 "area_sqm": 100.207,
-                "floor": 19,
-                "price_krw": 593000000,
-                "market_krw": 585700687.077749,
-                "trade_count": 16
+                "floor": 18,
+                "price_krw": 595000000,
+                "market_krw": 592180779.7858434,
+                "trade_count": 17
               },
               {
                 "name": "늘푸른",
@@ -9075,7 +9710,7 @@
                 "trade_count": 15
               }
             ],
-            "basis": "상록구 · 유사면적 보완 추정 · 11개 단지 83건"
+            "basis": "상록구 · 유사면적 보완 추정 · 11개 단지 85건"
           },
           {
             "housing_type": "99B",
@@ -9084,15 +9719,15 @@
             "status": "estimated",
             "market_low_krw": 463602931,
             "market_base_krw": 560885863,
-            "market_high_krw": 602815649,
+            "market_high_krw": 606055741,
             "gain_low_krw": -778397069,
             "gain_base_krw": -681114137,
-            "gain_high_krw": -639184351,
+            "gain_high_krw": -635944259,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 83,
+            "trade_count": 85,
             "complex_count": 11,
             "comparables": [
               {
@@ -9121,12 +9756,12 @@
                 "name": "안산고잔6차푸르지오",
                 "legal_dong": "사동",
                 "build_year": 2005,
-                "month": "2026-10",
+                "month": "2026-12",
                 "area_sqm": 100.207,
-                "floor": 19,
-                "price_krw": 593000000,
-                "market_krw": 585708895.0871696,
-                "trade_count": 16
+                "floor": 18,
+                "price_krw": 595000000,
+                "market_krw": 592189078.607283,
+                "trade_count": 17
               },
               {
                 "name": "늘푸른",
@@ -9151,7 +9786,7 @@
                 "trade_count": 15
               }
             ],
-            "basis": "상록구 · 유사면적 보완 추정 · 11개 단지 83건"
+            "basis": "상록구 · 유사면적 보완 추정 · 11개 단지 85건"
           },
           {
             "housing_type": "104",
@@ -9160,15 +9795,15 @@
             "status": "estimated",
             "market_low_krw": 438174083,
             "market_base_krw": 571986735,
-            "market_high_krw": 623571038,
+            "market_high_krw": 628670875,
             "gain_low_krw": -970225917,
             "gain_base_krw": -836413265,
-            "gain_high_krw": -784828962,
+            "gain_high_krw": -779729125,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 88,
+            "trade_count": 90,
             "complex_count": 12,
             "comparables": [
               {
@@ -9208,12 +9843,12 @@
                 "name": "안산고잔6차푸르지오",
                 "legal_dong": "사동",
                 "build_year": 2005,
-                "month": "2026-10",
+                "month": "2026-12",
                 "area_sqm": 100.207,
-                "floor": 19,
-                "price_krw": 593000000,
-                "market_krw": 614595811.6698434,
-                "trade_count": 16
+                "floor": 18,
+                "price_krw": 595000000,
+                "market_krw": 621395595.1181056,
+                "trade_count": 17
               },
               {
                 "name": "안산고잔9차푸르지오",
@@ -9227,7 +9862,7 @@
                 "trade_count": 15
               }
             ],
-            "basis": "상록구 · 유사면적 보완 추정 · 12개 단지 88건"
+            "basis": "상록구 · 유사면적 보완 추정 · 12개 단지 90건"
           }
         ]
       },
@@ -9988,16 +10623,16 @@
             "sale_price_krw": 433900000,
             "status": "estimated",
             "market_low_krw": 426395107,
-            "market_base_krw": 464575711,
-            "market_high_krw": 466208512,
+            "market_base_krw": 464327073,
+            "market_high_krw": 465006441,
             "gain_low_krw": -7504893,
-            "gain_base_krw": 30675711,
-            "gain_high_krw": 32308512,
+            "gain_base_krw": 30427073,
+            "gain_high_krw": 31106441,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 74,
+            "trade_count": 75,
             "complex_count": 4,
             "comparables": [
               {
@@ -10012,6 +10647,17 @@
                 "trade_count": 29
               },
               {
+                "name": "장현더포레마제",
+                "legal_dong": "장곡동",
+                "build_year": 2023,
+                "month": "2026-12",
+                "area_sqm": 55.99,
+                "floor": 13,
+                "price_krw": 468000000,
+                "market_krw": 464882121.80746555,
+                "trade_count": 17
+              },
+              {
                 "name": "엘에이치트리플센텀",
                 "legal_dong": "장현동",
                 "build_year": 2022,
@@ -10021,17 +10667,6 @@
                 "price_krw": 503000000,
                 "market_krw": 465379397.7189106,
                 "trade_count": 25
-              },
-              {
-                "name": "장현더포레마제",
-                "legal_dong": "장곡동",
-                "build_year": 2023,
-                "month": "2026-12",
-                "area_sqm": 55.99,
-                "floor": 20,
-                "price_krw": 478500000,
-                "market_krw": 468695853.8788392,
-                "trade_count": 16
               },
               {
                 "name": "시흥월곶역블루밍더마크",
@@ -10045,7 +10680,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "거모지구 · 5년 이내 준신축 · 4개 단지 74건"
+            "basis": "거모지구 · 5년 이내 준신축 · 4개 단지 75건"
           },
           {
             "housing_type": "59A",
@@ -11530,30 +12165,19 @@
             "area_sqm": 70.964,
             "sale_price_krw": 1101000000,
             "status": "estimated",
-            "market_low_krw": 527168480,
-            "market_base_krw": 575231079,
-            "market_high_krw": 631782952,
-            "gain_low_krw": -573831520,
-            "gain_base_krw": -525768921,
-            "gain_high_krw": -469217048,
+            "market_low_krw": 502928918,
+            "market_base_krw": 531402653,
+            "market_high_krw": 585606149,
+            "gain_low_krw": -598071082,
+            "gain_base_krw": -569597347,
+            "gain_high_krw": -515393851,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 5,
-            "complex_count": 4,
+            "trade_count": 7,
+            "complex_count": 6,
             "comparables": [
-              {
-                "name": "동구햇살아파트101동",
-                "legal_dong": "중화동",
-                "build_year": 2001,
-                "month": "2026-07",
-                "area_sqm": 75.61,
-                "floor": 2,
-                "price_krw": 635000000,
-                "market_krw": 595981219.4154212,
-                "trade_count": 1
-              },
               {
                 "name": "극동",
                 "legal_dong": "중화동",
@@ -11566,6 +12190,39 @@
                 "trade_count": 1
               },
               {
+                "name": "태솔",
+                "legal_dong": "중화동",
+                "build_year": 2006,
+                "month": "2026-08",
+                "area_sqm": 73.99,
+                "floor": 5,
+                "price_krw": 530000000,
+                "market_krw": 508324368.1578592,
+                "trade_count": 1
+              },
+              {
+                "name": "한영(102)",
+                "legal_dong": "중화동",
+                "build_year": 2003,
+                "month": "2026-09",
+                "area_sqm": 72.22,
+                "floor": 4,
+                "price_krw": 510000000,
+                "market_krw": 501130434.7826087,
+                "trade_count": 1
+              },
+              {
+                "name": "동구햇살아파트101동",
+                "legal_dong": "중화동",
+                "build_year": 2001,
+                "month": "2026-07",
+                "area_sqm": 75.61,
+                "floor": 2,
+                "price_krw": 635000000,
+                "market_krw": 595981219.4154212,
+                "trade_count": 1
+              },
+              {
                 "name": "한영(104)",
                 "legal_dong": "중화동",
                 "build_year": 2003,
@@ -11575,20 +12232,9 @@
                 "price_krw": 440000000,
                 "market_krw": 445231107.5613382,
                 "trade_count": 2
-              },
-              {
-                "name": "청광플러스원",
-                "legal_dong": "중화동",
-                "build_year": 2007,
-                "month": "2026-08",
-                "area_sqm": 73.25,
-                "floor": 14,
-                "price_krw": 763000000,
-                "market_krw": 739188150.1706485,
-                "trade_count": 1
               }
             ],
-            "basis": "중화동 · 유사면적 보완 추정 · 4개 단지 5건"
+            "basis": "중화동 · 유사면적 보완 추정 · 6개 단지 7건"
           },
           {
             "housing_type": "73T",
@@ -12092,7 +12738,7 @@
         "market_estimated_krw": 235266160,
         "confidence": "low",
         "housing_type": "55O",
-        "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2227건",
+        "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2230건",
         "comparables": [
           {
             "name": "신성푸른솔",
@@ -12231,7 +12877,7 @@
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 2227,
+            "trade_count": 2230,
             "complex_count": 167,
             "comparables": [
               {
@@ -12290,7 +12936,7 @@
                 "trade_count": 23
               }
             ],
-            "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2227건"
+            "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2230건"
           }
         ]
       },
@@ -13472,11 +14118,11 @@
         "status": "estimated",
         "estimated_krw": 574832542,
         "estimated_low_krw": 458659317,
-        "estimated_high_krw": 699309471,
+        "estimated_high_krw": 726752781,
         "market_estimated_krw": 1524132542,
         "confidence": "high",
         "housing_type": "84A",
-        "basis": "원천동 · 10년 이내 준신축 · 4개 단지 97건",
+        "basis": "원천동 · 10년 이내 준신축 · 4개 단지 99건",
         "comparables": [
           {
             "name": "광교아이파크",
@@ -13506,21 +14152,21 @@
             "build_year": 2023,
             "month": "2026-12",
             "area_sqm": 84.9839,
-            "floor": 18,
-            "price_krw": 1140000000,
+            "floor": 16,
+            "price_krw": 970000000,
             "market_krw": 1060654407.0478206,
-            "trade_count": 38
+            "trade_count": 39
           },
           {
             "name": "광교중흥에스클래스",
             "legal_dong": "원천동",
             "build_year": 2019,
-            "month": "2026-10",
+            "month": "2026-12",
             "area_sqm": 84.9388,
-            "floor": 49,
-            "price_krw": 2120000000,
-            "market_krw": 2020825494.3559363,
-            "trade_count": 35
+            "floor": 33,
+            "price_krw": 2150000000,
+            "market_krw": 2130598731.0863824,
+            "trade_count": 36
           }
         ],
         "by_type": [
@@ -13531,15 +14177,15 @@
             "status": "estimated",
             "market_low_krw": 1407959317,
             "market_base_krw": 1524132542,
-            "market_high_krw": 1648609471,
+            "market_high_krw": 1676052781,
             "gain_low_krw": 458659317,
             "gain_base_krw": 574832542,
-            "gain_high_krw": 699309471,
+            "gain_high_krw": 726752781,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 97,
+            "trade_count": 99,
             "complex_count": 4,
             "comparables": [
               {
@@ -13570,24 +14216,24 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.9839,
-                "floor": 18,
-                "price_krw": 1140000000,
+                "floor": 16,
+                "price_krw": 970000000,
                 "market_krw": 1060654407.0478206,
-                "trade_count": 38
+                "trade_count": 39
               },
               {
                 "name": "광교중흥에스클래스",
                 "legal_dong": "원천동",
                 "build_year": 2019,
-                "month": "2026-10",
+                "month": "2026-12",
                 "area_sqm": 84.9388,
-                "floor": 49,
-                "price_krw": 2120000000,
-                "market_krw": 2020825494.3559363,
-                "trade_count": 35
+                "floor": 33,
+                "price_krw": 2150000000,
+                "market_krw": 2130598731.0863824,
+                "trade_count": 36
               }
             ],
-            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 97건"
+            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 99건"
           },
           {
             "housing_type": "84B",
@@ -13596,15 +14242,15 @@
             "status": "estimated",
             "market_low_krw": 1408826380,
             "market_base_krw": 1525071148,
-            "market_high_krw": 1649624734,
+            "market_high_krw": 1677084944,
             "gain_low_krw": 459926380,
             "gain_base_krw": 576171148,
-            "gain_high_krw": 700724734,
+            "gain_high_krw": 728184944,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 97,
+            "trade_count": 99,
             "complex_count": 4,
             "comparables": [
               {
@@ -13635,24 +14281,24 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.9839,
-                "floor": 18,
-                "price_krw": 1140000000,
+                "floor": 16,
+                "price_krw": 970000000,
                 "market_krw": 1061307589.4837914,
-                "trade_count": 38
+                "trade_count": 39
               },
               {
                 "name": "광교중흥에스클래스",
                 "legal_dong": "원천동",
                 "build_year": 2019,
-                "month": "2026-10",
+                "month": "2026-12",
                 "area_sqm": 84.9388,
-                "floor": 49,
-                "price_krw": 2120000000,
-                "market_krw": 2022069978.6199005,
-                "trade_count": 35
+                "floor": 33,
+                "price_krw": 2150000000,
+                "market_krw": 2131910816.9646852,
+                "trade_count": 36
               }
             ],
-            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 97건"
+            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 99건"
           },
           {
             "housing_type": "84C",
@@ -13661,15 +14307,15 @@
             "status": "estimated",
             "market_low_krw": 1405559114,
             "market_base_krw": 1521534294,
-            "market_high_krw": 1645799022,
+            "market_high_krw": 1673195548,
             "gain_low_krw": 466959114,
             "gain_base_krw": 582934294,
-            "gain_high_krw": 707199022,
+            "gain_high_krw": 734595548,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 97,
+            "trade_count": 99,
             "complex_count": 4,
             "comparables": [
               {
@@ -13700,24 +14346,24 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.9839,
-                "floor": 18,
-                "price_krw": 1140000000,
+                "floor": 16,
+                "price_krw": 970000000,
                 "market_krw": 1058846267.9290893,
-                "trade_count": 38
+                "trade_count": 39
               },
               {
                 "name": "광교중흥에스클래스",
                 "legal_dong": "원천동",
                 "build_year": 2019,
-                "month": "2026-10",
+                "month": "2026-12",
                 "area_sqm": 84.9388,
-                "floor": 49,
-                "price_krw": 2120000000,
-                "market_krw": 2017380513.9700584,
-                "trade_count": 35
+                "floor": 33,
+                "price_krw": 2150000000,
+                "market_krw": 2126966615.9634938,
+                "trade_count": 36
               }
             ],
-            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 97건"
+            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 99건"
           }
         ]
       },
@@ -13865,7 +14511,7 @@
         "market_estimated_krw": 423564454,
         "confidence": "low",
         "housing_type": "59A",
-        "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 131건",
+        "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 132건",
         "comparables": [
           {
             "name": "아주",
@@ -13939,7 +14585,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 131,
+            "trade_count": 132,
             "complex_count": 6,
             "comparables": [
               {
@@ -13998,7 +14644,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 131건"
+            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 132건"
           },
           {
             "housing_type": "59B",
@@ -14015,7 +14661,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 131,
+            "trade_count": 132,
             "complex_count": 6,
             "comparables": [
               {
@@ -14074,7 +14720,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 131건"
+            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 132건"
           },
           {
             "housing_type": "59C",
@@ -14091,7 +14737,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 131,
+            "trade_count": 132,
             "complex_count": 6,
             "comparables": [
               {
@@ -14150,7 +14796,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 131건"
+            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 132건"
           },
           {
             "housing_type": "59D",
@@ -14167,7 +14813,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 131,
+            "trade_count": 132,
             "complex_count": 6,
             "comparables": [
               {
@@ -14226,7 +14872,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 131건"
+            "basis": "원천동 · 유사면적 보완 추정 · 6개 단지 132건"
           }
         ]
       },
@@ -14397,12 +15043,12 @@
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -86083999,
-        "estimated_low_krw": -188924091,
+        "estimated_low_krw": -179703223,
         "estimated_high_krw": 35494758,
         "market_estimated_krw": 505216001,
         "confidence": "medium",
         "housing_type": "84A",
-        "basis": "국제화계획지구 · 5년 이내 준신축 · 33개 단지 778건",
+        "basis": "국제화계획지구 · 5년 이내 준신축 · 33개 단지 782건",
         "comparables": [
           {
             "name": "e편한세상비전센터포레",
@@ -14449,15 +15095,15 @@
             "trade_count": 13
           },
           {
-            "name": "고덕국제신도시리슈빌레이크파크",
-            "legal_dong": "고덕동",
-            "build_year": 2021,
+            "name": "평택석정공원화성파크드림",
+            "legal_dong": "장당동",
+            "build_year": 2025,
             "month": "2026-12",
-            "area_sqm": 84.8462,
-            "floor": 3,
-            "price_krw": 520000000,
-            "market_krw": 540147711.2180924,
-            "trade_count": 47
+            "area_sqm": 84.9867,
+            "floor": 10,
+            "price_krw": 470000000,
+            "market_krw": 469687831.8010583,
+            "trade_count": 12
           }
         ],
         "by_type": [
@@ -14466,17 +15112,17 @@
             "area_sqm": 84.9343,
             "sale_price_krw": 591300000,
             "status": "estimated",
-            "market_low_krw": 402375909,
+            "market_low_krw": 411596777,
             "market_base_krw": 505216001,
             "market_high_krw": 626794758,
-            "gain_low_krw": -188924091,
+            "gain_low_krw": -179703223,
             "gain_base_krw": -86083999,
             "gain_high_krw": 35494758,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 778,
+            "trade_count": 782,
             "complex_count": 33,
             "comparables": [
               {
@@ -14524,35 +15170,35 @@
                 "trade_count": 13
               },
               {
-                "name": "고덕국제신도시리슈빌레이크파크",
-                "legal_dong": "고덕동",
-                "build_year": 2021,
+                "name": "평택석정공원화성파크드림",
+                "legal_dong": "장당동",
+                "build_year": 2025,
                 "month": "2026-12",
-                "area_sqm": 84.8462,
-                "floor": 3,
-                "price_krw": 520000000,
-                "market_krw": 540147711.2180924,
-                "trade_count": 47
+                "area_sqm": 84.9867,
+                "floor": 10,
+                "price_krw": 470000000,
+                "market_krw": 469687831.8010583,
+                "trade_count": 12
               }
             ],
-            "basis": "국제화계획지구 · 5년 이내 준신축 · 33개 단지 778건"
+            "basis": "국제화계획지구 · 5년 이내 준신축 · 33개 단지 782건"
           },
           {
             "housing_type": "84B",
             "area_sqm": 84.9075,
             "sale_price_krw": 591300000,
             "status": "estimated",
-            "market_low_krw": 402248944,
+            "market_low_krw": 411466903,
             "market_base_krw": 505056586,
             "market_high_krw": 626596980,
-            "gain_low_krw": -189051056,
+            "gain_low_krw": -179833097,
             "gain_base_krw": -86243414,
             "gain_high_krw": 35296980,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 778,
+            "trade_count": 782,
             "complex_count": 33,
             "comparables": [
               {
@@ -14600,35 +15246,35 @@
                 "trade_count": 13
               },
               {
-                "name": "고덕국제신도시리슈빌레이크파크",
-                "legal_dong": "고덕동",
-                "build_year": 2021,
+                "name": "평택석정공원화성파크드림",
+                "legal_dong": "장당동",
+                "build_year": 2025,
                 "month": "2026-12",
-                "area_sqm": 84.8462,
-                "floor": 3,
-                "price_krw": 520000000,
-                "market_krw": 539977274.0842062,
-                "trade_count": 47
+                "area_sqm": 84.9867,
+                "floor": 10,
+                "price_krw": 470000000,
+                "market_krw": 469539627.4373058,
+                "trade_count": 12
               }
             ],
-            "basis": "국제화계획지구 · 5년 이내 준신축 · 33개 단지 778건"
+            "basis": "국제화계획지구 · 5년 이내 준신축 · 33개 단지 782건"
           },
           {
             "housing_type": "84D",
             "area_sqm": 84.8505,
             "sale_price_krw": 578900000,
             "status": "estimated",
-            "market_low_krw": 401978906,
+            "market_low_krw": 411190677,
             "market_base_krw": 504717532,
             "market_high_krw": 626176334,
-            "gain_low_krw": -176921094,
+            "gain_low_krw": -167709323,
             "gain_base_krw": -74182468,
             "gain_high_krw": 47276334,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 778,
+            "trade_count": 782,
             "complex_count": 33,
             "comparables": [
               {
@@ -14676,18 +15322,18 @@
                 "trade_count": 13
               },
               {
-                "name": "고덕국제신도시리슈빌레이크파크",
-                "legal_dong": "고덕동",
-                "build_year": 2021,
+                "name": "평택석정공원화성파크드림",
+                "legal_dong": "장당동",
+                "build_year": 2025,
                 "month": "2026-12",
-                "area_sqm": 84.8462,
-                "floor": 3,
-                "price_krw": 520000000,
-                "market_krw": 539614777.1949703,
-                "trade_count": 47
+                "area_sqm": 84.9867,
+                "floor": 10,
+                "price_krw": 470000000,
+                "market_krw": 469224416.663653,
+                "trade_count": 12
               }
             ],
-            "basis": "국제화계획지구 · 5년 이내 준신축 · 33개 단지 778건"
+            "basis": "국제화계획지구 · 5년 이내 준신축 · 33개 단지 782건"
           },
           {
             "housing_type": "94A",
@@ -16954,13 +17600,13 @@
       },
       "price_gain": {
         "status": "estimated",
-        "estimated_krw": 40835711,
+        "estimated_krw": 40587073,
         "estimated_low_krw": 2655107,
-        "estimated_high_krw": 42468512,
-        "market_estimated_krw": 464575711,
+        "estimated_high_krw": 41266441,
+        "market_estimated_krw": 464327073,
         "confidence": "medium",
         "housing_type": "55A",
-        "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 74건",
+        "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 75건",
         "comparables": [
           {
             "name": "포레미엘더파크",
@@ -16974,6 +17620,17 @@
             "trade_count": 29
           },
           {
+            "name": "장현더포레마제",
+            "legal_dong": "장곡동",
+            "build_year": 2023,
+            "month": "2026-12",
+            "area_sqm": 55.99,
+            "floor": 13,
+            "price_krw": 468000000,
+            "market_krw": 464882121.80746555,
+            "trade_count": 17
+          },
+          {
             "name": "엘에이치트리플센텀",
             "legal_dong": "장현동",
             "build_year": 2022,
@@ -16983,17 +17640,6 @@
             "price_krw": 503000000,
             "market_krw": 465379397.7189106,
             "trade_count": 25
-          },
-          {
-            "name": "장현더포레마제",
-            "legal_dong": "장곡동",
-            "build_year": 2023,
-            "month": "2026-12",
-            "area_sqm": 55.99,
-            "floor": 20,
-            "price_krw": 478500000,
-            "market_krw": 468695853.8788392,
-            "trade_count": 16
           },
           {
             "name": "시흥월곶역블루밍더마크",
@@ -17014,16 +17660,16 @@
             "sale_price_krw": 423740000,
             "status": "estimated",
             "market_low_krw": 426395107,
-            "market_base_krw": 464575711,
-            "market_high_krw": 466208512,
+            "market_base_krw": 464327073,
+            "market_high_krw": 465006441,
             "gain_low_krw": 2655107,
-            "gain_base_krw": 40835711,
-            "gain_high_krw": 42468512,
+            "gain_base_krw": 40587073,
+            "gain_high_krw": 41266441,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 74,
+            "trade_count": 75,
             "complex_count": 4,
             "comparables": [
               {
@@ -17038,6 +17684,17 @@
                 "trade_count": 29
               },
               {
+                "name": "장현더포레마제",
+                "legal_dong": "장곡동",
+                "build_year": 2023,
+                "month": "2026-12",
+                "area_sqm": 55.99,
+                "floor": 13,
+                "price_krw": 468000000,
+                "market_krw": 464882121.80746555,
+                "trade_count": 17
+              },
+              {
                 "name": "엘에이치트리플센텀",
                 "legal_dong": "장현동",
                 "build_year": 2022,
@@ -17047,17 +17704,6 @@
                 "price_krw": 503000000,
                 "market_krw": 465379397.7189106,
                 "trade_count": 25
-              },
-              {
-                "name": "장현더포레마제",
-                "legal_dong": "장곡동",
-                "build_year": 2023,
-                "month": "2026-12",
-                "area_sqm": 55.99,
-                "floor": 20,
-                "price_krw": 478500000,
-                "market_krw": 468695853.8788392,
-                "trade_count": 16
               },
               {
                 "name": "시흥월곶역블루밍더마크",
@@ -17071,7 +17717,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 74건"
+            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 75건"
           },
           {
             "housing_type": "55B",
@@ -17079,16 +17725,16 @@
             "sale_price_krw": 422150000,
             "status": "estimated",
             "market_low_krw": 426395107,
-            "market_base_krw": 464575711,
-            "market_high_krw": 466208512,
+            "market_base_krw": 464327073,
+            "market_high_krw": 465006441,
             "gain_low_krw": 4245107,
-            "gain_base_krw": 42425711,
-            "gain_high_krw": 44058512,
+            "gain_base_krw": 42177073,
+            "gain_high_krw": 42856441,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 74,
+            "trade_count": 75,
             "complex_count": 4,
             "comparables": [
               {
@@ -17103,6 +17749,17 @@
                 "trade_count": 29
               },
               {
+                "name": "장현더포레마제",
+                "legal_dong": "장곡동",
+                "build_year": 2023,
+                "month": "2026-12",
+                "area_sqm": 55.99,
+                "floor": 13,
+                "price_krw": 468000000,
+                "market_krw": 464882121.80746555,
+                "trade_count": 17
+              },
+              {
                 "name": "엘에이치트리플센텀",
                 "legal_dong": "장현동",
                 "build_year": 2022,
@@ -17112,17 +17769,6 @@
                 "price_krw": 503000000,
                 "market_krw": 465379397.7189106,
                 "trade_count": 25
-              },
-              {
-                "name": "장현더포레마제",
-                "legal_dong": "장곡동",
-                "build_year": 2023,
-                "month": "2026-12",
-                "area_sqm": 55.99,
-                "floor": 20,
-                "price_krw": 478500000,
-                "market_krw": 468695853.8788392,
-                "trade_count": 16
               },
               {
                 "name": "시흥월곶역블루밍더마크",
@@ -17136,7 +17782,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 74건"
+            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 75건"
           },
           {
             "housing_type": "55C",
@@ -17144,16 +17790,16 @@
             "sale_price_krw": 422980000,
             "status": "estimated",
             "market_low_krw": 426395107,
-            "market_base_krw": 464575711,
-            "market_high_krw": 466208512,
+            "market_base_krw": 464327073,
+            "market_high_krw": 465006441,
             "gain_low_krw": 3415107,
-            "gain_base_krw": 41595711,
-            "gain_high_krw": 43228512,
+            "gain_base_krw": 41347073,
+            "gain_high_krw": 42026441,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 74,
+            "trade_count": 75,
             "complex_count": 4,
             "comparables": [
               {
@@ -17168,6 +17814,17 @@
                 "trade_count": 29
               },
               {
+                "name": "장현더포레마제",
+                "legal_dong": "장곡동",
+                "build_year": 2023,
+                "month": "2026-12",
+                "area_sqm": 55.99,
+                "floor": 13,
+                "price_krw": 468000000,
+                "market_krw": 464882121.80746555,
+                "trade_count": 17
+              },
+              {
                 "name": "엘에이치트리플센텀",
                 "legal_dong": "장현동",
                 "build_year": 2022,
@@ -17177,17 +17834,6 @@
                 "price_krw": 503000000,
                 "market_krw": 465379397.7189106,
                 "trade_count": 25
-              },
-              {
-                "name": "장현더포레마제",
-                "legal_dong": "장곡동",
-                "build_year": 2023,
-                "month": "2026-12",
-                "area_sqm": 55.99,
-                "floor": 20,
-                "price_krw": 478500000,
-                "market_krw": 468695853.8788392,
-                "trade_count": 16
               },
               {
                 "name": "시흥월곶역블루밍더마크",
@@ -17201,7 +17847,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 74건"
+            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 75건"
           }
         ]
       },
@@ -17331,14 +17977,25 @@
       },
       "price_gain": {
         "status": "estimated",
-        "estimated_krw": -243738281,
+        "estimated_krw": -246336277,
         "estimated_low_krw": -257592158,
         "estimated_high_krw": -208979000,
-        "market_estimated_krw": 167361719,
+        "market_estimated_krw": 164763723,
         "confidence": "low",
         "housing_type": "59A",
-        "basis": "거모동 · 유사면적 보완 추정 · 8개 단지 74건",
+        "basis": "거모동 · 유사면적 보완 추정 · 8개 단지 75건",
         "comparables": [
+          {
+            "name": "동보",
+            "legal_dong": "거모동",
+            "build_year": 1999,
+            "month": "2026-12",
+            "area_sqm": 63.2,
+            "floor": 6,
+            "price_krw": 170000000,
+            "market_krw": 166810126.5822785,
+            "trade_count": 15
+          },
           {
             "name": "보우",
             "legal_dong": "거모동",
@@ -17349,17 +18006,6 @@
             "price_krw": 155000000,
             "market_krw": 162717318.62253428,
             "trade_count": 5
-          },
-          {
-            "name": "동보",
-            "legal_dong": "거모동",
-            "build_year": 1999,
-            "month": "2026-10",
-            "area_sqm": 59.72,
-            "floor": 10,
-            "price_krw": 150000000,
-            "market_krw": 172006120.3337092,
-            "trade_count": 14
           },
           {
             "name": "아주3",
@@ -17402,18 +18048,29 @@
             "sale_price_krw": 411100000,
             "status": "estimated",
             "market_low_krw": 153507842,
-            "market_base_krw": 167361719,
+            "market_base_krw": 164763723,
             "market_high_krw": 202121000,
             "gain_low_krw": -257592158,
-            "gain_base_krw": -243738281,
+            "gain_base_krw": -246336277,
             "gain_high_krw": -208979000,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 74,
+            "trade_count": 75,
             "complex_count": 8,
             "comparables": [
+              {
+                "name": "동보",
+                "legal_dong": "거모동",
+                "build_year": 1999,
+                "month": "2026-12",
+                "area_sqm": 63.2,
+                "floor": 6,
+                "price_krw": 170000000,
+                "market_krw": 166810126.5822785,
+                "trade_count": 15
+              },
               {
                 "name": "보우",
                 "legal_dong": "거모동",
@@ -17424,17 +18081,6 @@
                 "price_krw": 155000000,
                 "market_krw": 162717318.62253428,
                 "trade_count": 5
-              },
-              {
-                "name": "동보",
-                "legal_dong": "거모동",
-                "build_year": 1999,
-                "month": "2026-10",
-                "area_sqm": 59.72,
-                "floor": 10,
-                "price_krw": 150000000,
-                "market_krw": 172006120.3337092,
-                "trade_count": 14
               },
               {
                 "name": "아주3",
@@ -17470,7 +18116,7 @@
                 "trade_count": 2
               }
             ],
-            "basis": "거모동 · 유사면적 보완 추정 · 8개 단지 74건"
+            "basis": "거모동 · 유사면적 보완 추정 · 8개 단지 75건"
           },
           {
             "housing_type": "59B",
@@ -17478,28 +18124,28 @@
             "sale_price_krw": 410420000,
             "status": "estimated",
             "market_low_krw": 153251568,
-            "market_base_krw": 167082318,
+            "market_base_krw": 164488658,
             "market_high_krw": 201783569,
             "gain_low_krw": -257168432,
-            "gain_base_krw": -243337682,
+            "gain_base_krw": -245931342,
             "gain_high_krw": -208636431,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 74,
+            "trade_count": 75,
             "complex_count": 8,
             "comparables": [
               {
                 "name": "동보",
                 "legal_dong": "거모동",
                 "build_year": 1999,
-                "month": "2026-10",
-                "area_sqm": 59.72,
-                "floor": 10,
-                "price_krw": 150000000,
-                "market_krw": 171718964.8740536,
-                "trade_count": 14
+                "month": "2026-12",
+                "area_sqm": 63.2,
+                "floor": 6,
+                "price_krw": 170000000,
+                "market_krw": 166531645.56962025,
+                "trade_count": 15
               },
               {
                 "name": "보우",
@@ -17546,7 +18192,7 @@
                 "trade_count": 2
               }
             ],
-            "basis": "거모동 · 유사면적 보완 추정 · 8개 단지 74건"
+            "basis": "거모동 · 유사면적 보완 추정 · 8개 단지 75건"
           },
           {
             "housing_type": "84A",
@@ -17746,12 +18392,12 @@
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -217962126,
-        "estimated_low_krw": -255495739,
+        "estimated_low_krw": -250209539,
         "estimated_high_krw": -183622635,
         "market_estimated_krw": 596037874,
         "confidence": "high",
         "housing_type": "84",
-        "basis": "동패동 · 5년 이내 준신축 · 10개 단지 152건",
+        "basis": "동패동 · 5년 이내 준신축 · 10개 단지 153건",
         "comparables": [
           {
             "name": "운정중앙역제일풍경채",
@@ -17787,6 +18433,17 @@
             "trade_count": 4
           },
           {
+            "name": "초롱꽃마을5단지우미린파크힐스",
+            "legal_dong": "동패동",
+            "build_year": 2024,
+            "month": "2026-12",
+            "area_sqm": 84.9957,
+            "floor": 23,
+            "price_krw": 569000000,
+            "market_krw": 568756991.2360272,
+            "trade_count": 3
+          },
+          {
             "name": "초롱꽃마을6단지금강펜테리움",
             "legal_dong": "동패동",
             "build_year": 2022,
@@ -17796,17 +18453,6 @@
             "price_krw": 560000000,
             "market_krw": 562134950.6029563,
             "trade_count": 36
-          },
-          {
-            "name": "초롱꽃마을12단지e편한세상운정어반프라임",
-            "legal_dong": "동패동",
-            "build_year": 2021,
-            "month": "2026-12",
-            "area_sqm": 84.1233,
-            "floor": 6,
-            "price_krw": 623000000,
-            "market_krw": 633043932.8325858,
-            "trade_count": 25
           }
         ],
         "by_type": [
@@ -17869,17 +18515,17 @@
             "area_sqm": 84.9594,
             "sale_price_krw": 814000000,
             "status": "estimated",
-            "market_low_krw": 558504261,
+            "market_low_krw": 563790461,
             "market_base_krw": 596037874,
             "market_high_krw": 630377365,
-            "gain_low_krw": -255495739,
+            "gain_low_krw": -250209539,
             "gain_base_krw": -217962126,
             "gain_high_krw": -183622635,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 152,
+            "trade_count": 153,
             "complex_count": 10,
             "comparables": [
               {
@@ -17916,6 +18562,17 @@
                 "trade_count": 4
               },
               {
+                "name": "초롱꽃마을5단지우미린파크힐스",
+                "legal_dong": "동패동",
+                "build_year": 2024,
+                "month": "2026-12",
+                "area_sqm": 84.9957,
+                "floor": 23,
+                "price_krw": 569000000,
+                "market_krw": 568756991.2360272,
+                "trade_count": 3
+              },
+              {
                 "name": "초롱꽃마을6단지금강펜테리움",
                 "legal_dong": "동패동",
                 "build_year": 2022,
@@ -17925,20 +18582,9 @@
                 "price_krw": 560000000,
                 "market_krw": 562134950.6029563,
                 "trade_count": 36
-              },
-              {
-                "name": "초롱꽃마을12단지e편한세상운정어반프라임",
-                "legal_dong": "동패동",
-                "build_year": 2021,
-                "month": "2026-12",
-                "area_sqm": 84.1233,
-                "floor": 6,
-                "price_krw": 623000000,
-                "market_krw": 633043932.8325858,
-                "trade_count": 25
               }
             ],
-            "basis": "동패동 · 5년 이내 준신축 · 10개 단지 152건"
+            "basis": "동패동 · 5년 이내 준신축 · 10개 단지 153건"
           }
         ]
       },
@@ -18080,12 +18726,12 @@
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -201962126,
-        "estimated_low_krw": -239495739,
+        "estimated_low_krw": -234209539,
         "estimated_high_krw": -167622635,
         "market_estimated_krw": 596037874,
         "confidence": "high",
         "housing_type": "84",
-        "basis": "동패동 · 5년 이내 준신축 · 10개 단지 152건",
+        "basis": "동패동 · 5년 이내 준신축 · 10개 단지 153건",
         "comparables": [
           {
             "name": "운정중앙역제일풍경채",
@@ -18121,6 +18767,17 @@
             "trade_count": 4
           },
           {
+            "name": "초롱꽃마을5단지우미린파크힐스",
+            "legal_dong": "동패동",
+            "build_year": 2024,
+            "month": "2026-12",
+            "area_sqm": 84.9957,
+            "floor": 23,
+            "price_krw": 569000000,
+            "market_krw": 568756991.2360272,
+            "trade_count": 3
+          },
+          {
             "name": "초롱꽃마을6단지금강펜테리움",
             "legal_dong": "동패동",
             "build_year": 2022,
@@ -18130,17 +18787,6 @@
             "price_krw": 560000000,
             "market_krw": 562134950.6029563,
             "trade_count": 36
-          },
-          {
-            "name": "초롱꽃마을12단지e편한세상운정어반프라임",
-            "legal_dong": "동패동",
-            "build_year": 2021,
-            "month": "2026-12",
-            "area_sqm": 84.1233,
-            "floor": 6,
-            "price_krw": 623000000,
-            "market_krw": 633043932.8325858,
-            "trade_count": 25
           }
         ],
         "by_type": [
@@ -18203,17 +18849,17 @@
             "area_sqm": 84.9594,
             "sale_price_krw": 798000000,
             "status": "estimated",
-            "market_low_krw": 558504261,
+            "market_low_krw": 563790461,
             "market_base_krw": 596037874,
             "market_high_krw": 630377365,
-            "gain_low_krw": -239495739,
+            "gain_low_krw": -234209539,
             "gain_base_krw": -201962126,
             "gain_high_krw": -167622635,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 152,
+            "trade_count": 153,
             "complex_count": 10,
             "comparables": [
               {
@@ -18250,6 +18896,17 @@
                 "trade_count": 4
               },
               {
+                "name": "초롱꽃마을5단지우미린파크힐스",
+                "legal_dong": "동패동",
+                "build_year": 2024,
+                "month": "2026-12",
+                "area_sqm": 84.9957,
+                "floor": 23,
+                "price_krw": 569000000,
+                "market_krw": 568756991.2360272,
+                "trade_count": 3
+              },
+              {
                 "name": "초롱꽃마을6단지금강펜테리움",
                 "legal_dong": "동패동",
                 "build_year": 2022,
@@ -18259,37 +18916,26 @@
                 "price_krw": 560000000,
                 "market_krw": 562134950.6029563,
                 "trade_count": 36
-              },
-              {
-                "name": "초롱꽃마을12단지e편한세상운정어반프라임",
-                "legal_dong": "동패동",
-                "build_year": 2021,
-                "month": "2026-12",
-                "area_sqm": 84.1233,
-                "floor": 6,
-                "price_krw": 623000000,
-                "market_krw": 633043932.8325858,
-                "trade_count": 25
               }
             ],
-            "basis": "동패동 · 5년 이내 준신축 · 10개 단지 152건"
+            "basis": "동패동 · 5년 이내 준신축 · 10개 단지 153건"
           },
           {
             "housing_type": "84",
             "area_sqm": 84.4998,
             "sale_price_krw": 794000000,
             "status": "estimated",
-            "market_low_krw": 555482952,
+            "market_low_krw": 560740556,
             "market_base_krw": 592813522,
             "market_high_krw": 626967249,
-            "gain_low_krw": -238517048,
+            "gain_low_krw": -233259444,
             "gain_base_krw": -201186478,
             "gain_high_krw": -167032751,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 152,
+            "trade_count": 153,
             "complex_count": 10,
             "comparables": [
               {
@@ -18326,6 +18972,17 @@
                 "trade_count": 4
               },
               {
+                "name": "초롱꽃마을5단지우미린파크힐스",
+                "legal_dong": "동패동",
+                "build_year": 2024,
+                "month": "2026-12",
+                "area_sqm": 84.9957,
+                "floor": 23,
+                "price_krw": 569000000,
+                "market_krw": 565680219.1169671,
+                "trade_count": 3
+              },
+              {
                 "name": "초롱꽃마을6단지금강펜테리움",
                 "legal_dong": "동패동",
                 "build_year": 2022,
@@ -18335,37 +18992,26 @@
                 "price_krw": 560000000,
                 "market_krw": 559094001.3578212,
                 "trade_count": 36
-              },
-              {
-                "name": "초롱꽃마을12단지e편한세상운정어반프라임",
-                "legal_dong": "동패동",
-                "build_year": 2021,
-                "month": "2026-12",
-                "area_sqm": 84.1233,
-                "floor": 6,
-                "price_krw": 623000000,
-                "market_krw": 629619391.3277038,
-                "trade_count": 25
               }
             ],
-            "basis": "동패동 · 5년 이내 준신축 · 10개 단지 152건"
+            "basis": "동패동 · 5년 이내 준신축 · 10개 단지 153건"
           },
           {
             "housing_type": "88",
             "area_sqm": 88.5023,
             "sale_price_krw": 841000000,
             "status": "estimated",
-            "market_low_krw": 581794500,
+            "market_low_krw": 587301140,
             "market_base_krw": 620893305,
             "market_high_krw": 656664792,
-            "gain_low_krw": -259205500,
+            "gain_low_krw": -253698860,
             "gain_base_krw": -220106695,
             "gain_high_krw": -184335208,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 152,
+            "trade_count": 153,
             "complex_count": 10,
             "comparables": [
               {
@@ -18402,6 +19048,17 @@
                 "trade_count": 4
               },
               {
+                "name": "초롱꽃마을5단지우미린파크힐스",
+                "legal_dong": "동패동",
+                "build_year": 2024,
+                "month": "2026-12",
+                "area_sqm": 84.9957,
+                "floor": 23,
+                "price_krw": 569000000,
+                "market_krw": 592474780.4888953,
+                "trade_count": 3
+              },
+              {
                 "name": "초롱꽃마을6단지금강펜테리움",
                 "legal_dong": "동패동",
                 "build_year": 2022,
@@ -18411,20 +19068,9 @@
                 "price_krw": 560000000,
                 "market_krw": 585576593.5111127,
                 "trade_count": 36
-              },
-              {
-                "name": "초롱꽃마을12단지e편한세상운정어반프라임",
-                "legal_dong": "동패동",
-                "build_year": 2021,
-                "month": "2026-12",
-                "area_sqm": 84.1233,
-                "floor": 6,
-                "price_krw": 623000000,
-                "market_krw": 659442557.9362538,
-                "trade_count": 25
               }
             ],
-            "basis": "동패동 · 5년 이내 준신축 · 10개 단지 152건"
+            "basis": "동패동 · 5년 이내 준신축 · 10개 단지 153건"
           },
           {
             "housing_type": "115",
@@ -22292,13 +22938,13 @@
       ],
       "price_gain": {
         "status": "estimated",
-        "estimated_krw": 97505711,
+        "estimated_krw": 97257073,
         "estimated_low_krw": 59325107,
-        "estimated_high_krw": 99138512,
-        "market_estimated_krw": 464575711,
+        "estimated_high_krw": 97936441,
+        "market_estimated_krw": 464327073,
         "confidence": "medium",
         "housing_type": "55O",
-        "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 74건",
+        "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 75건",
         "comparables": [
           {
             "name": "포레미엘더파크",
@@ -22312,6 +22958,17 @@
             "trade_count": 29
           },
           {
+            "name": "장현더포레마제",
+            "legal_dong": "장곡동",
+            "build_year": 2023,
+            "month": "2026-12",
+            "area_sqm": 55.99,
+            "floor": 13,
+            "price_krw": 468000000,
+            "market_krw": 464882121.80746555,
+            "trade_count": 17
+          },
+          {
             "name": "엘에이치트리플센텀",
             "legal_dong": "장현동",
             "build_year": 2022,
@@ -22321,17 +22978,6 @@
             "price_krw": 503000000,
             "market_krw": 465379397.7189106,
             "trade_count": 25
-          },
-          {
-            "name": "장현더포레마제",
-            "legal_dong": "장곡동",
-            "build_year": 2023,
-            "month": "2026-12",
-            "area_sqm": 55.99,
-            "floor": 20,
-            "price_krw": 478500000,
-            "market_krw": 468695853.8788392,
-            "trade_count": 16
           },
           {
             "name": "시흥월곶역블루밍더마크",
@@ -22352,16 +22998,16 @@
             "sale_price_krw": 367070000,
             "status": "estimated",
             "market_low_krw": 426395107,
-            "market_base_krw": 464575711,
-            "market_high_krw": 466208512,
+            "market_base_krw": 464327073,
+            "market_high_krw": 465006441,
             "gain_low_krw": 59325107,
-            "gain_base_krw": 97505711,
-            "gain_high_krw": 99138512,
+            "gain_base_krw": 97257073,
+            "gain_high_krw": 97936441,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 74,
+            "trade_count": 75,
             "complex_count": 4,
             "comparables": [
               {
@@ -22376,6 +23022,17 @@
                 "trade_count": 29
               },
               {
+                "name": "장현더포레마제",
+                "legal_dong": "장곡동",
+                "build_year": 2023,
+                "month": "2026-12",
+                "area_sqm": 55.99,
+                "floor": 13,
+                "price_krw": 468000000,
+                "market_krw": 464882121.80746555,
+                "trade_count": 17
+              },
+              {
                 "name": "엘에이치트리플센텀",
                 "legal_dong": "장현동",
                 "build_year": 2022,
@@ -22385,17 +23042,6 @@
                 "price_krw": 503000000,
                 "market_krw": 465379397.7189106,
                 "trade_count": 25
-              },
-              {
-                "name": "장현더포레마제",
-                "legal_dong": "장곡동",
-                "build_year": 2023,
-                "month": "2026-12",
-                "area_sqm": 55.99,
-                "floor": 20,
-                "price_krw": 478500000,
-                "market_krw": 468695853.8788392,
-                "trade_count": 16
               },
               {
                 "name": "시흥월곶역블루밍더마크",
@@ -22409,7 +23055,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 74건"
+            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 75건"
           },
           {
             "housing_type": "56O",
@@ -22417,18 +23063,29 @@
             "sale_price_krw": 393580000,
             "status": "estimated",
             "market_low_krw": 434147746,
-            "market_base_krw": 473022542,
-            "market_high_krw": 474685030,
+            "market_base_krw": 472769384,
+            "market_high_krw": 473461103,
             "gain_low_krw": 40567746,
-            "gain_base_krw": 79442542,
-            "gain_high_krw": 81105030,
+            "gain_base_krw": 79189384,
+            "gain_high_krw": 79881103,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 74,
+            "trade_count": 75,
             "complex_count": 4,
             "comparables": [
+              {
+                "name": "장현더포레마제",
+                "legal_dong": "장곡동",
+                "build_year": 2023,
+                "month": "2026-12",
+                "area_sqm": 55.99,
+                "floor": 13,
+                "price_krw": 468000000,
+                "market_krw": 473334524.02214676,
+                "trade_count": 17
+              },
               {
                 "name": "포레미엘더파크",
                 "legal_dong": "장현동",
@@ -22452,17 +23109,6 @@
                 "trade_count": 25
               },
               {
-                "name": "장현더포레마제",
-                "legal_dong": "장곡동",
-                "build_year": 2023,
-                "month": "2026-12",
-                "area_sqm": 55.99,
-                "floor": 20,
-                "price_krw": 478500000,
-                "market_krw": 477217596.6766363,
-                "trade_count": 16
-              },
-              {
                 "name": "시흥월곶역블루밍더마크",
                 "legal_dong": "월곶동",
                 "build_year": 2021,
@@ -22474,7 +23120,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 74건"
+            "basis": "공공주택지구 · 5년 이내 준신축 · 4개 단지 75건"
           }
         ]
       },
@@ -22617,7 +23263,7 @@
         "market_estimated_krw": 633182355,
         "confidence": "low",
         "housing_type": "84A",
-        "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 205건",
+        "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 206건",
         "comparables": [
           {
             "name": "동양메이저1차",
@@ -22821,7 +23467,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 205,
+            "trade_count": 206,
             "complex_count": 18,
             "comparables": [
               {
@@ -22880,7 +23526,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 205건"
+            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 206건"
           },
           {
             "housing_type": "84B",
@@ -22897,7 +23543,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 205,
+            "trade_count": 206,
             "complex_count": 18,
             "comparables": [
               {
@@ -22956,7 +23602,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 205건"
+            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 206건"
           },
           {
             "housing_type": "84C",
@@ -22973,7 +23619,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 205,
+            "trade_count": 206,
             "complex_count": 18,
             "comparables": [
               {
@@ -23032,7 +23678,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 205건"
+            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 206건"
           },
           {
             "housing_type": "84D",
@@ -23049,7 +23695,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 205,
+            "trade_count": 206,
             "complex_count": 18,
             "comparables": [
               {
@@ -23108,7 +23754,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 205건"
+            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 206건"
           },
           {
             "housing_type": "84E",
@@ -23125,7 +23771,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 205,
+            "trade_count": 206,
             "complex_count": 18,
             "comparables": [
               {
@@ -23184,7 +23830,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 205건"
+            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 206건"
           }
         ]
       },
@@ -24090,7 +24736,7 @@
         "market_estimated_krw": 619899848,
         "confidence": "high",
         "housing_type": "84A",
-        "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건",
+        "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건",
         "comparables": [
           {
             "name": "호반써밋고덕국제신도시에듀파크",
@@ -24164,7 +24810,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -24223,7 +24869,7 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           },
           {
             "housing_type": "84B",
@@ -24240,7 +24886,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -24299,7 +24945,7 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           }
         ]
       },
@@ -24419,7 +25065,7 @@
         "market_estimated_krw": 619899848,
         "confidence": "high",
         "housing_type": "84A",
-        "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건",
+        "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건",
         "comparables": [
           {
             "name": "호반써밋고덕국제신도시에듀파크",
@@ -24493,7 +25139,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -24552,7 +25198,7 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           },
           {
             "housing_type": "84B",
@@ -24569,7 +25215,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -24628,7 +25274,7 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           },
           {
             "housing_type": "84C",
@@ -24645,7 +25291,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 336,
+            "trade_count": 337,
             "complex_count": 11,
             "comparables": [
               {
@@ -24704,7 +25350,7 @@
                 "trade_count": 51
               }
             ],
-            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 336건"
+            "basis": "고덕동 · 5년 이내 준신축 · 11개 단지 337건"
           }
         ]
       },
@@ -26057,7 +26703,7 @@
         "market_estimated_krw": 289752164,
         "confidence": "low",
         "housing_type": "54",
-        "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 135건",
+        "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 136건",
         "comparables": [
           {
             "name": "성호",
@@ -26089,8 +26735,8 @@
             "area_sqm": 49.614,
             "floor": 2,
             "price_krw": 265000000,
-            "market_krw": 277412107.5960896,
-            "trade_count": 8
+            "market_krw": 285121037.47200775,
+            "trade_count": 9
           },
           {
             "name": "동신",
@@ -26131,7 +26777,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 135,
+            "trade_count": 136,
             "complex_count": 23,
             "comparables": [
               {
@@ -26164,8 +26810,8 @@
                 "area_sqm": 49.614,
                 "floor": 2,
                 "price_krw": 265000000,
-                "market_krw": 277412107.5960896,
-                "trade_count": 8
+                "market_krw": 285121037.47200775,
+                "trade_count": 9
               },
               {
                 "name": "동신",
@@ -26190,7 +26836,7 @@
                 "trade_count": 6
               }
             ],
-            "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 135건"
+            "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 136건"
           },
           {
             "housing_type": "59B",
@@ -28221,7 +28867,7 @@
         "market_estimated_krw": 235266160,
         "confidence": "low",
         "housing_type": "55O",
-        "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2227건",
+        "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2230건",
         "comparables": [
           {
             "name": "신성푸른솔",
@@ -28295,7 +28941,7 @@
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 2227,
+            "trade_count": 2230,
             "complex_count": 167,
             "comparables": [
               {
@@ -28354,7 +29000,7 @@
                 "trade_count": 23
               }
             ],
-            "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2227건"
+            "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2230건"
           }
         ]
       },
@@ -29720,6 +30366,94 @@
       }
     },
     {
+      "id": "2026910323",
+      "notice_number": "2026910323",
+      "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+      "is_sample": false,
+      "region": {
+        "sido": "경기도",
+        "sigungu": "화성시",
+        "address": "경기도 화성시 동탄구 동탄신리천로8길 46, 동탄신도시 금강펜테리움 6차 센트럴파크"
+      },
+      "lawd_code": null,
+      "total_households": 7,
+      "housing_category": "remaining",
+      "announcement_date": "2026-12-18",
+      "application_start": "2026-12-23",
+      "application_end": "2026-12-23",
+      "winner_date": "2026-12-29",
+      "contract_start": "2027-01-11",
+      "contract_end": "2027-01-12",
+      "move_in_month": "202702",
+      "links": {
+        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323",
+        "homepage": "https://blog.naver.com/kkvista",
+        "homedubu": null
+      },
+      "policy": {
+        "regulated": null,
+        "price_cap": null,
+        "public_land": null,
+        "large_land": null
+      },
+      "housing_types": [
+        {
+          "name": "84A",
+          "area_sqm": 84.7576,
+          "households": 2,
+          "price_krw": 469600000
+        },
+        {
+          "name": "84B",
+          "area_sqm": 84.9856,
+          "households": 4,
+          "price_krw": 491800000
+        },
+        {
+          "name": "100A",
+          "area_sqm": 100.8334,
+          "households": 1,
+          "price_krw": 548200000
+        }
+      ],
+      "supply_options": [
+        {
+          "id": "remaining",
+          "label": "무순위·잔여세대",
+          "kind": "remaining",
+          "min_age": 19,
+          "requires_homeless": true,
+          "requirements_complete": true,
+          "source_ref": "주택공급에 관한 규칙 제26조제5항"
+        }
+      ],
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
+      },
+      "restrictions": {
+        "resale": "5년",
+        "residence": "없음"
+      },
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910323&pblancNo=2026910323&atchmnflSeqNo=2050346&atchmnflSn=3",
+        "checked_at": "2026-12-19T01:00:40.144Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026910323",
+        "facts": {
+          "resale": "5년",
+          "residence": "없음",
+          "contract_deposit": "20%",
+          "balance_payment": "80%"
+        },
+        "eligibility": {}
+      }
+    },
+    {
       "id": "2026910314",
       "notice_number": "2026910314",
       "name": "천왕역 모아엘가 트레뷰(12차)",
@@ -30656,7 +31390,7 @@
         "market_estimated_krw": 516461416,
         "confidence": "medium",
         "housing_type": "84C",
-        "basis": "공공주택지구 · 5년 이내 준신축 · 12개 단지 233건",
+        "basis": "공공주택지구 · 5년 이내 준신축 · 12개 단지 234건",
         "comparables": [
           {
             "name": "장현동원로얄듀크메트로포레",
@@ -30730,7 +31464,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 233,
+            "trade_count": 234,
             "complex_count": 12,
             "comparables": [
               {
@@ -30789,7 +31523,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "공공주택지구 · 5년 이내 준신축 · 12개 단지 233건"
+            "basis": "공공주택지구 · 5년 이내 준신축 · 12개 단지 234건"
           }
         ]
       },
@@ -32452,11 +33186,11 @@
         "status": "estimated",
         "estimated_krw": -238615364,
         "estimated_low_krw": -296905311,
-        "estimated_high_krw": -179179842,
+        "estimated_high_krw": -171569457,
         "market_estimated_krw": 415984636,
         "confidence": "high",
         "housing_type": "84A",
-        "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 37건",
+        "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 38건",
         "comparables": [
           {
             "name": "이천빌리브어바인시티1단지",
@@ -32495,12 +33229,12 @@
             "name": "이천롯데캐슬페라즈스카이",
             "legal_dong": "안흥동",
             "build_year": 2023,
-            "month": "2026-09",
-            "area_sqm": 84.98,
-            "floor": 38,
-            "price_krw": 487000000,
-            "market_krw": 483500000,
-            "trade_count": 5
+            "month": "2026-11",
+            "area_sqm": 84.93,
+            "floor": 29,
+            "price_krw": 504000000,
+            "market_krw": 493647180.0306134,
+            "trade_count": 6
           },
           {
             "name": "이천코아루휴티스1단지",
@@ -32522,15 +33256,15 @@
             "status": "estimated",
             "market_low_krw": 357694689,
             "market_base_krw": 415984636,
-            "market_high_krw": 475420158,
+            "market_high_krw": 483030543,
             "gain_low_krw": -296905311,
             "gain_base_krw": -238615364,
-            "gain_high_krw": -179179842,
+            "gain_high_krw": -171569457,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 37,
+            "trade_count": 38,
             "complex_count": 6,
             "comparables": [
               {
@@ -32570,12 +33304,12 @@
                 "name": "이천롯데캐슬페라즈스카이",
                 "legal_dong": "안흥동",
                 "build_year": 2023,
-                "month": "2026-09",
-                "area_sqm": 84.98,
-                "floor": 38,
-                "price_krw": 487000000,
-                "market_krw": 483500000,
-                "trade_count": 5
+                "month": "2026-11",
+                "area_sqm": 84.93,
+                "floor": 29,
+                "price_krw": 504000000,
+                "market_krw": 493647180.0306134,
+                "trade_count": 6
               },
               {
                 "name": "이천코아루휴티스1단지",
@@ -32589,7 +33323,7 @@
                 "trade_count": 15
               }
             ],
-            "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 37건"
+            "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 38건"
           },
           {
             "housing_type": "84C",
@@ -32598,15 +33332,15 @@
             "status": "estimated",
             "market_low_krw": 357736781,
             "market_base_krw": 416033587,
-            "market_high_krw": 475476103,
+            "market_high_krw": 483087383,
             "gain_low_krw": -272763219,
             "gain_base_krw": -214466413,
-            "gain_high_krw": -155023897,
+            "gain_high_krw": -147412617,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 37,
+            "trade_count": 38,
             "complex_count": 6,
             "comparables": [
               {
@@ -32646,12 +33380,12 @@
                 "name": "이천롯데캐슬페라즈스카이",
                 "legal_dong": "안흥동",
                 "build_year": 2023,
-                "month": "2026-09",
-                "area_sqm": 84.98,
-                "floor": 38,
-                "price_krw": 487000000,
-                "market_krw": 483556895.7401742,
-                "trade_count": 5
+                "month": "2026-11",
+                "area_sqm": 84.93,
+                "floor": 29,
+                "price_krw": 504000000,
+                "market_krw": 493705269.8376304,
+                "trade_count": 6
               },
               {
                 "name": "이천코아루휴티스1단지",
@@ -32665,7 +33399,7 @@
                 "trade_count": 15
               }
             ],
-            "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 37건"
+            "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 38건"
           }
         ]
       },
@@ -32915,16 +33649,16 @@
             "sale_price_krw": 1105480000,
             "status": "estimated",
             "market_low_krw": 800915751,
-            "market_base_krw": 1076685606,
+            "market_base_krw": 1100427904,
             "market_high_krw": 1308374276,
             "gain_low_krw": -304564249,
-            "gain_base_krw": -28794394,
+            "gain_base_krw": -5052096,
             "gain_high_krw": 202894276,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 221,
+            "trade_count": 222,
             "complex_count": 17,
             "comparables": [
               {
@@ -32934,9 +33668,9 @@
                 "month": "2026-11",
                 "area_sqm": 39.6,
                 "floor": 5,
-                "price_krw": 1013000000,
-                "market_krw": 1076685606.060606,
-                "trade_count": 36
+                "price_krw": 1045000000,
+                "market_krw": 1100427904.0404038,
+                "trade_count": 37
               },
               {
                 "name": "거여4단지",
@@ -32983,7 +33717,7 @@
                 "trade_count": 2
               }
             ],
-            "basis": "송파구 · 유사면적 보완 추정 · 17개 단지 221건"
+            "basis": "송파구 · 유사면적 보완 추정 · 17개 단지 222건"
           },
           {
             "housing_type": "59A",
@@ -33561,12 +34295,12 @@
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -719163,
-        "estimated_low_krw": -103572453,
+        "estimated_low_krw": -94350401,
         "estimated_high_krw": 120875197,
         "market_estimated_krw": 505280837,
         "confidence": "medium",
         "housing_type": "84A",
-        "basis": "평택시 · 5년 이내 준신축 · 33개 단지 778건",
+        "basis": "평택시 · 5년 이내 준신축 · 33개 단지 782건",
         "comparables": [
           {
             "name": "e편한세상비전센터포레",
@@ -33613,15 +34347,15 @@
             "trade_count": 13
           },
           {
-            "name": "고덕국제신도시리슈빌레이크파크",
-            "legal_dong": "고덕동",
-            "build_year": 2021,
+            "name": "평택석정공원화성파크드림",
+            "legal_dong": "장당동",
+            "build_year": 2025,
             "month": "2026-12",
-            "area_sqm": 84.8462,
-            "floor": 3,
-            "price_krw": 520000000,
-            "market_krw": 540217030.7986658,
-            "trade_count": 47
+            "area_sqm": 84.9867,
+            "floor": 10,
+            "price_krw": 470000000,
+            "market_krw": 469748108.9490025,
+            "trade_count": 12
           }
         ],
         "by_type": [
@@ -33630,17 +34364,17 @@
             "area_sqm": 84.9452,
             "sale_price_krw": 506000000,
             "status": "estimated",
-            "market_low_krw": 402427547,
+            "market_low_krw": 411649599,
             "market_base_krw": 505280837,
             "market_high_krw": 626875197,
-            "gain_low_krw": -103572453,
+            "gain_low_krw": -94350401,
             "gain_base_krw": -719163,
             "gain_high_krw": 120875197,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 778,
+            "trade_count": 782,
             "complex_count": 33,
             "comparables": [
               {
@@ -33688,35 +34422,35 @@
                 "trade_count": 13
               },
               {
-                "name": "고덕국제신도시리슈빌레이크파크",
-                "legal_dong": "고덕동",
-                "build_year": 2021,
+                "name": "평택석정공원화성파크드림",
+                "legal_dong": "장당동",
+                "build_year": 2025,
                 "month": "2026-12",
-                "area_sqm": 84.8462,
-                "floor": 3,
-                "price_krw": 520000000,
-                "market_krw": 540217030.7986658,
-                "trade_count": 47
+                "area_sqm": 84.9867,
+                "floor": 10,
+                "price_krw": 470000000,
+                "market_krw": 469748108.9490025,
+                "trade_count": 12
               }
             ],
-            "basis": "평택시 · 5년 이내 준신축 · 33개 단지 778건"
+            "basis": "평택시 · 5년 이내 준신축 · 33개 단지 782건"
           },
           {
             "housing_type": "84B",
             "area_sqm": 84.9704,
             "sale_price_krw": 506000000,
             "status": "estimated",
-            "market_low_krw": 402546932,
+            "market_low_krw": 411771720,
             "market_base_krw": 505430735,
             "market_high_krw": 627061167,
-            "gain_low_krw": -103453068,
+            "gain_low_krw": -94228280,
             "gain_base_krw": -569265,
             "gain_high_krw": 121061167,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 778,
+            "trade_count": 782,
             "complex_count": 33,
             "comparables": [
               {
@@ -33764,18 +34498,18 @@
                 "trade_count": 13
               },
               {
-                "name": "고덕국제신도시리슈빌레이크파크",
-                "legal_dong": "고덕동",
-                "build_year": 2021,
+                "name": "평택석정공원화성파크드림",
+                "legal_dong": "장당동",
+                "build_year": 2025,
                 "month": "2026-12",
-                "area_sqm": 84.8462,
-                "floor": 3,
-                "price_krw": 520000000,
-                "market_krw": 540377292.5812752,
-                "trade_count": 47
+                "area_sqm": 84.9867,
+                "floor": 10,
+                "price_krw": 470000000,
+                "market_krw": 469887465.29103845,
+                "trade_count": 12
               }
             ],
-            "basis": "평택시 · 5년 이내 준신축 · 33개 단지 778건"
+            "basis": "평택시 · 5년 이내 준신축 · 33개 단지 782건"
           }
         ]
       },
@@ -34243,7 +34977,7 @@
         "market_estimated_krw": 289752164,
         "confidence": "low",
         "housing_type": "54",
-        "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 135건",
+        "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 136건",
         "comparables": [
           {
             "name": "성호",
@@ -34275,8 +35009,8 @@
             "area_sqm": 49.614,
             "floor": 2,
             "price_krw": 265000000,
-            "market_krw": 277412107.5960896,
-            "trade_count": 8
+            "market_krw": 285121037.47200775,
+            "trade_count": 9
           },
           {
             "name": "동신",
@@ -34317,7 +35051,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 135,
+            "trade_count": 136,
             "complex_count": 23,
             "comparables": [
               {
@@ -34350,8 +35084,8 @@
                 "area_sqm": 49.614,
                 "floor": 2,
                 "price_krw": 265000000,
-                "market_krw": 277412107.5960896,
-                "trade_count": 8
+                "market_krw": 285121037.47200775,
+                "trade_count": 9
               },
               {
                 "name": "동신",
@@ -34376,7 +35110,7 @@
                 "trade_count": 6
               }
             ],
-            "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 135건"
+            "basis": "송내동 · 유사면적 보완 추정 · 23개 단지 136건"
           },
           {
             "housing_type": "59B",
@@ -35136,7 +35870,7 @@
         "market_estimated_krw": 634163679,
         "confidence": "low",
         "housing_type": "84D",
-        "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 205건",
+        "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 206건",
         "comparables": [
           {
             "name": "동양메이저1차",
@@ -35275,7 +36009,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 205,
+            "trade_count": 206,
             "complex_count": 18,
             "comparables": [
               {
@@ -35334,7 +36068,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 205건"
+            "basis": "소하동 · 유사면적 보완 추정 · 18개 단지 206건"
           }
         ]
       },
@@ -36872,36 +37606,14 @@
       ],
       "price_gain": {
         "status": "estimated",
-        "estimated_krw": 17410155,
+        "estimated_krw": 19942421,
         "estimated_low_krw": -50856615,
         "estimated_high_krw": 46260346,
-        "market_estimated_krw": 559910155,
+        "market_estimated_krw": 562442421,
         "confidence": "medium",
         "housing_type": "84A",
-        "basis": "파주시 · 5년 이내 준신축 · 26개 단지 379건",
+        "basis": "파주시 · 5년 이내 준신축 · 26개 단지 380건",
         "comparables": [
-          {
-            "name": "초롱꽃마을6단지금강펜테리움",
-            "legal_dong": "동패동",
-            "build_year": 2022,
-            "month": "2026-12",
-            "area_sqm": 84.7064,
-            "floor": 4,
-            "price_krw": 560000000,
-            "market_krw": 562331461.0306771,
-            "trade_count": 36
-          },
-          {
-            "name": "신영지웰운정신도시",
-            "legal_dong": "동패동",
-            "build_year": 2024,
-            "month": "2026-12",
-            "area_sqm": 84.9908,
-            "floor": 20,
-            "price_krw": 570000000,
-            "market_krw": 557488848.7930458,
-            "trade_count": 5
-          },
           {
             "name": "산내마을13단지디에트르라포레",
             "legal_dong": "목동동",
@@ -36912,6 +37624,17 @@
             "price_krw": 565000000,
             "market_krw": 562553380.1135224,
             "trade_count": 5
+          },
+          {
+            "name": "초롱꽃마을6단지금강펜테리움",
+            "legal_dong": "동패동",
+            "build_year": 2022,
+            "month": "2026-12",
+            "area_sqm": 84.7064,
+            "floor": 4,
+            "price_krw": 560000000,
+            "market_krw": 562331461.0306771,
+            "trade_count": 36
           },
           {
             "name": "파주운정신도시디에트르더클래스아파트",
@@ -36934,6 +37657,17 @@
             "price_krw": 540000000,
             "market_krw": 565972734.1505189,
             "trade_count": 43
+          },
+          {
+            "name": "신영지웰운정신도시",
+            "legal_dong": "동패동",
+            "build_year": 2024,
+            "month": "2026-12",
+            "area_sqm": 84.9908,
+            "floor": 20,
+            "price_krw": 570000000,
+            "market_krw": 557488848.7930458,
+            "trade_count": 5
           }
         ],
         "by_type": [
@@ -36943,40 +37677,18 @@
             "sale_price_krw": 542500000,
             "status": "estimated",
             "market_low_krw": 491643385,
-            "market_base_krw": 559910155,
+            "market_base_krw": 562442421,
             "market_high_krw": 588760346,
             "gain_low_krw": -50856615,
-            "gain_base_krw": 17410155,
+            "gain_base_krw": 19942421,
             "gain_high_krw": 46260346,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 379,
+            "trade_count": 380,
             "complex_count": 26,
             "comparables": [
-              {
-                "name": "초롱꽃마을6단지금강펜테리움",
-                "legal_dong": "동패동",
-                "build_year": 2022,
-                "month": "2026-12",
-                "area_sqm": 84.7064,
-                "floor": 4,
-                "price_krw": 560000000,
-                "market_krw": 562331461.0306771,
-                "trade_count": 36
-              },
-              {
-                "name": "신영지웰운정신도시",
-                "legal_dong": "동패동",
-                "build_year": 2024,
-                "month": "2026-12",
-                "area_sqm": 84.9908,
-                "floor": 20,
-                "price_krw": 570000000,
-                "market_krw": 557488848.7930458,
-                "trade_count": 5
-              },
               {
                 "name": "산내마을13단지디에트르라포레",
                 "legal_dong": "목동동",
@@ -36987,6 +37699,17 @@
                 "price_krw": 565000000,
                 "market_krw": 562553380.1135224,
                 "trade_count": 5
+              },
+              {
+                "name": "초롱꽃마을6단지금강펜테리움",
+                "legal_dong": "동패동",
+                "build_year": 2022,
+                "month": "2026-12",
+                "area_sqm": 84.7064,
+                "floor": 4,
+                "price_krw": 560000000,
+                "market_krw": 562331461.0306771,
+                "trade_count": 36
               },
               {
                 "name": "파주운정신도시디에트르더클래스아파트",
@@ -37009,9 +37732,20 @@
                 "price_krw": 540000000,
                 "market_krw": 565972734.1505189,
                 "trade_count": 43
+              },
+              {
+                "name": "신영지웰운정신도시",
+                "legal_dong": "동패동",
+                "build_year": 2024,
+                "month": "2026-12",
+                "area_sqm": 84.9908,
+                "floor": 20,
+                "price_krw": 570000000,
+                "market_krw": 557488848.7930458,
+                "trade_count": 5
               }
             ],
-            "basis": "파주시 · 5년 이내 준신축 · 26개 단지 379건"
+            "basis": "파주시 · 5년 이내 준신축 · 26개 단지 380건"
           }
         ]
       },
@@ -37442,36 +38176,14 @@
       ],
       "price_gain": {
         "status": "estimated",
-        "estimated_krw": 17410155,
+        "estimated_krw": 19942421,
         "estimated_low_krw": -50856615,
         "estimated_high_krw": 46260346,
-        "market_estimated_krw": 559910155,
+        "market_estimated_krw": 562442421,
         "confidence": "medium",
         "housing_type": "84A",
-        "basis": "파주시 · 5년 이내 준신축 · 26개 단지 379건",
+        "basis": "파주시 · 5년 이내 준신축 · 26개 단지 380건",
         "comparables": [
-          {
-            "name": "초롱꽃마을6단지금강펜테리움",
-            "legal_dong": "동패동",
-            "build_year": 2022,
-            "month": "2026-12",
-            "area_sqm": 84.7064,
-            "floor": 4,
-            "price_krw": 560000000,
-            "market_krw": 562331461.0306771,
-            "trade_count": 36
-          },
-          {
-            "name": "신영지웰운정신도시",
-            "legal_dong": "동패동",
-            "build_year": 2024,
-            "month": "2026-12",
-            "area_sqm": 84.9908,
-            "floor": 20,
-            "price_krw": 570000000,
-            "market_krw": 557488848.7930458,
-            "trade_count": 5
-          },
           {
             "name": "산내마을13단지디에트르라포레",
             "legal_dong": "목동동",
@@ -37482,6 +38194,17 @@
             "price_krw": 565000000,
             "market_krw": 562553380.1135224,
             "trade_count": 5
+          },
+          {
+            "name": "초롱꽃마을6단지금강펜테리움",
+            "legal_dong": "동패동",
+            "build_year": 2022,
+            "month": "2026-12",
+            "area_sqm": 84.7064,
+            "floor": 4,
+            "price_krw": 560000000,
+            "market_krw": 562331461.0306771,
+            "trade_count": 36
           },
           {
             "name": "파주운정신도시디에트르더클래스아파트",
@@ -37504,6 +38227,17 @@
             "price_krw": 540000000,
             "market_krw": 565972734.1505189,
             "trade_count": 43
+          },
+          {
+            "name": "신영지웰운정신도시",
+            "legal_dong": "동패동",
+            "build_year": 2024,
+            "month": "2026-12",
+            "area_sqm": 84.9908,
+            "floor": 20,
+            "price_krw": 570000000,
+            "market_krw": 557488848.7930458,
+            "trade_count": 5
           }
         ],
         "by_type": [
@@ -37513,40 +38247,18 @@
             "sale_price_krw": 542500000,
             "status": "estimated",
             "market_low_krw": 491643385,
-            "market_base_krw": 559910155,
+            "market_base_krw": 562442421,
             "market_high_krw": 588760346,
             "gain_low_krw": -50856615,
-            "gain_base_krw": 17410155,
+            "gain_base_krw": 19942421,
             "gain_high_krw": 46260346,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 379,
+            "trade_count": 380,
             "complex_count": 26,
             "comparables": [
-              {
-                "name": "초롱꽃마을6단지금강펜테리움",
-                "legal_dong": "동패동",
-                "build_year": 2022,
-                "month": "2026-12",
-                "area_sqm": 84.7064,
-                "floor": 4,
-                "price_krw": 560000000,
-                "market_krw": 562331461.0306771,
-                "trade_count": 36
-              },
-              {
-                "name": "신영지웰운정신도시",
-                "legal_dong": "동패동",
-                "build_year": 2024,
-                "month": "2026-12",
-                "area_sqm": 84.9908,
-                "floor": 20,
-                "price_krw": 570000000,
-                "market_krw": 557488848.7930458,
-                "trade_count": 5
-              },
               {
                 "name": "산내마을13단지디에트르라포레",
                 "legal_dong": "목동동",
@@ -37557,6 +38269,17 @@
                 "price_krw": 565000000,
                 "market_krw": 562553380.1135224,
                 "trade_count": 5
+              },
+              {
+                "name": "초롱꽃마을6단지금강펜테리움",
+                "legal_dong": "동패동",
+                "build_year": 2022,
+                "month": "2026-12",
+                "area_sqm": 84.7064,
+                "floor": 4,
+                "price_krw": 560000000,
+                "market_krw": 562331461.0306771,
+                "trade_count": 36
               },
               {
                 "name": "파주운정신도시디에트르더클래스아파트",
@@ -37579,38 +38302,6 @@
                 "price_krw": 540000000,
                 "market_krw": 565972734.1505189,
                 "trade_count": 43
-              }
-            ],
-            "basis": "파주시 · 5년 이내 준신축 · 26개 단지 379건"
-          },
-          {
-            "housing_type": "84B",
-            "area_sqm": 84.9867,
-            "sale_price_krw": 534500000,
-            "status": "estimated",
-            "market_low_krw": 491629502,
-            "market_base_krw": 559894344,
-            "market_high_krw": 588743720,
-            "gain_low_krw": -42870498,
-            "gain_base_krw": 25394344,
-            "gain_high_krw": 54243720,
-            "confidence": "medium",
-            "method": "strict",
-            "scope": "sigungu",
-            "age_limit_years": 5,
-            "trade_count": 379,
-            "complex_count": 26,
-            "comparables": [
-              {
-                "name": "초롱꽃마을6단지금강펜테리움",
-                "legal_dong": "동패동",
-                "build_year": 2022,
-                "month": "2026-12",
-                "area_sqm": 84.7064,
-                "floor": 4,
-                "price_krw": 560000000,
-                "market_krw": 562315581.4001542,
-                "trade_count": 36
               },
               {
                 "name": "신영지웰운정신도시",
@@ -37620,9 +38311,30 @@
                 "area_sqm": 84.9908,
                 "floor": 20,
                 "price_krw": 570000000,
-                "market_krw": 557473105.91264,
+                "market_krw": 557488848.7930458,
                 "trade_count": 5
-              },
+              }
+            ],
+            "basis": "파주시 · 5년 이내 준신축 · 26개 단지 380건"
+          },
+          {
+            "housing_type": "84B",
+            "area_sqm": 84.9867,
+            "sale_price_krw": 534500000,
+            "status": "estimated",
+            "market_low_krw": 491629502,
+            "market_base_krw": 562426538,
+            "market_high_krw": 588743720,
+            "gain_low_krw": -42870498,
+            "gain_base_krw": 27926538,
+            "gain_high_krw": 54243720,
+            "confidence": "medium",
+            "method": "strict",
+            "scope": "sigungu",
+            "age_limit_years": 5,
+            "trade_count": 380,
+            "complex_count": 26,
+            "comparables": [
               {
                 "name": "산내마을13단지디에트르라포레",
                 "legal_dong": "목동동",
@@ -37633,6 +38345,17 @@
                 "price_krw": 565000000,
                 "market_krw": 562537494.2162453,
                 "trade_count": 5
+              },
+              {
+                "name": "초롱꽃마을6단지금강펜테리움",
+                "legal_dong": "동패동",
+                "build_year": 2022,
+                "month": "2026-12",
+                "area_sqm": 84.7064,
+                "floor": 4,
+                "price_krw": 560000000,
+                "market_krw": 562315581.4001542,
+                "trade_count": 36
               },
               {
                 "name": "파주운정신도시디에트르더클래스아파트",
@@ -37655,9 +38378,20 @@
                 "price_krw": 540000000,
                 "market_krw": 565956751.6943927,
                 "trade_count": 43
+              },
+              {
+                "name": "신영지웰운정신도시",
+                "legal_dong": "동패동",
+                "build_year": 2024,
+                "month": "2026-12",
+                "area_sqm": 84.9908,
+                "floor": 20,
+                "price_krw": 570000000,
+                "market_krw": 557473105.91264,
+                "trade_count": 5
               }
             ],
-            "basis": "파주시 · 5년 이내 준신축 · 26개 단지 379건"
+            "basis": "파주시 · 5년 이내 준신축 · 26개 단지 380건"
           }
         ]
       },
@@ -38060,7 +38794,7 @@
         "market_estimated_krw": 510817975,
         "confidence": "medium",
         "housing_type": "84D",
-        "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 250건",
+        "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 251건",
         "comparables": [
           {
             "name": "시흥금강펜테리움오션베이",
@@ -38134,7 +38868,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 233,
+            "trade_count": 234,
             "complex_count": 12,
             "comparables": [
               {
@@ -38193,7 +38927,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 233건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 234건"
           },
           {
             "housing_type": "84D",
@@ -38210,7 +38944,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 250,
+            "trade_count": 251,
             "complex_count": 12,
             "comparables": [
               {
@@ -38269,7 +39003,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 250건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 251건"
           },
           {
             "housing_type": "84E",
@@ -38286,7 +39020,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 233,
+            "trade_count": 234,
             "complex_count": 12,
             "comparables": [
               {
@@ -38345,7 +39079,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 233건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 234건"
           },
           {
             "housing_type": "111A",
@@ -40376,14 +41110,25 @@
       ],
       "price_gain": {
         "status": "estimated",
-        "estimated_krw": 598182369,
-        "estimated_low_krw": 495015507,
+        "estimated_krw": 595795997,
+        "estimated_low_krw": 491435950,
         "estimated_high_krw": 627395082,
-        "market_estimated_krw": 1261212369,
+        "market_estimated_krw": 1258825997,
         "confidence": "high",
         "housing_type": "84A",
-        "basis": "장항동 · 10년 이내 준신축 · 4개 단지 93건",
+        "basis": "장항동 · 10년 이내 준신축 · 4개 단지 95건",
         "comparables": [
+          {
+            "name": "킨텍스원시티2블럭",
+            "legal_dong": "장항동",
+            "build_year": 2019,
+            "month": "2026-12",
+            "area_sqm": 84.4588,
+            "floor": 3,
+            "price_krw": 1200000000,
+            "market_krw": 1235236247.5773973,
+            "trade_count": 34
+          },
           {
             "name": "킨텍스원시티3블럭",
             "legal_dong": "장항동",
@@ -40393,18 +41138,7 @@
             "floor": 48,
             "price_krw": 1270000000,
             "market_krw": 1282415746.8909867,
-            "trade_count": 27
-          },
-          {
-            "name": "킨텍스원시티2블럭",
-            "legal_dong": "장항동",
-            "build_year": 2019,
-            "month": "2026-11",
-            "area_sqm": 84.4811,
-            "floor": 7,
-            "price_krw": 1240000000,
-            "market_krw": 1240008990.1765013,
-            "trade_count": 33
+            "trade_count": 28
           },
           {
             "name": "킨텍스원시티1블럭",
@@ -40435,19 +41169,30 @@
             "area_sqm": 84.9958,
             "sale_price_krw": 663030000,
             "status": "estimated",
-            "market_low_krw": 1158045507,
-            "market_base_krw": 1261212369,
+            "market_low_krw": 1154465950,
+            "market_base_krw": 1258825997,
             "market_high_krw": 1290425082,
-            "gain_low_krw": 495015507,
-            "gain_base_krw": 598182369,
+            "gain_low_krw": 491435950,
+            "gain_base_krw": 595795997,
             "gain_high_krw": 627395082,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 93,
+            "trade_count": 95,
             "complex_count": 4,
             "comparables": [
+              {
+                "name": "킨텍스원시티2블럭",
+                "legal_dong": "장항동",
+                "build_year": 2019,
+                "month": "2026-12",
+                "area_sqm": 84.4588,
+                "floor": 3,
+                "price_krw": 1200000000,
+                "market_krw": 1235236247.5773973,
+                "trade_count": 34
+              },
               {
                 "name": "킨텍스원시티3블럭",
                 "legal_dong": "장항동",
@@ -40457,18 +41202,7 @@
                 "floor": 48,
                 "price_krw": 1270000000,
                 "market_krw": 1282415746.8909867,
-                "trade_count": 27
-              },
-              {
-                "name": "킨텍스원시티2블럭",
-                "legal_dong": "장항동",
-                "build_year": 2019,
-                "month": "2026-11",
-                "area_sqm": 84.4811,
-                "floor": 7,
-                "price_krw": 1240000000,
-                "market_krw": 1240008990.1765013,
-                "trade_count": 33
+                "trade_count": 28
               },
               {
                 "name": "킨텍스원시티1블럭",
@@ -40493,37 +41227,26 @@
                 "trade_count": 19
               }
             ],
-            "basis": "장항동 · 10년 이내 준신축 · 4개 단지 93건"
+            "basis": "장항동 · 10년 이내 준신축 · 4개 단지 95건"
           },
           {
             "housing_type": "84B",
             "area_sqm": 84.9478,
             "sale_price_krw": 660340000,
             "status": "estimated",
-            "market_low_krw": 1157391520,
-            "market_base_krw": 1260500119,
+            "market_low_krw": 1153813984,
+            "market_base_krw": 1258115096,
             "market_high_krw": 1289696336,
-            "gain_low_krw": 497051520,
-            "gain_base_krw": 600160119,
+            "gain_low_krw": 493473984,
+            "gain_base_krw": 597775096,
             "gain_high_krw": 629356336,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 93,
+            "trade_count": 95,
             "complex_count": 4,
             "comparables": [
-              {
-                "name": "킨텍스원시티2블럭",
-                "legal_dong": "장항동",
-                "build_year": 2019,
-                "month": "2026-11",
-                "area_sqm": 84.4811,
-                "floor": 7,
-                "price_krw": 1240000000,
-                "market_krw": 1239308715.2037559,
-                "trade_count": 33
-              },
               {
                 "name": "킨텍스원시티3블럭",
                 "legal_dong": "장항동",
@@ -40533,7 +41256,18 @@
                 "floor": 48,
                 "price_krw": 1270000000,
                 "market_krw": 1281691523.389934,
-                "trade_count": 27
+                "trade_count": 28
+              },
+              {
+                "name": "킨텍스원시티2블럭",
+                "legal_dong": "장항동",
+                "build_year": 2019,
+                "month": "2026-12",
+                "area_sqm": 84.4588,
+                "floor": 3,
+                "price_krw": 1200000000,
+                "market_krw": 1234538667.9336538,
+                "trade_count": 34
               },
               {
                 "name": "킨텍스원시티1블럭",
@@ -40558,7 +41292,7 @@
                 "trade_count": 19
               }
             ],
-            "basis": "장항동 · 10년 이내 준신축 · 4개 단지 93건"
+            "basis": "장항동 · 10년 이내 준신축 · 4개 단지 95건"
           }
         ]
       },
@@ -40837,7 +41571,7 @@
         "market_estimated_krw": 637497577,
         "confidence": "low",
         "housing_type": "56",
-        "basis": "관악구 · 유사면적 보완 추정 · 77개 단지 723건",
+        "basis": "관악구 · 유사면적 보완 추정 · 77개 단지 726건",
         "comparables": [
           {
             "name": "라움아파트",
@@ -41019,7 +41753,7 @@
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 723,
+            "trade_count": 726,
             "complex_count": 77,
             "comparables": [
               {
@@ -41078,7 +41812,7 @@
                 "trade_count": 14
               }
             ],
-            "basis": "관악구 · 유사면적 보완 추정 · 77개 단지 723건"
+            "basis": "관악구 · 유사면적 보완 추정 · 77개 단지 726건"
           }
         ]
       },
@@ -41899,7 +42633,7 @@
         "market_estimated_krw": 510817975,
         "confidence": "medium",
         "housing_type": "84D",
-        "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 250건",
+        "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 251건",
         "comparables": [
           {
             "name": "시흥금강펜테리움오션베이",
@@ -41973,7 +42707,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 233,
+            "trade_count": 234,
             "complex_count": 12,
             "comparables": [
               {
@@ -42032,7 +42766,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 233건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 234건"
           },
           {
             "housing_type": "84C",
@@ -42049,7 +42783,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 233,
+            "trade_count": 234,
             "complex_count": 12,
             "comparables": [
               {
@@ -42108,7 +42842,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 233건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 234건"
           },
           {
             "housing_type": "84D",
@@ -42125,7 +42859,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 250,
+            "trade_count": 251,
             "complex_count": 12,
             "comparables": [
               {
@@ -42184,7 +42918,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 250건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 251건"
           },
           {
             "housing_type": "111A",
@@ -42409,7 +43143,7 @@
         "market_estimated_krw": 881900232,
         "confidence": "low",
         "housing_type": "59A",
-        "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 226건",
+        "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 228건",
         "comparables": [
           {
             "name": "두산위브",
@@ -42439,10 +43173,10 @@
             "build_year": 2002,
             "month": "2026-11",
             "area_sqm": 59.82,
-            "floor": 23,
-            "price_krw": 930000000,
-            "market_krw": 892646790.3711133,
-            "trade_count": 24
+            "floor": 4,
+            "price_krw": 940000000,
+            "market_krw": 915213703.6108325,
+            "trade_count": 25
           },
           {
             "name": "광명푸르지오",
@@ -42483,7 +43217,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 226,
+            "trade_count": 228,
             "complex_count": 16,
             "comparables": [
               {
@@ -42514,10 +43248,10 @@
                 "build_year": 2002,
                 "month": "2026-11",
                 "area_sqm": 59.82,
-                "floor": 23,
-                "price_krw": 930000000,
-                "market_krw": 892646790.3711133,
-                "trade_count": 24
+                "floor": 4,
+                "price_krw": 940000000,
+                "market_krw": 915213703.6108325,
+                "trade_count": 25
               },
               {
                 "name": "광명푸르지오",
@@ -42542,7 +43276,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 226건"
+            "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 228건"
           },
           {
             "housing_type": "59B",
@@ -42559,7 +43293,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 226,
+            "trade_count": 228,
             "complex_count": 16,
             "comparables": [
               {
@@ -42590,10 +43324,10 @@
                 "build_year": 2002,
                 "month": "2026-11",
                 "area_sqm": 59.82,
-                "floor": 23,
-                "price_krw": 930000000,
-                "market_krw": 892618522.2333667,
-                "trade_count": 24
+                "floor": 4,
+                "price_krw": 940000000,
+                "market_krw": 915184720.8291541,
+                "trade_count": 25
               },
               {
                 "name": "광명푸르지오",
@@ -42618,7 +43352,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 226건"
+            "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 228건"
           }
         ]
       },
@@ -42691,7 +43425,7 @@
         "market_estimated_krw": 881381363,
         "confidence": "low",
         "housing_type": "59",
-        "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 226건",
+        "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 228건",
         "comparables": [
           {
             "name": "브라운스톤2차",
@@ -42721,10 +43455,10 @@
             "build_year": 2002,
             "month": "2026-11",
             "area_sqm": 59.82,
-            "floor": 23,
-            "price_krw": 930000000,
-            "market_krw": 892121598.1277165,
-            "trade_count": 24
+            "floor": 4,
+            "price_krw": 940000000,
+            "market_krw": 914675234.0354397,
+            "trade_count": 25
           },
           {
             "name": "광명푸르지오",
@@ -42765,7 +43499,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 226,
+            "trade_count": 228,
             "complex_count": 16,
             "comparables": [
               {
@@ -42796,10 +43530,10 @@
                 "build_year": 2002,
                 "month": "2026-11",
                 "area_sqm": 59.82,
-                "floor": 23,
-                "price_krw": 930000000,
-                "market_krw": 892121598.1277165,
-                "trade_count": 24
+                "floor": 4,
+                "price_krw": 940000000,
+                "market_krw": 914675234.0354397,
+                "trade_count": 25
               },
               {
                 "name": "광명푸르지오",
@@ -42824,7 +43558,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 226건"
+            "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 228건"
           },
           {
             "housing_type": "59",
@@ -42841,7 +43575,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 226,
+            "trade_count": 228,
             "complex_count": 16,
             "comparables": [
               {
@@ -42872,10 +43606,10 @@
                 "build_year": 2002,
                 "month": "2026-11",
                 "area_sqm": 59.82,
-                "floor": 23,
-                "price_krw": 930000000,
-                "market_krw": 891715429.6221999,
-                "trade_count": 24
+                "floor": 4,
+                "price_krw": 940000000,
+                "market_krw": 914258797.2250082,
+                "trade_count": 25
               },
               {
                 "name": "광명푸르지오",
@@ -42900,7 +43634,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 226건"
+            "basis": "철산동 · 유사면적 보완 추정 · 16개 단지 228건"
           }
         ]
       },
@@ -43796,7 +44530,7 @@
         "market_estimated_krw": 429648594,
         "confidence": "low",
         "housing_type": "124P",
-        "basis": "오산시 · 유사면적 보완 추정 · 16개 단지 122건",
+        "basis": "오산시 · 유사면적 보완 추정 · 16개 단지 123건",
         "comparables": [
           {
             "name": "운암청구(814-2)",
@@ -43804,10 +44538,10 @@
             "build_year": 2001,
             "month": "2026-12",
             "area_sqm": 124.24,
-            "floor": 19,
-            "price_krw": 428000000,
+            "floor": 20,
+            "price_krw": 410000000,
             "market_krw": 405524179.00837094,
-            "trade_count": 5
+            "trade_count": 6
           },
           {
             "name": "대동",
@@ -43870,7 +44604,7 @@
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 122,
+            "trade_count": 123,
             "complex_count": 16,
             "comparables": [
               {
@@ -43879,10 +44613,10 @@
                 "build_year": 2001,
                 "month": "2026-12",
                 "area_sqm": 124.24,
-                "floor": 19,
-                "price_krw": 428000000,
+                "floor": 20,
+                "price_krw": 410000000,
                 "market_krw": 405524179.00837094,
-                "trade_count": 5
+                "trade_count": 6
               },
               {
                 "name": "대동",
@@ -43929,7 +44663,7 @@
                 "trade_count": 8
               }
             ],
-            "basis": "오산시 · 유사면적 보완 추정 · 16개 단지 122건"
+            "basis": "오산시 · 유사면적 보완 추정 · 16개 단지 123건"
           }
         ]
       },
@@ -44935,7 +45669,7 @@
         "market_estimated_krw": 1528591207,
         "confidence": "low",
         "housing_type": "84B",
-        "basis": "노량진동 · 유사면적 보완 추정 · 7개 단지 59건",
+        "basis": "노량진동 · 유사면적 보완 추정 · 7개 단지 60건",
         "comparables": [
           {
             "name": "우성",
@@ -44968,7 +45702,7 @@
             "floor": 2,
             "price_krw": 1600000000,
             "market_krw": 1650212064.0904808,
-            "trade_count": 32
+            "trade_count": 33
           },
           {
             "name": "쌍용예가",
@@ -45009,7 +45743,7 @@
             "method": "regional_relaxed",
             "scope": "same_dong",
             "age_limit_years": 30,
-            "trade_count": 59,
+            "trade_count": 60,
             "complex_count": 7,
             "comparables": [
               {
@@ -45043,7 +45777,7 @@
                 "floor": 2,
                 "price_krw": 1600000000,
                 "market_krw": 1650212064.0904808,
-                "trade_count": 32
+                "trade_count": 33
               },
               {
                 "name": "쌍용예가",
@@ -45068,7 +45802,7 @@
                 "trade_count": 4
               }
             ],
-            "basis": "노량진동 · 유사면적 보완 추정 · 7개 단지 59건"
+            "basis": "노량진동 · 유사면적 보완 추정 · 7개 단지 60건"
           },
           {
             "housing_type": "109A",
