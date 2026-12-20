@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at": "2026-12-19T10:00:35+09:00",
+    "generated_at": "2026-12-20T09:26:30+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
-    "count": 131
+    "count": 130
   },
   "announcements": [
     {
@@ -110,6 +110,13 @@
           "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
         }
       ],
+      "notice_analysis": {
+        "status": "not_found",
+        "source_url": null,
+        "checked_at": "2026-12-20T00:26:34.022Z",
+        "parser_version": "notice-id-v4",
+        "facts": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -164089167,
@@ -377,13 +384,6 @@
       "restrictions": {
         "resale": null,
         "residence": null
-      },
-      "notice_analysis": {
-        "status": "not_found",
-        "source_url": null,
-        "checked_at": "2026-12-19T01:00:40.144Z",
-        "parser_version": "notice-id-v4",
-        "facts": {}
       }
     },
     {
@@ -476,6 +476,22 @@
           "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000642&pblancNo=2026000642&atchmnflSeqNo=2059170&atchmnflSn=2",
+        "checked_at": "2026-12-19T01:00:40.144Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026000642",
+        "facts": {
+          "resale": "6개월",
+          "residence": "없음",
+          "rewinning": "10년",
+          "contract_deposit": "5%",
+          "interim_payment": "60%",
+          "balance_payment": "35%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -208976705,
@@ -624,22 +640,6 @@
       "restrictions": {
         "resale": "6개월",
         "residence": "없음"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000642&pblancNo=2026000642&atchmnflSeqNo=2059170&atchmnflSn=2",
-        "checked_at": "2026-12-19T01:00:40.144Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026000642",
-        "facts": {
-          "resale": "6개월",
-          "residence": "없음",
-          "rewinning": "10년",
-          "contract_deposit": "5%",
-          "interim_payment": "60%",
-          "balance_payment": "35%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -1967,7 +1967,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-19T01:00:40.144Z",
+        "checked_at": "2026-12-20T00:26:34.022Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -3423,7 +3423,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-19T01:00:40.144Z",
+        "checked_at": "2026-12-20T00:26:34.022Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -3917,7 +3917,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-19T01:00:40.144Z",
+        "checked_at": "2026-12-20T00:26:34.022Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -4490,16 +4490,16 @@
             "sale_price_krw": 439500000,
             "status": "estimated",
             "market_low_krw": 437995619,
-            "market_base_krw": 478605491,
+            "market_base_krw": 476101428,
             "market_high_krw": 519904652,
             "gain_low_krw": -1504381,
-            "gain_base_krw": 39105491,
+            "gain_base_krw": 36601428,
             "gain_high_krw": 80404652,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -4507,11 +4507,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478605490.5072682,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 476101428.39918023,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -4558,7 +4558,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "59B",
@@ -4566,16 +4566,16 @@
             "sale_price_krw": 430000000,
             "status": "estimated",
             "market_low_krw": 437995619,
-            "market_base_krw": 478605491,
+            "market_base_krw": 476101428,
             "market_high_krw": 519904652,
             "gain_low_krw": 7995619,
-            "gain_base_krw": 48605491,
+            "gain_base_krw": 46101428,
             "gain_high_krw": 89904652,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -4583,11 +4583,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478605490.5072682,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 476101428.39918023,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -4634,7 +4634,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "84",
@@ -4876,16 +4876,16 @@
             "sale_price_krw": 431000000,
             "status": "estimated",
             "market_low_krw": 437901418,
-            "market_base_krw": 478502556,
+            "market_base_krw": 475999032,
             "market_high_krw": 519792836,
             "gain_low_krw": 6901418,
-            "gain_base_krw": 47502556,
+            "gain_base_krw": 44999032,
             "gain_high_krw": 88792836,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -4893,11 +4893,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478502556.01531184,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 475999032.46009475,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -4944,7 +4944,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "59B",
@@ -4952,16 +4952,16 @@
             "sale_price_krw": 419000000,
             "status": "estimated",
             "market_low_krw": 438112456,
-            "market_base_krw": 478733161,
+            "market_base_krw": 476228431,
             "market_high_krw": 520043340,
             "gain_low_krw": 19112456,
-            "gain_base_krw": 59733161,
+            "gain_base_krw": 57228431,
             "gain_high_krw": 101043340,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -4969,11 +4969,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478733161.1949661,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 476228431.1143251,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -5020,7 +5020,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "69A",
@@ -6508,16 +6508,16 @@
             "sale_price_krw": 443000000,
             "status": "estimated",
             "market_low_krw": 437696222,
-            "market_base_krw": 478278334,
+            "market_base_krw": 475775984,
             "market_high_krw": 519549266,
             "gain_low_krw": -5303778,
-            "gain_base_krw": 35278334,
+            "gain_base_krw": 32775984,
             "gain_high_krw": 76549266,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -6525,11 +6525,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478278334.3700425,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 475775983.94162166,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -6576,7 +6576,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "59B",
@@ -6584,16 +6584,16 @@
             "sale_price_krw": 432000000,
             "status": "estimated",
             "market_low_krw": 437394634,
-            "market_base_krw": 477948784,
+            "market_base_krw": 475448158,
             "market_high_krw": 519191279,
             "gain_low_krw": 5394634,
-            "gain_base_krw": 45948784,
+            "gain_base_krw": 43448158,
             "gain_high_krw": 87191279,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -6601,11 +6601,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 477948784.4074224,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 475448158.183154,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -6652,7 +6652,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "71B",
@@ -6955,7 +6955,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-19T01:00:40.144Z",
+        "checked_at": "2026-12-20T00:26:34.022Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -12738,7 +12738,7 @@
         "market_estimated_krw": 235266160,
         "confidence": "low",
         "housing_type": "55O",
-        "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2230건",
+        "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2229건",
         "comparables": [
           {
             "name": "신성푸른솔",
@@ -12877,7 +12877,7 @@
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 2230,
+            "trade_count": 2229,
             "complex_count": 167,
             "comparables": [
               {
@@ -12936,7 +12936,7 @@
                 "trade_count": 23
               }
             ],
-            "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2230건"
+            "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2229건"
           }
         ]
       },
@@ -21897,15 +21897,15 @@
             "status": "estimated",
             "market_low_krw": 404232152,
             "market_base_krw": 405593203,
-            "market_high_krw": 477665012,
+            "market_high_krw": 501954075,
             "gain_low_krw": -1245767848,
             "gain_base_krw": -1244406797,
-            "gain_high_krw": -1172334988,
+            "gain_high_krw": -1148045925,
             "confidence": "low",
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 16,
+            "trade_count": 15,
             "complex_count": 3,
             "comparables": [
               {
@@ -21934,15 +21934,15 @@
                 "name": "현대성우오스타코아루주상복합",
                 "legal_dong": "양평읍 양근리",
                 "build_year": 2012,
-                "month": "2026-11",
-                "area_sqm": 150.155,
-                "floor": 9,
-                "price_krw": 550000000,
-                "market_krw": 549736821.1828674,
-                "trade_count": 8
+                "month": "2026-10",
+                "area_sqm": 141.389,
+                "floor": 32,
+                "price_krw": 540000000,
+                "market_krw": 598314947.615684,
+                "trade_count": 7
               }
             ],
-            "basis": "양평군 · 유사면적 보완 추정 · 3개 단지 16건"
+            "basis": "양평군 · 유사면적 보완 추정 · 3개 단지 15건"
           }
         ]
       },
@@ -22292,16 +22292,16 @@
             "sale_price_krw": 445000000,
             "status": "estimated",
             "market_low_krw": 437901418,
-            "market_base_krw": 478502556,
+            "market_base_krw": 475999032,
             "market_high_krw": 519792836,
             "gain_low_krw": -7098582,
-            "gain_base_krw": 33502556,
+            "gain_base_krw": 30999032,
             "gain_high_krw": 74792836,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -22309,11 +22309,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478502556.01531184,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 475999032.46009475,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -22360,7 +22360,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "59B",
@@ -22368,16 +22368,16 @@
             "sale_price_krw": 429000000,
             "status": "estimated",
             "market_low_krw": 438112456,
-            "market_base_krw": 478733161,
+            "market_base_krw": 476228431,
             "market_high_krw": 520043340,
             "gain_low_krw": 9112456,
-            "gain_base_krw": 49733161,
+            "gain_base_krw": 47228431,
             "gain_high_krw": 91043340,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -22385,11 +22385,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478733161.1949661,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 476228431.1143251,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -22436,7 +22436,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "59C",
@@ -22444,16 +22444,16 @@
             "sale_price_krw": 440000000,
             "status": "estimated",
             "market_low_krw": 437965679,
-            "market_base_krw": 478572775,
+            "market_base_krw": 476068884,
             "market_high_krw": 519869114,
             "gain_low_krw": -2034321,
-            "gain_base_krw": 38572775,
+            "gain_base_krw": 36068884,
             "gain_high_krw": 79869114,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -22461,11 +22461,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478572774.8935457,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 476068883.95342445,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -22512,7 +22512,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "69A",
@@ -22573,17 +22573,17 @@
             "area_sqm": 74.9936,
             "sale_price_krw": 532000000,
             "status": "estimated",
-            "market_low_krw": 479737861,
+            "market_low_krw": 482661132,
             "market_base_krw": 539088685,
             "market_high_krw": 572084015,
-            "gain_low_krw": -52262139,
+            "gain_low_krw": -49338868,
             "gain_base_krw": 7088685,
             "gain_high_krw": 40084015,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 77,
+            "trade_count": 78,
             "complex_count": 7,
             "comparables": [
               {
@@ -22636,30 +22636,30 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 76.962,
-                "floor": 17,
-                "price_krw": 483000000,
-                "market_krw": 465774548.4784699,
-                "trade_count": 40
+                "floor": 22,
+                "price_krw": 485000000,
+                "market_krw": 471621090.92799044,
+                "trade_count": 41
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 7개 단지 77건"
+            "basis": "처인구 · 5년 이내 준신축 · 7개 단지 78건"
           },
           {
             "housing_type": "74B",
             "area_sqm": 74.998,
             "sale_price_krw": 509000000,
             "status": "estimated",
-            "market_low_krw": 479766008,
+            "market_low_krw": 482689450,
             "market_base_krw": 539120315,
             "market_high_krw": 572117581,
-            "gain_low_krw": -29233992,
+            "gain_low_krw": -26310550,
             "gain_base_krw": 30120315,
             "gain_high_krw": 63117581,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 77,
+            "trade_count": 78,
             "complex_count": 7,
             "comparables": [
               {
@@ -22712,13 +22712,13 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 76.962,
-                "floor": 17,
-                "price_krw": 483000000,
-                "market_krw": 465801876.2506172,
-                "trade_count": 40
+                "floor": 22,
+                "price_krw": 485000000,
+                "market_krw": 471648761.7265664,
+                "trade_count": 41
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 7개 단지 77건"
+            "basis": "처인구 · 5년 이내 준신축 · 7개 단지 78건"
           },
           {
             "housing_type": "84A",
@@ -28867,7 +28867,7 @@
         "market_estimated_krw": 235266160,
         "confidence": "low",
         "housing_type": "55O",
-        "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2230건",
+        "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2229건",
         "comparables": [
           {
             "name": "신성푸른솔",
@@ -28941,7 +28941,7 @@
             "method": "regional_relaxed",
             "scope": "sigungu",
             "age_limit_years": 30,
-            "trade_count": 2230,
+            "trade_count": 2229,
             "complex_count": 167,
             "comparables": [
               {
@@ -29000,7 +29000,7 @@
                 "trade_count": 23
               }
             ],
-            "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2230건"
+            "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2229건"
           }
         ]
       },
@@ -30427,17 +30427,6 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
-      "price_gain": {
-        "status": "unavailable",
-        "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
-      },
-      "restrictions": {
-        "resale": "5년",
-        "residence": "없음"
-      },
       "notice_analysis": {
         "status": "parsed",
         "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910323&pblancNo=2026910323&atchmnflSeqNo=2050346&atchmnflSn=3",
@@ -30451,6 +30440,17 @@
           "balance_payment": "80%"
         },
         "eligibility": {}
+      },
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
+      },
+      "restrictions": {
+        "resale": "5년",
+        "residence": "없음"
       }
     },
     {
@@ -33931,16 +33931,16 @@
             "sale_price_krw": 445000000,
             "status": "estimated",
             "market_low_krw": 437901418,
-            "market_base_krw": 478502556,
+            "market_base_krw": 475999032,
             "market_high_krw": 519792836,
             "gain_low_krw": -7098582,
-            "gain_base_krw": 33502556,
+            "gain_base_krw": 30999032,
             "gain_high_krw": 74792836,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -33948,11 +33948,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478502556.01531184,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 475999032.46009475,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -33999,24 +33999,24 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "74A",
             "area_sqm": 74.9936,
             "sale_price_krw": 532000000,
             "status": "estimated",
-            "market_low_krw": 479737861,
+            "market_low_krw": 482661132,
             "market_base_krw": 539088685,
             "market_high_krw": 572084015,
-            "gain_low_krw": -52262139,
+            "gain_low_krw": -49338868,
             "gain_base_krw": 7088685,
             "gain_high_krw": 40084015,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 77,
+            "trade_count": 78,
             "complex_count": 7,
             "comparables": [
               {
@@ -34069,13 +34069,13 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 76.962,
-                "floor": 17,
-                "price_krw": 483000000,
-                "market_krw": 465774548.4784699,
-                "trade_count": 40
+                "floor": 22,
+                "price_krw": 485000000,
+                "market_krw": 471621090.92799044,
+                "trade_count": 41
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 7개 단지 77건"
+            "basis": "처인구 · 5년 이내 준신축 · 7개 단지 78건"
           },
           {
             "housing_type": "84A",
@@ -43790,16 +43790,16 @@
             "sale_price_krw": 416000000,
             "status": "estimated",
             "market_low_krw": 437696222,
-            "market_base_krw": 478278334,
+            "market_base_krw": 475775984,
             "market_high_krw": 519549266,
             "gain_low_krw": 21696222,
-            "gain_base_krw": 62278334,
+            "gain_base_krw": 59775984,
             "gain_high_krw": 103549266,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -43807,11 +43807,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 478278334.3700425,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 475775983.94162166,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -43858,7 +43858,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "59C",
@@ -43866,16 +43866,16 @@
             "sale_price_krw": 397000000,
             "status": "estimated",
             "market_low_krw": 434510202,
-            "market_base_krw": 474796914,
+            "market_base_krw": 472312779,
             "market_high_krw": 515767432,
             "gain_low_krw": 37510202,
-            "gain_base_krw": 77796914,
+            "gain_base_krw": 75312779,
             "gain_high_krw": 118767432,
             "confidence": "medium",
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 235,
+            "trade_count": 236,
             "complex_count": 9,
             "comparables": [
               {
@@ -43883,11 +43883,11 @@
                 "legal_dong": "고림동",
                 "build_year": 2024,
                 "month": "2026-12",
-                "area_sqm": 59.8007,
-                "floor": 18,
-                "price_krw": 480000000,
-                "market_krw": 474796914.30488205,
-                "trade_count": 39
+                "area_sqm": 59.8827,
+                "floor": 24,
+                "price_krw": 470000000,
+                "market_krw": 472312778.65301603,
+                "trade_count": 40
               },
               {
                 "name": "힐스테이트몬테로이3단지",
@@ -43934,7 +43934,7 @@
                 "trade_count": 1
               }
             ],
-            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 235건"
+            "basis": "처인구 · 5년 이내 준신축 · 9개 단지 236건"
           },
           {
             "housing_type": "71A",
@@ -44808,15 +44808,15 @@
             "status": "estimated",
             "market_low_krw": 459419926,
             "market_base_krw": 515348800,
-            "market_high_krw": 564845621,
+            "market_high_krw": 568595596,
             "gain_low_krw": 2419926,
             "gain_base_krw": 58348800,
-            "gain_high_krw": 107845621,
+            "gain_high_krw": 111595596,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 213,
+            "trade_count": 214,
             "complex_count": 6,
             "comparables": [
               {
@@ -44847,10 +44847,10 @@
                 "build_year": 2018,
                 "month": "2026-12",
                 "area_sqm": 59.9991,
-                "floor": 21,
-                "price_krw": 550000000,
-                "market_krw": 572496183.2760825,
-                "trade_count": 39
+                "floor": 12,
+                "price_krw": 578000000,
+                "market_krw": 577496149.9422492,
+                "trade_count": 40
               },
               {
                 "name": "역북신원아침도시",
@@ -44875,24 +44875,24 @@
                 "trade_count": 34
               }
             ],
-            "basis": "역북동 · 10년 이내 준신축 · 6개 단지 213건"
+            "basis": "역북동 · 10년 이내 준신축 · 6개 단지 214건"
           },
           {
             "housing_type": "74A",
             "area_sqm": 74.9988,
             "sale_price_krw": 587000000,
             "status": "estimated",
-            "market_low_krw": 500590053,
+            "market_low_krw": 502051790,
             "market_base_krw": 544288407,
             "market_high_krw": 587299230,
-            "gain_low_krw": -86409947,
+            "gain_low_krw": -84948210,
             "gain_base_krw": -42711593,
             "gain_high_krw": 299230,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 82,
+            "trade_count": 83,
             "complex_count": 4,
             "comparables": [
               {
@@ -44918,6 +44918,17 @@
                 "trade_count": 5
               },
               {
+                "name": "서희스타힐스포레스트",
+                "legal_dong": "역북동",
+                "build_year": 2023,
+                "month": "2026-12",
+                "area_sqm": 76.962,
+                "floor": 22,
+                "price_krw": 485000000,
+                "market_krw": 471653792.7808529,
+                "trade_count": 41
+              },
+              {
                 "name": "역북지웰푸르지오",
                 "legal_dong": "역북동",
                 "build_year": 2017,
@@ -44927,20 +44938,9 @@
                 "price_krw": 625000000,
                 "market_krw": 620019840.9523659,
                 "trade_count": 25
-              },
-              {
-                "name": "서희스타힐스포레스트",
-                "legal_dong": "역북동",
-                "build_year": 2023,
-                "month": "2026-12",
-                "area_sqm": 76.962,
-                "floor": 17,
-                "price_krw": 483000000,
-                "market_krw": 465806844.93646216,
-                "trade_count": 40
               }
             ],
-            "basis": "역북동 · 10년 이내 준신축 · 4개 단지 82건"
+            "basis": "역북동 · 10년 이내 준신축 · 4개 단지 83건"
           },
           {
             "housing_type": "84B",
@@ -47994,118 +47994,6 @@
               }
             ],
             "basis": "양산동 · 유사면적 보완 추정 · 3개 단지 81건"
-          }
-        ]
-      },
-      "restrictions": {
-        "resale": null,
-        "residence": null
-      }
-    },
-    {
-      "id": "2026930028",
-      "notice_number": "2026930028",
-      "name": "구리역 롯데캐슬 시그니처",
-      "is_sample": false,
-      "region": {
-        "sido": "경기도",
-        "sigungu": "구리시",
-        "address": "경기도 구리시 인창동 289-29번지 일원"
-      },
-      "lawd_code": null,
-      "total_households": 1,
-      "housing_category": "remaining",
-      "announcement_date": "2026-08-21",
-      "application_start": "2026-08-26",
-      "application_end": "2026-08-26",
-      "winner_date": "2026-08-31",
-      "contract_start": "2026-09-07",
-      "contract_end": "2026-09-07",
-      "move_in_month": "202609",
-      "links": {
-        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930028&pblancNo=2026930028",
-        "homepage": "https://www.lottecastle.co.kr/APT/AT00383/main/index.do",
-        "homedubu": null
-      },
-      "policy": {
-        "regulated": null,
-        "price_cap": null,
-        "public_land": null,
-        "large_land": null
-      },
-      "housing_types": [
-        {
-          "name": "82B",
-          "area_sqm": 82.4015,
-          "households": 1,
-          "price_krw": 877100000
-        }
-      ],
-      "supply_options": [
-        {
-          "id": "remaining",
-          "label": "계약취소주택 재공급",
-          "kind": "remaining",
-          "min_age": 19,
-          "requires_homeless": true,
-          "requirements_complete": false,
-          "source_ref": "주택공급에 관한 규칙 및 원 공급유형 자격"
-        }
-      ],
-      "price_gain": {
-        "status": "estimated",
-        "estimated_krw": 422900000,
-        "estimated_low_krw": 422900000,
-        "estimated_high_krw": 422900000,
-        "market_estimated_krw": 1300000000,
-        "confidence": "low",
-        "housing_type": "82B",
-        "basis": "동일 단지·동일 면적 실거래 1건",
-        "comparables": [
-          {
-            "name": "구리역롯데캐슬시그니처(C2)",
-            "legal_dong": "인창동",
-            "build_year": 2026,
-            "month": "2026-06",
-            "area_sqm": 82.4015,
-            "floor": 40,
-            "price_krw": 1300000000,
-            "market_krw": 1300000000,
-            "trade_count": 1
-          }
-        ],
-        "by_type": [
-          {
-            "housing_type": "82B",
-            "area_sqm": 82.4015,
-            "sale_price_krw": 877100000,
-            "status": "estimated",
-            "market_low_krw": 1300000000,
-            "market_base_krw": 1300000000,
-            "market_high_krw": 1300000000,
-            "gain_low_krw": 422900000,
-            "gain_base_krw": 422900000,
-            "gain_high_krw": 422900000,
-            "confidence": "low",
-            "method": "same_complex",
-            "scope": "same_complex",
-            "age_limit_years": 0,
-            "trade_count": 1,
-            "complex_count": 1,
-            "comparables": [
-              {
-                "name": "구리역롯데캐슬시그니처(C2)",
-                "legal_dong": "인창동",
-                "build_year": 2026,
-                "month": "2026-06",
-                "area_sqm": 82.4015,
-                "floor": 40,
-                "price_krw": 1300000000,
-                "market_krw": 1300000000,
-                "trade_count": 1
-              }
-            ],
-            "basis": "동일 단지·동일 면적 실거래 1건"
           }
         ]
       },
