@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T09:26:30+09:00",
+    "generated_at": "2026-12-21T09:54:29+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
@@ -113,7 +113,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-20T00:26:34.022Z",
+        "checked_at": "2026-12-21T00:54:42.383Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -1967,7 +1967,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-20T00:26:34.022Z",
+        "checked_at": "2026-12-21T00:54:42.383Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -3423,7 +3423,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-20T00:26:34.022Z",
+        "checked_at": "2026-12-21T00:54:42.383Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -3917,7 +3917,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-20T00:26:34.022Z",
+        "checked_at": "2026-12-21T00:54:42.383Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -6955,7 +6955,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-20T00:26:34.022Z",
+        "checked_at": "2026-12-21T00:54:42.383Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -10558,7 +10558,7 @@
         "market_estimated_krw": 328716733,
         "confidence": "medium",
         "housing_type": "59A",
-        "basis": "거모지구 · 5년 이내 준신축 · 9개 단지 166건",
+        "basis": "거모지구 · 5년 이내 준신축 · 9개 단지 167건",
         "comparables": [
           {
             "name": "호반써밋더프라임",
@@ -10577,10 +10577,10 @@
             "build_year": 2023,
             "month": "2026-12",
             "area_sqm": 59.7075,
-            "floor": 10,
-            "price_krw": 330000000,
-            "market_krw": 330042289.4946196,
-            "trade_count": 21
+            "floor": 9,
+            "price_krw": 340000000,
+            "market_krw": 331030440.06196874,
+            "trade_count": 22
           },
           {
             "name": "시화MTV호반써밋더퍼스트오션",
@@ -10697,7 +10697,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 166,
+            "trade_count": 167,
             "complex_count": 9,
             "comparables": [
               {
@@ -10717,10 +10717,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 59.7075,
-                "floor": 10,
-                "price_krw": 330000000,
-                "market_krw": 330042289.4946196,
-                "trade_count": 21
+                "floor": 9,
+                "price_krw": 340000000,
+                "market_krw": 331030440.06196874,
+                "trade_count": 22
               },
               {
                 "name": "시화MTV호반써밋더퍼스트오션",
@@ -10756,7 +10756,7 @@
                 "trade_count": 23
               }
             ],
-            "basis": "거모지구 · 5년 이내 준신축 · 9개 단지 166건"
+            "basis": "거모지구 · 5년 이내 준신축 · 9개 단지 167건"
           },
           {
             "housing_type": "59B",
@@ -10773,7 +10773,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 166,
+            "trade_count": 167,
             "complex_count": 9,
             "comparables": [
               {
@@ -10793,10 +10793,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 59.7075,
-                "floor": 10,
-                "price_krw": 330000000,
-                "market_krw": 330042289.4946196,
-                "trade_count": 21
+                "floor": 9,
+                "price_krw": 340000000,
+                "market_krw": 331030440.06196874,
+                "trade_count": 22
               },
               {
                 "name": "시화MTV호반써밋더퍼스트오션",
@@ -10832,7 +10832,7 @@
                 "trade_count": 23
               }
             ],
-            "basis": "거모지구 · 5년 이내 준신축 · 9개 단지 166건"
+            "basis": "거모지구 · 5년 이내 준신축 · 9개 단지 167건"
           },
           {
             "housing_type": "59C",
@@ -10849,7 +10849,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 166,
+            "trade_count": 167,
             "complex_count": 9,
             "comparables": [
               {
@@ -10869,10 +10869,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 59.7075,
-                "floor": 10,
-                "price_krw": 330000000,
-                "market_krw": 330042289.4946196,
-                "trade_count": 21
+                "floor": 9,
+                "price_krw": 340000000,
+                "market_krw": 331030440.06196874,
+                "trade_count": 22
               },
               {
                 "name": "시화MTV호반써밋더퍼스트오션",
@@ -10908,7 +10908,7 @@
                 "trade_count": 23
               }
             ],
-            "basis": "거모지구 · 5년 이내 준신축 · 9개 단지 166건"
+            "basis": "거모지구 · 5년 이내 준신축 · 9개 단지 167건"
           }
         ]
       },
@@ -14117,12 +14117,12 @@
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 574832542,
-        "estimated_low_krw": 458659317,
+        "estimated_low_krw": 464268963,
         "estimated_high_krw": 726752781,
         "market_estimated_krw": 1524132542,
         "confidence": "high",
         "housing_type": "84A",
-        "basis": "원천동 · 10년 이내 준신축 · 4개 단지 99건",
+        "basis": "원천동 · 10년 이내 준신축 · 4개 단지 100건",
         "comparables": [
           {
             "name": "광교아이파크",
@@ -14154,8 +14154,8 @@
             "area_sqm": 84.9839,
             "floor": 16,
             "price_krw": 970000000,
-            "market_krw": 1060654407.0478206,
-            "trade_count": 39
+            "market_krw": 1083092992.1762447,
+            "trade_count": 40
           },
           {
             "name": "광교중흥에스클래스",
@@ -14175,17 +14175,17 @@
             "area_sqm": 84.7637,
             "sale_price_krw": 949300000,
             "status": "estimated",
-            "market_low_krw": 1407959317,
+            "market_low_krw": 1413568963,
             "market_base_krw": 1524132542,
             "market_high_krw": 1676052781,
-            "gain_low_krw": 458659317,
+            "gain_low_krw": 464268963,
             "gain_base_krw": 574832542,
             "gain_high_krw": 726752781,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 99,
+            "trade_count": 100,
             "complex_count": 4,
             "comparables": [
               {
@@ -14218,8 +14218,8 @@
                 "area_sqm": 84.9839,
                 "floor": 16,
                 "price_krw": 970000000,
-                "market_krw": 1060654407.0478206,
-                "trade_count": 39
+                "market_krw": 1083092992.1762447,
+                "trade_count": 40
               },
               {
                 "name": "광교중흥에스클래스",
@@ -14233,24 +14233,24 @@
                 "trade_count": 36
               }
             ],
-            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 99건"
+            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 100건"
           },
           {
             "housing_type": "84B",
             "area_sqm": 84.8159,
             "sale_price_krw": 948900000,
             "status": "estimated",
-            "market_low_krw": 1408826380,
+            "market_low_krw": 1414439481,
             "market_base_krw": 1525071148,
             "market_high_krw": 1677084944,
-            "gain_low_krw": 459926380,
+            "gain_low_krw": 465539481,
             "gain_base_krw": 576171148,
             "gain_high_krw": 728184944,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 99,
+            "trade_count": 100,
             "complex_count": 4,
             "comparables": [
               {
@@ -14283,8 +14283,8 @@
                 "area_sqm": 84.9839,
                 "floor": 16,
                 "price_krw": 970000000,
-                "market_krw": 1061307589.4837914,
-                "trade_count": 39
+                "market_krw": 1083759992.9583201,
+                "trade_count": 40
               },
               {
                 "name": "광교중흥에스클래스",
@@ -14298,24 +14298,24 @@
                 "trade_count": 36
               }
             ],
-            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 99건"
+            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 100건"
           },
           {
             "housing_type": "84C",
             "area_sqm": 84.6192,
             "sale_price_krw": 938600000,
             "status": "estimated",
-            "market_low_krw": 1405559114,
+            "market_low_krw": 1411159197,
             "market_base_krw": 1521534294,
             "market_high_krw": 1673195548,
-            "gain_low_krw": 466959114,
+            "gain_low_krw": 472559197,
             "gain_base_krw": 582934294,
             "gain_high_krw": 734595548,
             "confidence": "high",
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 10,
-            "trade_count": 99,
+            "trade_count": 100,
             "complex_count": 4,
             "comparables": [
               {
@@ -14348,8 +14348,8 @@
                 "area_sqm": 84.9839,
                 "floor": 16,
                 "price_krw": 970000000,
-                "market_krw": 1058846267.9290893,
-                "trade_count": 39
+                "market_krw": 1081246601.1224155,
+                "trade_count": 40
               },
               {
                 "name": "광교중흥에스클래스",
@@ -14363,7 +14363,7 @@
                 "trade_count": 36
               }
             ],
-            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 99건"
+            "basis": "원천동 · 10년 이내 준신축 · 4개 단지 100건"
           }
         ]
       },
@@ -31390,7 +31390,7 @@
         "market_estimated_krw": 516461416,
         "confidence": "medium",
         "housing_type": "84C",
-        "basis": "공공주택지구 · 5년 이내 준신축 · 12개 단지 234건",
+        "basis": "공공주택지구 · 5년 이내 준신축 · 12개 단지 235건",
         "comparables": [
           {
             "name": "장현동원로얄듀크메트로포레",
@@ -31420,10 +31420,10 @@
             "build_year": 2023,
             "month": "2026-12",
             "area_sqm": 84.7402,
-            "floor": 5,
-            "price_krw": 417000000,
-            "market_krw": 441298604.4403955,
-            "trade_count": 7
+            "floor": 17,
+            "price_krw": 470000000,
+            "market_krw": 446313361.3090364,
+            "trade_count": 8
           },
           {
             "name": "대야역두산위브더파크",
@@ -31464,7 +31464,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 234,
+            "trade_count": 235,
             "complex_count": 12,
             "comparables": [
               {
@@ -31495,10 +31495,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.7402,
-                "floor": 5,
-                "price_krw": 417000000,
-                "market_krw": 441298604.4403955,
-                "trade_count": 7
+                "floor": 17,
+                "price_krw": 470000000,
+                "market_krw": 446313361.3090364,
+                "trade_count": 8
               },
               {
                 "name": "대야역두산위브더파크",
@@ -31523,7 +31523,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "공공주택지구 · 5년 이내 준신축 · 12개 단지 234건"
+            "basis": "공공주택지구 · 5년 이내 준신축 · 12개 단지 235건"
           }
         ]
       },
@@ -38794,7 +38794,7 @@
         "market_estimated_krw": 510817975,
         "confidence": "medium",
         "housing_type": "84D",
-        "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 251건",
+        "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 252건",
         "comparables": [
           {
             "name": "시흥금강펜테리움오션베이",
@@ -38824,10 +38824,10 @@
             "build_year": 2023,
             "month": "2026-12",
             "area_sqm": 84.7402,
-            "floor": 5,
-            "price_krw": 417000000,
-            "market_krw": 436476477.5159841,
-            "trade_count": 7
+            "floor": 17,
+            "price_krw": 470000000,
+            "market_krw": 441436437.48775667,
+            "trade_count": 8
           },
           {
             "name": "대야역두산위브더파크",
@@ -38868,7 +38868,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 234,
+            "trade_count": 235,
             "complex_count": 12,
             "comparables": [
               {
@@ -38899,10 +38899,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.7402,
-                "floor": 5,
-                "price_krw": 417000000,
-                "market_krw": 439959499.74156296,
-                "trade_count": 7
+                "floor": 17,
+                "price_krw": 470000000,
+                "market_krw": 444959039.5113535,
+                "trade_count": 8
               },
               {
                 "name": "대야역두산위브더파크",
@@ -38927,7 +38927,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 234건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 235건"
           },
           {
             "housing_type": "84D",
@@ -38944,7 +38944,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 251,
+            "trade_count": 252,
             "complex_count": 12,
             "comparables": [
               {
@@ -38975,10 +38975,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.7402,
-                "floor": 5,
-                "price_krw": 417000000,
-                "market_krw": 436476477.5159841,
-                "trade_count": 7
+                "floor": 17,
+                "price_krw": 470000000,
+                "market_krw": 441436437.48775667,
+                "trade_count": 8
               },
               {
                 "name": "대야역두산위브더파크",
@@ -39003,7 +39003,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 251건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 252건"
           },
           {
             "housing_type": "84E",
@@ -39020,7 +39020,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 234,
+            "trade_count": 235,
             "complex_count": 12,
             "comparables": [
               {
@@ -39051,10 +39051,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.7402,
-                "floor": 5,
-                "price_krw": 417000000,
-                "market_krw": 439198821.8106636,
-                "trade_count": 7
+                "floor": 17,
+                "price_krw": 470000000,
+                "market_krw": 444189717.5130575,
+                "trade_count": 8
               },
               {
                 "name": "대야역두산위브더파크",
@@ -39079,7 +39079,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 234건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 235건"
           },
           {
             "housing_type": "111A",
@@ -42633,7 +42633,7 @@
         "market_estimated_krw": 510817975,
         "confidence": "medium",
         "housing_type": "84D",
-        "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 251건",
+        "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 252건",
         "comparables": [
           {
             "name": "시흥금강펜테리움오션베이",
@@ -42663,10 +42663,10 @@
             "build_year": 2023,
             "month": "2026-12",
             "area_sqm": 84.7402,
-            "floor": 5,
-            "price_krw": 417000000,
-            "market_krw": 436476477.5159841,
-            "trade_count": 7
+            "floor": 17,
+            "price_krw": 470000000,
+            "market_krw": 441436437.48775667,
+            "trade_count": 8
           },
           {
             "name": "대야역두산위브더파크",
@@ -42707,7 +42707,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 234,
+            "trade_count": 235,
             "complex_count": 12,
             "comparables": [
               {
@@ -42738,10 +42738,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.7402,
-                "floor": 5,
-                "price_krw": 417000000,
-                "market_krw": 439817229.6029511,
-                "trade_count": 7
+                "floor": 17,
+                "price_krw": 470000000,
+                "market_krw": 444815152.66662097,
+                "trade_count": 8
               },
               {
                 "name": "대야역두산위브더파크",
@@ -42766,7 +42766,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 234건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 235건"
           },
           {
             "housing_type": "84C",
@@ -42783,7 +42783,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 234,
+            "trade_count": 235,
             "complex_count": 12,
             "comparables": [
               {
@@ -42814,10 +42814,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.7402,
-                "floor": 5,
-                "price_krw": 417000000,
-                "market_krw": 439959499.74156296,
-                "trade_count": 7
+                "floor": 17,
+                "price_krw": 470000000,
+                "market_krw": 444959039.5113535,
+                "trade_count": 8
               },
               {
                 "name": "대야역두산위브더파크",
@@ -42842,7 +42842,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 234건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 235건"
           },
           {
             "housing_type": "84D",
@@ -42859,7 +42859,7 @@
             "method": "strict",
             "scope": "sigungu",
             "age_limit_years": 5,
-            "trade_count": 251,
+            "trade_count": 252,
             "complex_count": 12,
             "comparables": [
               {
@@ -42890,10 +42890,10 @@
                 "build_year": 2023,
                 "month": "2026-12",
                 "area_sqm": 84.7402,
-                "floor": 5,
-                "price_krw": 417000000,
-                "market_krw": 436476477.5159841,
-                "trade_count": 7
+                "floor": 17,
+                "price_krw": 470000000,
+                "market_krw": 441436437.48775667,
+                "trade_count": 8
               },
               {
                 "name": "대야역두산위브더파크",
@@ -42918,7 +42918,7 @@
                 "trade_count": 9
               }
             ],
-            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 251건"
+            "basis": "시흥시 · 5년 이내 준신축 · 12개 단지 252건"
           },
           {
             "housing_type": "111A",
