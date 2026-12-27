@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at": "2026-12-26T11:01:03+09:00",
+    "generated_at": "2026-12-27T10:10:44+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
-    "count": 131
+    "count": 129
   },
   "announcements": [
     {
@@ -3454,7 +3454,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-26T02:01:07.984Z",
+        "checked_at": "2026-12-27T01:10:47.944Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -5308,7 +5308,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-26T02:01:07.984Z",
+        "checked_at": "2026-12-27T01:10:47.944Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -6764,7 +6764,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-26T02:01:07.984Z",
+        "checked_at": "2026-12-27T01:10:47.944Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -7258,7 +7258,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-26T02:01:07.984Z",
+        "checked_at": "2026-12-27T01:10:47.944Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -10296,15 +10296,16 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-26T02:01:07.984Z",
+        "checked_at": "2026-12-27T01:10:47.944Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -22633,8 +22634,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -22796,8 +22798,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "소유권이전등기일까지",
@@ -22953,8 +22956,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "소유권이전등기일까지",
@@ -25423,8 +25427,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -32346,492 +32351,6 @@
       }
     },
     {
-      "id": "2026000399",
-      "notice_number": "2026000399",
-      "name": "브라운스톤 월곡 센트럴",
-      "is_sample": false,
-      "region": {
-        "sido": "서울특별시",
-        "sigungu": "성북구",
-        "address": "서울특별시 성북구 하월곡동 70-4번지 일원"
-      },
-      "lawd_code": null,
-      "total_households": 62,
-      "housing_category": "private",
-      "announcement_date": "2026-08-28",
-      "application_start": "2026-09-07",
-      "application_end": "2026-09-10",
-      "winner_date": "2026-09-16",
-      "contract_start": "2026-09-28",
-      "contract_end": "2026-09-30",
-      "move_in_month": "202903",
-      "links": {
-        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000399&pblancNo=2026000399",
-        "homepage": "https://www.브라운스톤월곡센트럴.com",
-        "homedubu": null
-      },
-      "policy": {
-        "regulated": true,
-        "price_cap": false,
-        "public_land": false,
-        "large_land": false
-      },
-      "housing_types": [
-        {
-          "name": "59A",
-          "area_sqm": 59.9442,
-          "households": 7,
-          "price_krw": 910000000
-        },
-        {
-          "name": "59B",
-          "area_sqm": 59.9442,
-          "households": 6,
-          "price_krw": 892000000
-        },
-        {
-          "name": "59C",
-          "area_sqm": 59.9293,
-          "households": 9,
-          "price_krw": 862000000
-        },
-        {
-          "name": "74",
-          "area_sqm": 74.961,
-          "households": 5,
-          "price_krw": 1075000000
-        }
-      ],
-      "supply_options": [
-        {
-          "id": "general-first",
-          "label": "일반공급 1순위",
-          "kind": "general_first",
-          "min_account_months": 12,
-          "requires_homeless": null,
-          "requirements_complete": true,
-          "source_ref": "주택공급에 관한 규칙 제28조 및 별표 2"
-        },
-        {
-          "id": "first_home",
-          "label": "생애최초 특별공급",
-          "kind": "special_first_home",
-          "requires_homeless": true,
-          "requirements_complete": false,
-          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
-        },
-        {
-          "id": "newlywed",
-          "label": "신혼부부 특별공급",
-          "kind": "special_newlywed",
-          "requires_homeless": true,
-          "requirements_complete": false,
-          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
-        },
-        {
-          "id": "multi_child",
-          "label": "다자녀 특별공급",
-          "kind": "special_multi_child",
-          "requires_homeless": true,
-          "requirements_complete": false,
-          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
-        },
-        {
-          "id": "newborn",
-          "label": "신생아 특별공급",
-          "kind": "special_newborn",
-          "requires_homeless": true,
-          "requirements_complete": false,
-          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
-        },
-        {
-          "id": "elderly_parent",
-          "label": "노부모부양 특별공급",
-          "kind": "special_elderly_parent",
-          "requires_homeless": true,
-          "requirements_complete": false,
-          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
-        }
-      ],
-      "price_gain": {
-        "status": "estimated",
-        "estimated_krw": 74833462,
-        "estimated_low_krw": -148960279,
-        "estimated_high_krw": 190235781,
-        "market_estimated_krw": 984833462,
-        "confidence": "low",
-        "housing_type": "59A",
-        "basis": "하월곡동 · 유사면적 보완 추정 · 7개 단지 130건",
-        "comparables": [
-          {
-            "name": "꿈의숲푸르지오",
-            "legal_dong": "하월곡동",
-            "build_year": 2010,
-            "month": "2026-08",
-            "area_sqm": 59.65,
-            "floor": 13,
-            "price_krw": 1020000000,
-            "market_krw": 984833461.8608551,
-            "trade_count": 32
-          },
-          {
-            "name": "월곡두산위브",
-            "legal_dong": "하월곡동",
-            "build_year": 2003,
-            "month": "2026-12",
-            "area_sqm": 59.855,
-            "floor": 7,
-            "price_krw": 700000000,
-            "market_krw": 1096131098.4880128,
-            "trade_count": 30
-          },
-          {
-            "name": "동신",
-            "legal_dong": "하월곡동",
-            "build_year": 1998,
-            "month": "2026-11",
-            "area_sqm": 59.88,
-            "floor": 20,
-            "price_krw": 915000000,
-            "market_krw": 872934909.8196393,
-            "trade_count": 24
-          },
-          {
-            "name": "월곡래미안루나밸리",
-            "legal_dong": "하월곡동",
-            "build_year": 2007,
-            "month": "2026-12",
-            "area_sqm": 59.98,
-            "floor": 19,
-            "price_krw": 1120000000,
-            "market_krw": 1104340463.4878292,
-            "trade_count": 18
-          },
-          {
-            "name": "래미안월곡",
-            "legal_dong": "하월곡동",
-            "build_year": 2006,
-            "month": "2026-12",
-            "area_sqm": 59.754,
-            "floor": 16,
-            "price_krw": 1115000000,
-            "market_krw": 1116041143.6891255,
-            "trade_count": 21
-          }
-        ],
-        "by_type": [
-          {
-            "housing_type": "59A",
-            "area_sqm": 59.9442,
-            "sale_price_krw": 910000000,
-            "status": "estimated",
-            "market_low_krw": 761039721,
-            "market_base_krw": 984833462,
-            "market_high_krw": 1100235781,
-            "gain_low_krw": -148960279,
-            "gain_base_krw": 74833462,
-            "gain_high_krw": 190235781,
-            "confidence": "low",
-            "method": "regional_relaxed",
-            "scope": "same_dong",
-            "age_limit_years": 30,
-            "trade_count": 130,
-            "complex_count": 7,
-            "comparables": [
-              {
-                "name": "꿈의숲푸르지오",
-                "legal_dong": "하월곡동",
-                "build_year": 2010,
-                "month": "2026-08",
-                "area_sqm": 59.65,
-                "floor": 13,
-                "price_krw": 1020000000,
-                "market_krw": 984833461.8608551,
-                "trade_count": 32
-              },
-              {
-                "name": "월곡두산위브",
-                "legal_dong": "하월곡동",
-                "build_year": 2003,
-                "month": "2026-12",
-                "area_sqm": 59.855,
-                "floor": 7,
-                "price_krw": 700000000,
-                "market_krw": 1096131098.4880128,
-                "trade_count": 30
-              },
-              {
-                "name": "동신",
-                "legal_dong": "하월곡동",
-                "build_year": 1998,
-                "month": "2026-11",
-                "area_sqm": 59.88,
-                "floor": 20,
-                "price_krw": 915000000,
-                "market_krw": 872934909.8196393,
-                "trade_count": 24
-              },
-              {
-                "name": "월곡래미안루나밸리",
-                "legal_dong": "하월곡동",
-                "build_year": 2007,
-                "month": "2026-12",
-                "area_sqm": 59.98,
-                "floor": 19,
-                "price_krw": 1120000000,
-                "market_krw": 1104340463.4878292,
-                "trade_count": 18
-              },
-              {
-                "name": "래미안월곡",
-                "legal_dong": "하월곡동",
-                "build_year": 2006,
-                "month": "2026-12",
-                "area_sqm": 59.754,
-                "floor": 16,
-                "price_krw": 1115000000,
-                "market_krw": 1116041143.6891255,
-                "trade_count": 21
-              }
-            ],
-            "basis": "하월곡동 · 유사면적 보완 추정 · 7개 단지 130건"
-          },
-          {
-            "housing_type": "59B",
-            "area_sqm": 59.9442,
-            "sale_price_krw": 892000000,
-            "status": "estimated",
-            "market_low_krw": 761039721,
-            "market_base_krw": 984833462,
-            "market_high_krw": 1100235781,
-            "gain_low_krw": -130960279,
-            "gain_base_krw": 92833462,
-            "gain_high_krw": 208235781,
-            "confidence": "low",
-            "method": "regional_relaxed",
-            "scope": "same_dong",
-            "age_limit_years": 30,
-            "trade_count": 130,
-            "complex_count": 7,
-            "comparables": [
-              {
-                "name": "꿈의숲푸르지오",
-                "legal_dong": "하월곡동",
-                "build_year": 2010,
-                "month": "2026-08",
-                "area_sqm": 59.65,
-                "floor": 13,
-                "price_krw": 1020000000,
-                "market_krw": 984833461.8608551,
-                "trade_count": 32
-              },
-              {
-                "name": "월곡두산위브",
-                "legal_dong": "하월곡동",
-                "build_year": 2003,
-                "month": "2026-12",
-                "area_sqm": 59.855,
-                "floor": 7,
-                "price_krw": 700000000,
-                "market_krw": 1096131098.4880128,
-                "trade_count": 30
-              },
-              {
-                "name": "동신",
-                "legal_dong": "하월곡동",
-                "build_year": 1998,
-                "month": "2026-11",
-                "area_sqm": 59.88,
-                "floor": 20,
-                "price_krw": 915000000,
-                "market_krw": 872934909.8196393,
-                "trade_count": 24
-              },
-              {
-                "name": "월곡래미안루나밸리",
-                "legal_dong": "하월곡동",
-                "build_year": 2007,
-                "month": "2026-12",
-                "area_sqm": 59.98,
-                "floor": 19,
-                "price_krw": 1120000000,
-                "market_krw": 1104340463.4878292,
-                "trade_count": 18
-              },
-              {
-                "name": "래미안월곡",
-                "legal_dong": "하월곡동",
-                "build_year": 2006,
-                "month": "2026-12",
-                "area_sqm": 59.754,
-                "floor": 16,
-                "price_krw": 1115000000,
-                "market_krw": 1116041143.6891255,
-                "trade_count": 21
-              }
-            ],
-            "basis": "하월곡동 · 유사면적 보완 추정 · 7개 단지 130건"
-          },
-          {
-            "housing_type": "59C",
-            "area_sqm": 59.9293,
-            "sale_price_krw": 862000000,
-            "status": "estimated",
-            "market_low_krw": 760850554,
-            "market_base_krw": 984588667,
-            "market_high_krw": 1099962301,
-            "gain_low_krw": -101149446,
-            "gain_base_krw": 122588667,
-            "gain_high_krw": 237962301,
-            "confidence": "low",
-            "method": "regional_relaxed",
-            "scope": "same_dong",
-            "age_limit_years": 30,
-            "trade_count": 130,
-            "complex_count": 7,
-            "comparables": [
-              {
-                "name": "꿈의숲푸르지오",
-                "legal_dong": "하월곡동",
-                "build_year": 2010,
-                "month": "2026-08",
-                "area_sqm": 59.65,
-                "floor": 13,
-                "price_krw": 1020000000,
-                "market_krw": 984588667.225482,
-                "trade_count": 32
-              },
-              {
-                "name": "월곡두산위브",
-                "legal_dong": "하월곡동",
-                "build_year": 2003,
-                "month": "2026-12",
-                "area_sqm": 59.855,
-                "floor": 7,
-                "price_krw": 700000000,
-                "market_krw": 1095858639.2114277,
-                "trade_count": 30
-              },
-              {
-                "name": "동신",
-                "legal_dong": "하월곡동",
-                "build_year": 1998,
-                "month": "2026-11",
-                "area_sqm": 59.88,
-                "floor": 20,
-                "price_krw": 915000000,
-                "market_krw": 872717929.1917167,
-                "trade_count": 24
-              },
-              {
-                "name": "월곡래미안루나밸리",
-                "legal_dong": "하월곡동",
-                "build_year": 2007,
-                "month": "2026-12",
-                "area_sqm": 59.98,
-                "floor": 19,
-                "price_krw": 1120000000,
-                "market_krw": 1104065963.6545515,
-                "trade_count": 18
-              },
-              {
-                "name": "래미안월곡",
-                "legal_dong": "하월곡동",
-                "build_year": 2006,
-                "month": "2026-12",
-                "area_sqm": 59.754,
-                "floor": 16,
-                "price_krw": 1115000000,
-                "market_krw": 1115763735.4821434,
-                "trade_count": 21
-              }
-            ],
-            "basis": "하월곡동 · 유사면적 보완 추정 · 7개 단지 130건"
-          },
-          {
-            "housing_type": "74",
-            "area_sqm": 74.961,
-            "sale_price_krw": 1075000000,
-            "status": "estimated",
-            "market_low_krw": 1208888566,
-            "market_base_krw": 1411489845,
-            "market_high_krw": 1515954563,
-            "gain_low_krw": 133888566,
-            "gain_base_krw": 336489845,
-            "gain_high_krw": 440954563,
-            "confidence": "medium",
-            "method": "strict",
-            "scope": "sigungu",
-            "age_limit_years": 10,
-            "trade_count": 17,
-            "complex_count": 5,
-            "comparables": [
-              {
-                "name": "보문파크뷰자이",
-                "legal_dong": "보문동6가",
-                "build_year": 2017,
-                "month": "2026-09",
-                "area_sqm": 72.97,
-                "floor": 14,
-                "price_krw": 1400000000,
-                "market_krw": 1411489845.141839,
-                "trade_count": 12
-              },
-              {
-                "name": "꿈의숲아이파크",
-                "legal_dong": "장위동",
-                "build_year": 2022,
-                "month": "2026-09",
-                "area_sqm": 76.15,
-                "floor": 27,
-                "price_krw": 1540000000,
-                "market_krw": 1515954563.361786,
-                "trade_count": 1
-              },
-              {
-                "name": "해링턴플레이스안암",
-                "legal_dong": "안암동3가",
-                "build_year": 2024,
-                "month": "2026-12",
-                "area_sqm": 75.65,
-                "floor": 7,
-                "price_krw": 1200000000,
-                "market_krw": 1208888565.7633839,
-                "trade_count": 2
-              },
-              {
-                "name": "장위자이레디언트(1단지)",
-                "legal_dong": "장위동",
-                "build_year": 2025,
-                "month": "2026-09",
-                "area_sqm": 72.99,
-                "floor": 9,
-                "price_krw": 1630000000,
-                "market_krw": 1674016029.5930948,
-                "trade_count": 1
-              },
-              {
-                "name": "롯데캐슬골든힐스",
-                "legal_dong": "길음동",
-                "build_year": 2019,
-                "month": "2026-06",
-                "area_sqm": 73.9713,
-                "floor": 5,
-                "price_krw": 1050000000,
-                "market_krw": 1064048489.0761687,
-                "trade_count": 1
-              }
-            ],
-            "basis": "성북구 · 10년 이내 준신축 · 5개 단지 17건"
-          }
-        ]
-      },
-      "restrictions": {
-        "resale": null,
-        "residence": null
-      }
-    },
-    {
       "id": "2026930054",
       "notice_number": "2026930054",
       "name": "동작 보라매역 프리센트",
@@ -33905,8 +33424,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "5년",
@@ -35084,8 +34604,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "10년",
@@ -35178,8 +34699,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "10년",
@@ -35252,8 +34774,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -35455,8 +34978,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "10년",
@@ -35531,8 +35055,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "5년",
@@ -36326,8 +35851,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": "5년",
@@ -36644,7 +36170,7 @@
         "market_estimated_krw": 415984636,
         "confidence": "high",
         "housing_type": "84A",
-        "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 38건",
+        "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 37건",
         "comparables": [
           {
             "name": "이천빌리브어바인시티1단지",
@@ -36680,6 +36206,17 @@
             "trade_count": 8
           },
           {
+            "name": "이천코아루휴티스1단지",
+            "legal_dong": "안흥동",
+            "build_year": 2021,
+            "month": "2026-12",
+            "area_sqm": 84.9786,
+            "floor": 18,
+            "price_krw": 320000000,
+            "market_krw": 339981245.23107415,
+            "trade_count": 14
+          },
+          {
             "name": "이천롯데캐슬페라즈스카이",
             "legal_dong": "안흥동",
             "build_year": 2023,
@@ -36689,17 +36226,6 @@
             "price_krw": 504000000,
             "market_krw": 493647180.0306134,
             "trade_count": 6
-          },
-          {
-            "name": "이천코아루휴티스1단지",
-            "legal_dong": "안흥동",
-            "build_year": 2021,
-            "month": "2026-12",
-            "area_sqm": 84.9786,
-            "floor": 18,
-            "price_krw": 320000000,
-            "market_krw": 325005354.28919756,
-            "trade_count": 15
           }
         ],
         "by_type": [
@@ -36718,7 +36244,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 38,
+            "trade_count": 37,
             "complex_count": 6,
             "comparables": [
               {
@@ -36755,6 +36281,17 @@
                 "trade_count": 8
               },
               {
+                "name": "이천코아루휴티스1단지",
+                "legal_dong": "안흥동",
+                "build_year": 2021,
+                "month": "2026-12",
+                "area_sqm": 84.9786,
+                "floor": 18,
+                "price_krw": 320000000,
+                "market_krw": 339981245.23107415,
+                "trade_count": 14
+              },
+              {
                 "name": "이천롯데캐슬페라즈스카이",
                 "legal_dong": "안흥동",
                 "build_year": 2023,
@@ -36764,20 +36301,9 @@
                 "price_krw": 504000000,
                 "market_krw": 493647180.0306134,
                 "trade_count": 6
-              },
-              {
-                "name": "이천코아루휴티스1단지",
-                "legal_dong": "안흥동",
-                "build_year": 2021,
-                "month": "2026-12",
-                "area_sqm": 84.9786,
-                "floor": 18,
-                "price_krw": 320000000,
-                "market_krw": 325005354.28919756,
-                "trade_count": 15
               }
             ],
-            "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 38건"
+            "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 37건"
           },
           {
             "housing_type": "84C",
@@ -36794,7 +36320,7 @@
             "method": "strict",
             "scope": "same_dong",
             "age_limit_years": 5,
-            "trade_count": 38,
+            "trade_count": 37,
             "complex_count": 6,
             "comparables": [
               {
@@ -36831,6 +36357,17 @@
                 "trade_count": 8
               },
               {
+                "name": "이천코아루휴티스1단지",
+                "legal_dong": "안흥동",
+                "build_year": 2021,
+                "month": "2026-12",
+                "area_sqm": 84.9786,
+                "floor": 18,
+                "price_krw": 320000000,
+                "market_krw": 340021252.43809116,
+                "trade_count": 14
+              },
+              {
                 "name": "이천롯데캐슬페라즈스카이",
                 "legal_dong": "안흥동",
                 "build_year": 2023,
@@ -36840,20 +36377,9 @@
                 "price_krw": 504000000,
                 "market_krw": 493705269.8376304,
                 "trade_count": 6
-              },
-              {
-                "name": "이천코아루휴티스1단지",
-                "legal_dong": "안흥동",
-                "build_year": 2021,
-                "month": "2026-12",
-                "area_sqm": 84.9786,
-                "floor": 18,
-                "price_krw": 320000000,
-                "market_krw": 325043599.2120369,
-                "trade_count": 15
               }
             ],
-            "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 38건"
+            "basis": "안흥동 · 5년 이내 준신축 · 6개 단지 37건"
           }
         ]
       },
@@ -39590,8 +39116,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -43366,8 +42893,9 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "fetch failed",
-        "comparables": []
+        "basis": "가격·면적 또는 거래 자료 미확보",
+        "comparables": [],
+        "by_type": []
       },
       "restrictions": {
         "resale": null,
@@ -49766,288 +49294,6 @@
               }
             ],
             "basis": "공공주택지구 · 10년 이내 준신축 · 5개 단지 75건"
-          }
-        ]
-      },
-      "restrictions": {
-        "resale": null,
-        "residence": null
-      }
-    },
-    {
-      "id": "2026910225",
-      "notice_number": "2026910225",
-      "name": "의왕역 SK VIEW",
-      "is_sample": false,
-      "region": {
-        "sido": "경기도",
-        "sigungu": "의왕시",
-        "address": "경기도 의왕시 삼동 192-244번지 일원"
-      },
-      "lawd_code": null,
-      "total_households": 17,
-      "housing_category": "remaining",
-      "announcement_date": "2026-08-28",
-      "application_start": "2026-09-02",
-      "application_end": "2026-09-02",
-      "winner_date": "2026-09-07",
-      "contract_start": "2026-09-12",
-      "contract_end": "2026-09-12",
-      "move_in_month": "202912",
-      "links": {
-        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910225&pblancNo=2026910225",
-        "homepage": "https://uws.skview.co.kr",
-        "homedubu": null
-      },
-      "policy": {
-        "regulated": null,
-        "price_cap": null,
-        "public_land": null,
-        "large_land": null
-      },
-      "housing_types": [
-        {
-          "name": "59A",
-          "area_sqm": 59.8216,
-          "households": 4,
-          "price_krw": 873000000
-        },
-        {
-          "name": "84A",
-          "area_sqm": 84.6871,
-          "households": 13,
-          "price_krw": 1093000000
-        }
-      ],
-      "supply_options": [
-        {
-          "id": "remaining",
-          "label": "무순위·잔여세대",
-          "kind": "remaining",
-          "min_age": 19,
-          "requires_homeless": true,
-          "requirements_complete": true,
-          "source_ref": "주택공급에 관한 규칙 제26조제5항"
-        }
-      ],
-      "price_gain": {
-        "status": "estimated",
-        "estimated_krw": -502406944,
-        "estimated_low_krw": -584466525,
-        "estimated_high_krw": -445714280,
-        "market_estimated_krw": 370593056,
-        "confidence": "low",
-        "housing_type": "59A",
-        "basis": "삼동 · 유사면적 보완 추정 · 9개 단지 74건",
-        "comparables": [
-          {
-            "name": "새천년미주",
-            "legal_dong": "삼동",
-            "build_year": 2000,
-            "month": "2026-12",
-            "area_sqm": 59.968,
-            "floor": 13,
-            "price_krw": 399000000,
-            "market_krw": 370593056.29669154,
-            "trade_count": 6
-          },
-          {
-            "name": "효성청솔",
-            "legal_dong": "삼동",
-            "build_year": 1997,
-            "month": "2026-11",
-            "area_sqm": 59.77,
-            "floor": 12,
-            "price_krw": 398000000,
-            "market_krw": 389335827.33812946,
-            "trade_count": 6
-          },
-          {
-            "name": "부곡대우이안",
-            "legal_dong": "삼동",
-            "build_year": 2003,
-            "month": "2026-11",
-            "area_sqm": 59.8516,
-            "floor": 22,
-            "price_krw": 430000000,
-            "market_krw": 427285720.0141684,
-            "trade_count": 14
-          },
-          {
-            "name": "더스카이",
-            "legal_dong": "삼동",
-            "build_year": 2017,
-            "month": "2026-07",
-            "area_sqm": 62.24,
-            "floor": 14,
-            "price_krw": 325000000,
-            "market_krw": 312371786.63239074,
-            "trade_count": 1
-          },
-          {
-            "name": "삼호한아름2차(201동)",
-            "legal_dong": "삼동",
-            "build_year": 1994,
-            "month": "2026-11",
-            "area_sqm": 59.4,
-            "floor": 14,
-            "price_krw": 285000000,
-            "market_krw": 288533474.74747473,
-            "trade_count": 7
-          }
-        ],
-        "by_type": [
-          {
-            "housing_type": "59A",
-            "area_sqm": 59.8216,
-            "sale_price_krw": 873000000,
-            "status": "estimated",
-            "market_low_krw": 288533475,
-            "market_base_krw": 370593056,
-            "market_high_krw": 427285720,
-            "gain_low_krw": -584466525,
-            "gain_base_krw": -502406944,
-            "gain_high_krw": -445714280,
-            "confidence": "low",
-            "method": "regional_relaxed",
-            "scope": "same_dong",
-            "age_limit_years": 30,
-            "trade_count": 74,
-            "complex_count": 9,
-            "comparables": [
-              {
-                "name": "새천년미주",
-                "legal_dong": "삼동",
-                "build_year": 2000,
-                "month": "2026-12",
-                "area_sqm": 59.968,
-                "floor": 13,
-                "price_krw": 399000000,
-                "market_krw": 370593056.29669154,
-                "trade_count": 6
-              },
-              {
-                "name": "효성청솔",
-                "legal_dong": "삼동",
-                "build_year": 1997,
-                "month": "2026-11",
-                "area_sqm": 59.77,
-                "floor": 12,
-                "price_krw": 398000000,
-                "market_krw": 389335827.33812946,
-                "trade_count": 6
-              },
-              {
-                "name": "부곡대우이안",
-                "legal_dong": "삼동",
-                "build_year": 2003,
-                "month": "2026-11",
-                "area_sqm": 59.8516,
-                "floor": 22,
-                "price_krw": 430000000,
-                "market_krw": 427285720.0141684,
-                "trade_count": 14
-              },
-              {
-                "name": "더스카이",
-                "legal_dong": "삼동",
-                "build_year": 2017,
-                "month": "2026-07",
-                "area_sqm": 62.24,
-                "floor": 14,
-                "price_krw": 325000000,
-                "market_krw": 312371786.63239074,
-                "trade_count": 1
-              },
-              {
-                "name": "삼호한아름2차(201동)",
-                "legal_dong": "삼동",
-                "build_year": 1994,
-                "month": "2026-11",
-                "area_sqm": 59.4,
-                "floor": 14,
-                "price_krw": 285000000,
-                "market_krw": 288533474.74747473,
-                "trade_count": 7
-              }
-            ],
-            "basis": "삼동 · 유사면적 보완 추정 · 9개 단지 74건"
-          },
-          {
-            "housing_type": "84A",
-            "area_sqm": 84.6871,
-            "sale_price_krw": 1093000000,
-            "status": "estimated",
-            "market_low_krw": 374235358,
-            "market_base_krw": 448357584,
-            "market_high_krw": 519799469,
-            "gain_low_krw": -718764642,
-            "gain_base_krw": -644642416,
-            "gain_high_krw": -573200531,
-            "confidence": "low",
-            "method": "regional_relaxed",
-            "scope": "same_dong",
-            "age_limit_years": 30,
-            "trade_count": 69,
-            "complex_count": 7,
-            "comparables": [
-              {
-                "name": "새천년미주",
-                "legal_dong": "삼동",
-                "build_year": 2000,
-                "month": "2026-09",
-                "area_sqm": 84.714,
-                "floor": 8,
-                "price_krw": 450000000,
-                "market_krw": 448357583.7523904,
-                "trade_count": 5
-              },
-              {
-                "name": "효성청솔",
-                "legal_dong": "삼동",
-                "build_year": 1997,
-                "month": "2026-11",
-                "area_sqm": 84.86,
-                "floor": 3,
-                "price_krw": 495000000,
-                "market_krw": 503971075.8897007,
-                "trade_count": 2
-              },
-              {
-                "name": "삼호한아름1차(101동)",
-                "legal_dong": "삼동",
-                "build_year": 1993,
-                "month": "2026-11",
-                "area_sqm": 84.84,
-                "floor": 10,
-                "price_krw": 350000000,
-                "market_krw": 376320564.59217346,
-                "trade_count": 3
-              },
-              {
-                "name": "벨라루체",
-                "legal_dong": "삼동",
-                "build_year": 2017,
-                "month": "2026-06",
-                "area_sqm": 83.06,
-                "floor": 11,
-                "price_krw": 365000000,
-                "market_krw": 372150150.493619,
-                "trade_count": 1
-              },
-              {
-                "name": "부곡대우이안",
-                "legal_dong": "삼동",
-                "build_year": 2003,
-                "month": "2026-12",
-                "area_sqm": 84.9831,
-                "floor": 15,
-                "price_krw": 592000000,
-                "market_krw": 535627863.0692456,
-                "trade_count": 13
-              }
-            ],
-            "basis": "삼동 · 유사면적 보완 추정 · 7개 단지 69건"
           }
         ]
       },
