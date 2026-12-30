@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generated_at": "2026-12-29T13:07:33+09:00",
+    "generated_at": "2026-12-30T11:24:49+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
-    "count": 131
+    "count": 130
   },
   "announcements": [
     {
@@ -145,6 +145,22 @@
           "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000636&pblancNo=2026000636&atchmnflSeqNo=2062088&atchmnflSn=8",
+        "checked_at": "2026-12-29T04:07:37.432Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026000636",
+        "facts": {
+          "resale": "6개월",
+          "residence": "없음",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "interim_payment": "60%",
+          "balance_payment": "10%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": -138496446,
@@ -901,22 +917,6 @@
       "restrictions": {
         "resale": "6개월",
         "residence": "없음"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000636&pblancNo=2026000636&atchmnflSeqNo=2062088&atchmnflSn=8",
-        "checked_at": "2026-12-29T04:07:37.432Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026000636",
-        "facts": {
-          "resale": "6개월",
-          "residence": "없음",
-          "rewinning": "10년",
-          "contract_deposit": "10%",
-          "interim_payment": "60%",
-          "balance_payment": "10%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -4366,7 +4366,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-29T04:07:37.432Z",
+        "checked_at": "2026-12-30T02:24:53.308Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -6220,7 +6220,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-29T04:07:37.432Z",
+        "checked_at": "2026-12-30T02:24:53.308Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -7676,7 +7676,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-29T04:07:37.432Z",
+        "checked_at": "2026-12-30T02:24:53.308Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -8170,7 +8170,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-29T04:07:37.432Z",
+        "checked_at": "2026-12-30T02:24:53.308Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -11208,16 +11208,15 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-29T04:07:37.432Z",
+        "checked_at": "2026-12-30T02:24:53.308Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
@@ -23546,9 +23545,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
@@ -23710,9 +23708,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "소유권이전등기일까지",
@@ -23868,9 +23865,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "소유권이전등기일까지",
@@ -26339,9 +26335,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
@@ -33062,207 +33057,6 @@
       }
     },
     {
-      "id": "2026820009",
-      "notice_number": "2026820009",
-      "name": "남양주진접2지구 A-4블록 신혼희망타운(공공분양) 잔여세대 추가입주자모집공고",
-      "is_sample": false,
-      "region": {
-        "sido": "경기도",
-        "sigungu": "남양주시",
-        "address": "경기도 남양주시 진접읍 내각리, 연평리 일원 남양주진접2 공공주택지구 A-4블록"
-      },
-      "lawd_code": null,
-      "total_households": 5,
-      "housing_category": "national",
-      "announcement_date": "2026-08-31",
-      "application_start": "2026-09-08",
-      "application_end": "2026-09-09",
-      "winner_date": "2026-09-16",
-      "contract_start": "2026-12-10",
-      "contract_end": "2026-12-11",
-      "move_in_month": "202804",
-      "links": {
-        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820009&pblancNo=2026820009",
-        "homepage": "https://apply.lh.or.kr",
-        "homedubu": null
-      },
-      "policy": {
-        "regulated": false,
-        "price_cap": true,
-        "public_land": true,
-        "large_land": true
-      },
-      "housing_types": [
-        {
-          "name": "55O",
-          "area_sqm": 55,
-          "households": 0,
-          "price_krw": 384460000
-        }
-      ],
-      "supply_options": [
-        {
-          "id": "general-first",
-          "label": "일반공급 1순위",
-          "kind": "general_first",
-          "min_account_months": 12,
-          "min_deposit_count": 12,
-          "requires_homeless": true,
-          "requirements_complete": true,
-          "source_ref": "주택공급에 관한 규칙 제27조 및 별표 2"
-        }
-      ],
-      "price_gain": {
-        "status": "estimated",
-        "estimated_krw": -149193840,
-        "estimated_low_krw": -205106961,
-        "estimated_high_krw": -23434974,
-        "market_estimated_krw": 235266160,
-        "confidence": "low",
-        "housing_type": "55O",
-        "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2266건",
-        "comparables": [
-          {
-            "name": "신성푸른솔",
-            "legal_dong": "금곡동",
-            "build_year": 1997,
-            "month": "2026-11",
-            "area_sqm": 59.964,
-            "floor": 4,
-            "price_krw": 250000000,
-            "market_krw": 235266159.6958175,
-            "trade_count": 36
-          },
-          {
-            "name": "청학주공(4단지)",
-            "legal_dong": "별내면 청학리",
-            "build_year": 1999,
-            "month": "2026-12",
-            "area_sqm": 59.85,
-            "floor": 19,
-            "price_krw": 240000000,
-            "market_krw": 238771080.31390882,
-            "trade_count": 19
-          },
-          {
-            "name": "금강",
-            "legal_dong": "진건읍 용정리",
-            "build_year": 1999,
-            "month": "2026-11",
-            "area_sqm": 59.86,
-            "floor": 6,
-            "price_krw": 270000000,
-            "market_krw": 238890745.07183427,
-            "trade_count": 8
-          },
-          {
-            "name": "장현주공",
-            "legal_dong": "진접읍 장현리",
-            "build_year": 1999,
-            "month": "2026-12",
-            "area_sqm": 59.99,
-            "floor": 2,
-            "price_krw": 240000000,
-            "market_krw": 231496916.1526921,
-            "trade_count": 26
-          },
-          {
-            "name": "원일대궐터",
-            "legal_dong": "진접읍 내각리",
-            "build_year": 2004,
-            "month": "2026-09",
-            "area_sqm": 59.524,
-            "floor": 13,
-            "price_krw": 249000000,
-            "market_krw": 230537262.2807607,
-            "trade_count": 5
-          }
-        ],
-        "by_type": [
-          {
-            "housing_type": "55O",
-            "area_sqm": 55,
-            "sale_price_krw": 384460000,
-            "status": "estimated",
-            "market_low_krw": 179353039,
-            "market_base_krw": 235266160,
-            "market_high_krw": 361025026,
-            "gain_low_krw": -205106961,
-            "gain_base_krw": -149193840,
-            "gain_high_krw": -23434974,
-            "confidence": "low",
-            "method": "regional_relaxed",
-            "scope": "sigungu",
-            "age_limit_years": 30,
-            "trade_count": 2266,
-            "complex_count": 167,
-            "comparables": [
-              {
-                "name": "신성푸른솔",
-                "legal_dong": "금곡동",
-                "build_year": 1997,
-                "month": "2026-11",
-                "area_sqm": 59.964,
-                "floor": 4,
-                "price_krw": 250000000,
-                "market_krw": 235266159.6958175,
-                "trade_count": 36
-              },
-              {
-                "name": "청학주공(4단지)",
-                "legal_dong": "별내면 청학리",
-                "build_year": 1999,
-                "month": "2026-12",
-                "area_sqm": 59.85,
-                "floor": 19,
-                "price_krw": 240000000,
-                "market_krw": 238771080.31390882,
-                "trade_count": 19
-              },
-              {
-                "name": "금강",
-                "legal_dong": "진건읍 용정리",
-                "build_year": 1999,
-                "month": "2026-11",
-                "area_sqm": 59.86,
-                "floor": 6,
-                "price_krw": 270000000,
-                "market_krw": 238890745.07183427,
-                "trade_count": 8
-              },
-              {
-                "name": "장현주공",
-                "legal_dong": "진접읍 장현리",
-                "build_year": 1999,
-                "month": "2026-12",
-                "area_sqm": 59.99,
-                "floor": 2,
-                "price_krw": 240000000,
-                "market_krw": 231496916.1526921,
-                "trade_count": 26
-              },
-              {
-                "name": "원일대궐터",
-                "legal_dong": "진접읍 내각리",
-                "build_year": 2004,
-                "month": "2026-09",
-                "area_sqm": 59.524,
-                "floor": 13,
-                "price_krw": 249000000,
-                "market_krw": 230537262.2807607,
-                "trade_count": 5
-              }
-            ],
-            "basis": "공공주택지구 · 유사면적 보완 추정 · 167개 단지 2266건"
-          }
-        ]
-      },
-      "restrictions": {
-        "resale": null,
-        "residence": null
-      }
-    },
-    {
       "id": "2026910322",
       "notice_number": "2026910322",
       "name": "청계 노르웨이숲(15차)",
@@ -33312,6 +33106,20 @@
           "source_ref": "주택공급에 관한 규칙 제26조제5항"
         }
       ],
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910322&pblancNo=2026910322&atchmnflSeqNo=2048129&atchmnflSn=4",
+        "checked_at": "2026-12-29T04:07:37.432Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026910322",
+        "facts": {
+          "resale": "10년",
+          "residence": "없음",
+          "contract_deposit": "10%",
+          "balance_payment": "90%"
+        },
+        "eligibility": {}
+      },
       "price_gain": {
         "status": "estimated",
         "estimated_krw": 14368206,
@@ -33438,20 +33246,6 @@
       "restrictions": {
         "resale": "10년",
         "residence": "없음"
-      },
-      "notice_analysis": {
-        "status": "parsed",
-        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026910322&pblancNo=2026910322&atchmnflSeqNo=2048129&atchmnflSn=4",
-        "checked_at": "2026-12-29T04:07:37.432Z",
-        "parser_version": "notice-id-v4",
-        "verified_notice_number": "2026910322",
-        "facts": {
-          "resale": "10년",
-          "residence": "없음",
-          "contract_deposit": "10%",
-          "balance_payment": "90%"
-        },
-        "eligibility": {}
       }
     },
     {
@@ -34528,9 +34322,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "5년",
@@ -35708,9 +35501,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "10년",
@@ -35803,9 +35595,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "10년",
@@ -35878,9 +35669,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
@@ -36082,9 +35872,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "10년",
@@ -36159,9 +35948,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "5년",
@@ -36955,9 +36743,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": "5년",
@@ -40220,9 +40007,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
@@ -43997,9 +43783,8 @@
       "price_gain": {
         "status": "unavailable",
         "estimated_krw": null,
-        "basis": "가격·면적 또는 거래 자료 미확보",
-        "comparables": [],
-        "by_type": []
+        "basis": "fetch failed",
+        "comparables": []
       },
       "restrictions": {
         "resale": null,
