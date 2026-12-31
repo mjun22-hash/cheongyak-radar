@@ -1,12 +1,494 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T11:24:49+09:00",
+    "generated_at": "2026-12-31T11:08:33+09:00",
     "source": "한국부동산원 청약홈 분양정보 조회 서비스",
     "is_sample": false,
     "last_fetch_error": null,
-    "count": 130
+    "count": 134
   },
   "announcements": [
+    {
+      "id": "2026820016",
+      "notice_number": "2026820016",
+      "name": "안산신길2 A-1블록 신혼희망타운(공공분양)(본청약)",
+      "is_sample": false,
+      "region": {
+        "sido": "경기도",
+        "sigungu": "안산시",
+        "address": "경기도 안산시 단원구 신길동 일원 안산신길2 공공주택지구 내 A-1블록"
+      },
+      "lawd_code": null,
+      "total_households": 357,
+      "housing_category": "national",
+      "announcement_date": "2026-12-30",
+      "application_start": "2027-01-11",
+      "application_end": "2027-01-19",
+      "winner_date": "2027-01-29",
+      "contract_start": "2027-05-19",
+      "contract_end": "2027-05-21",
+      "move_in_month": "203004",
+      "links": {
+        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820016&pblancNo=2026820016",
+        "homepage": "https://apply.lh.or.kr/",
+        "homedubu": null
+      },
+      "policy": {
+        "regulated": false,
+        "price_cap": true,
+        "public_land": true,
+        "large_land": true
+      },
+      "housing_types": [
+        {
+          "name": "55A",
+          "area_sqm": 55,
+          "households": 0,
+          "price_krw": 459140000
+        },
+        {
+          "name": "55B",
+          "area_sqm": 55,
+          "households": 0,
+          "price_krw": 459060000
+        }
+      ],
+      "supply_options": [
+        {
+          "id": "general-first",
+          "label": "일반공급 1순위",
+          "kind": "general_first",
+          "min_account_months": 12,
+          "min_deposit_count": 12,
+          "requires_homeless": true,
+          "requirements_complete": true,
+          "source_ref": "주택공급에 관한 규칙 제27조 및 별표 2"
+        }
+      ],
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": null,
+        "residence": null
+      },
+      "notice_analysis": {
+        "status": "not_found",
+        "source_url": null,
+        "checked_at": "2026-12-31T02:08:38.773Z",
+        "parser_version": "notice-id-v4",
+        "facts": {}
+      }
+    },
+    {
+      "id": "2026000656",
+      "notice_number": "2026000656",
+      "name": "고양창릉지구 S-2블록 공공분양주택",
+      "is_sample": false,
+      "region": {
+        "sido": "경기도",
+        "sigungu": "고양시",
+        "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록"
+      },
+      "lawd_code": null,
+      "total_households": 773,
+      "housing_category": "national",
+      "announcement_date": "2026-12-30",
+      "application_start": "2027-01-25",
+      "application_end": "2027-01-27",
+      "winner_date": "2027-02-17",
+      "contract_start": "2027-05-17",
+      "contract_end": "2027-05-22",
+      "move_in_month": "203001",
+      "links": {
+        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000656&pblancNo=2026000656",
+        "homepage": "https://apply.lh.or.kr",
+        "homedubu": null
+      },
+      "policy": {
+        "regulated": false,
+        "price_cap": true,
+        "public_land": true,
+        "large_land": true
+      },
+      "housing_types": [
+        {
+          "name": "59D",
+          "area_sqm": 59.93,
+          "households": 98,
+          "price_krw": 607870000
+        },
+        {
+          "name": "59E",
+          "area_sqm": 59.44,
+          "households": 25,
+          "price_krw": 602900000
+        },
+        {
+          "name": "84B",
+          "area_sqm": 84.51,
+          "households": 27,
+          "price_krw": 845710000
+        },
+        {
+          "name": "84C",
+          "area_sqm": 84.95,
+          "households": 13,
+          "price_krw": 867030000
+        },
+        {
+          "name": "84D",
+          "area_sqm": 84.96,
+          "households": 30,
+          "price_krw": 850220000
+        }
+      ],
+      "supply_options": [
+        {
+          "id": "general-first",
+          "label": "일반공급 1순위",
+          "kind": "general_first",
+          "min_account_months": 12,
+          "min_deposit_count": 12,
+          "requires_homeless": true,
+          "requirements_complete": true,
+          "source_ref": "주택공급에 관한 규칙 제27조 및 별표 2"
+        },
+        {
+          "id": "first_home",
+          "label": "생애최초 특별공급",
+          "kind": "special_first_home",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newlywed",
+          "label": "신혼부부 특별공급",
+          "kind": "special_newlywed",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "multi_child",
+          "label": "다자녀 특별공급",
+          "kind": "special_multi_child",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newborn",
+          "label": "신생아 특별공급",
+          "kind": "special_newborn",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "elderly_parent",
+          "label": "노부모부양 특별공급",
+          "kind": "special_elderly_parent",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        }
+      ],
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": null,
+        "residence": null
+      },
+      "notice_analysis": {
+        "status": "not_found",
+        "source_url": null,
+        "checked_at": "2026-12-31T02:08:38.773Z",
+        "parser_version": "notice-id-v4",
+        "facts": {}
+      }
+    },
+    {
+      "id": "2026000655",
+      "notice_number": "2026000655",
+      "name": "고양창릉지구 S-2블록 지분적립형 분양주택",
+      "is_sample": false,
+      "region": {
+        "sido": "경기도",
+        "sigungu": "고양시",
+        "address": "경기도 고양시 덕양구 도내동 일원 고양창릉 공공주택지구내 S-2블록"
+      },
+      "lawd_code": null,
+      "total_households": 284,
+      "housing_category": "national",
+      "announcement_date": "2026-12-30",
+      "application_start": "2027-01-25",
+      "application_end": "2027-01-27",
+      "winner_date": "2027-02-18",
+      "contract_start": "2027-06-16",
+      "contract_end": "2027-06-18",
+      "move_in_month": "203001",
+      "links": {
+        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000655&pblancNo=2026000655",
+        "homepage": "https://apply.lh.or.kr",
+        "homedubu": null
+      },
+      "policy": {
+        "regulated": false,
+        "price_cap": true,
+        "public_land": true,
+        "large_land": true
+      },
+      "housing_types": [
+        {
+          "name": "59A",
+          "area_sqm": 59.93,
+          "households": 35,
+          "price_krw": 601910000
+        },
+        {
+          "name": "59B",
+          "area_sqm": 59.41,
+          "households": 9,
+          "price_krw": 596680000
+        },
+        {
+          "name": "59C",
+          "area_sqm": 59.92,
+          "households": 21,
+          "price_krw": 601810000
+        },
+        {
+          "name": "84A",
+          "area_sqm": 84.98,
+          "households": 25,
+          "price_krw": 842080000
+        }
+      ],
+      "supply_options": [
+        {
+          "id": "general-first",
+          "label": "일반공급 1순위",
+          "kind": "general_first",
+          "min_account_months": 12,
+          "min_deposit_count": 12,
+          "requires_homeless": true,
+          "requirements_complete": true,
+          "source_ref": "주택공급에 관한 규칙 제27조 및 별표 2"
+        },
+        {
+          "id": "first_home",
+          "label": "생애최초 특별공급",
+          "kind": "special_first_home",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newlywed",
+          "label": "신혼부부 특별공급",
+          "kind": "special_newlywed",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "multi_child",
+          "label": "다자녀 특별공급",
+          "kind": "special_multi_child",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newborn",
+          "label": "신생아 특별공급",
+          "kind": "special_newborn",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "elderly_parent",
+          "label": "노부모부양 특별공급",
+          "kind": "special_elderly_parent",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        }
+      ],
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": null,
+        "residence": null
+      },
+      "notice_analysis": {
+        "status": "not_found",
+        "source_url": null,
+        "checked_at": "2026-12-31T02:08:38.773Z",
+        "parser_version": "notice-id-v4",
+        "facts": {}
+      }
+    },
+    {
+      "id": "2026000647",
+      "notice_number": "2026000647",
+      "name": "구리갈매역세권 S-1블록 우미 린 더 시그니처",
+      "is_sample": false,
+      "region": {
+        "sido": "경기도",
+        "sigungu": "구리시",
+        "address": "경기도 구리시 구리갈매역세권 공공주택지구 S1BL"
+      },
+      "lawd_code": null,
+      "total_households": 734,
+      "housing_category": "private",
+      "announcement_date": "2026-12-30",
+      "application_start": "2027-01-11",
+      "application_end": "2027-01-13",
+      "winner_date": "2027-01-19",
+      "contract_start": "2027-02-01",
+      "contract_end": "2027-02-04",
+      "move_in_month": "202911",
+      "links": {
+        "official": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000647&pblancNo=2026000647",
+        "homepage": "https://gg1.lynn.co.kr/",
+        "homedubu": null
+      },
+      "policy": {
+        "regulated": true,
+        "price_cap": true,
+        "public_land": true,
+        "large_land": true
+      },
+      "housing_types": [
+        {
+          "name": "84A",
+          "area_sqm": 84.9902,
+          "households": 44,
+          "price_krw": 804000000
+        },
+        {
+          "name": "84B",
+          "area_sqm": 84.994,
+          "households": 37,
+          "price_krw": 804000000
+        },
+        {
+          "name": "84C",
+          "area_sqm": 84.9949,
+          "households": 13,
+          "price_krw": 795000000
+        },
+        {
+          "name": "101A",
+          "area_sqm": 101.9912,
+          "households": 172,
+          "price_krw": 905000000
+        },
+        {
+          "name": "101B",
+          "area_sqm": 101.993,
+          "households": 132,
+          "price_krw": 895000000
+        },
+        {
+          "name": "111B",
+          "area_sqm": 111.8262,
+          "households": 14,
+          "price_krw": 913000000
+        }
+      ],
+      "supply_options": [
+        {
+          "id": "general-first",
+          "label": "일반공급 1순위",
+          "kind": "general_first",
+          "min_account_months": 12,
+          "requires_homeless": null,
+          "requirements_complete": true,
+          "source_ref": "주택공급에 관한 규칙 제28조 및 별표 2"
+        },
+        {
+          "id": "first_home",
+          "label": "생애최초 특별공급",
+          "kind": "special_first_home",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newlywed",
+          "label": "신혼부부 특별공급",
+          "kind": "special_newlywed",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "multi_child",
+          "label": "다자녀 특별공급",
+          "kind": "special_multi_child",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "newborn",
+          "label": "신생아 특별공급",
+          "kind": "special_newborn",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        },
+        {
+          "id": "elderly_parent",
+          "label": "노부모부양 특별공급",
+          "kind": "special_elderly_parent",
+          "requires_homeless": true,
+          "requirements_complete": false,
+          "source_ref": "주택공급에 관한 규칙 및 해당 입주자모집공고문"
+        }
+      ],
+      "price_gain": {
+        "status": "unavailable",
+        "estimated_krw": null,
+        "basis": "fetch failed",
+        "comparables": []
+      },
+      "restrictions": {
+        "resale": "소유권이전등기일까지",
+        "residence": "3년"
+      },
+      "notice_analysis": {
+        "status": "parsed",
+        "source_url": "https://static.applyhome.co.kr/ai/aia/getAtchmnfl.do?houseManageNo=2026000647&pblancNo=2026000647&atchmnflSeqNo=2080093&atchmnflSn=2",
+        "checked_at": "2026-12-31T02:08:38.773Z",
+        "parser_version": "notice-id-v4",
+        "verified_notice_number": "2026000647",
+        "facts": {
+          "resale": "소유권이전등기일까지",
+          "residence": "3년",
+          "rewinning": "10년",
+          "contract_deposit": "10%",
+          "interim_payment": "60%",
+          "balance_payment": "30%"
+        },
+        "eligibility": {}
+      }
+    },
     {
       "id": "2026000636",
       "notice_number": "2026000636",
@@ -4366,7 +4848,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-30T02:24:53.308Z",
+        "checked_at": "2026-12-31T02:08:38.773Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -6220,7 +6702,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-30T02:24:53.308Z",
+        "checked_at": "2026-12-31T02:08:38.773Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -7676,7 +8158,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-30T02:24:53.308Z",
+        "checked_at": "2026-12-31T02:08:38.773Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
@@ -8170,7 +8652,7 @@
       "notice_analysis": {
         "status": "not_found",
         "source_url": null,
-        "checked_at": "2026-12-30T02:24:53.308Z",
+        "checked_at": "2026-12-31T02:08:38.773Z",
         "parser_version": "notice-id-v4",
         "facts": {}
       },
